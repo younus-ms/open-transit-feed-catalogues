@@ -1,0 +1,258 @@
+{
+  "$schema": "https://dmfr.transit.land/json-schema/dmfr.schema-v0.6.0.json",
+  "feeds": [
+    {
+      "id": "f-9r1-tehama~ca~us",
+      "spec": "gtfs",
+      "urls": {
+        "static_current": "https://api.sparelabs.com/v1/fixedRoute/public/9f992f53-d237-407a-8608-3190ab250853/gtfs.zip",
+        "static_historic": [
+          "https://data.trilliumtransit.com/gtfs/tehama-ca-us/tehama-ca-us.zip"
+        ]
+      },
+      "tags": {
+        "calitp_dataset_id": "recDVSj4XcCQCNFyG"
+      },
+      "operators": [
+        {
+          "onestop_id": "o-9r1h-tehamaruralareaexpress",
+          "name": "Tehama Rural Area Express",
+          "short_name": "TRAX",
+          "website": "https://taketrax.com/",
+          "tags": {
+            "calitp_organization_id": "recEtov4XTJZDjtuj",
+            "us_ntd_id": "91089"
+          }
+        }
+      ]
+    },
+    {
+      "id": "f-c21-hoodriver~or~us",
+      "spec": "gtfs",
+      "urls": {
+        "static_current": "https://api.us.sparelabs.com/v1/fixedRoute/public/da948d1b-09f7-4e4b-a658-cb06b000ddac/gtfs.zip",
+        "static_historic": [
+          "https://oregon-gtfs.trilliumtransit.com/gtfs_data/hoodriver-or-us/hoodriver-or-us.zip"
+        ]
+      },
+      "tags": {
+        "gtfs_data_exchange": "columbia-area-transit"
+      },
+      "operators": [
+        {
+          "onestop_id": "o-c21-columbiaareatransit",
+          "name": "Columbia Area Transit",
+          "short_name": "CAT",
+          "website": "https://www.ridecatbus.org/",
+          "associated_feeds": [
+            {
+              "gtfs_agency_id": "37"
+            },
+            {
+              "feed_onestop_id": "f-c21-hoodriver~or~us~rt"
+            },
+            {
+              "feed_onestop_id": "f-hoodriver~or~us~flex"
+            }
+          ],
+          "tags": {
+            "twitter_general": "HRCATBUS",
+            "us_ntd_id": "00319",
+            "wikidata_id": "Q96375303"
+          }
+        }
+      ]
+    },
+    {
+      "id": "f-c21-hoodriver~or~us~rt",
+      "spec": "gtfs-rt",
+      "urls": {
+        "realtime_vehicle_positions": "https://api.us.sparelabs.com/v1/fixedRoute/public/da948d1b-09f7-4e4b-a658-cb06b000ddac/gtfs-rt/vehicle-positions.pb",
+        "realtime_trip_updates": "https://api.us.sparelabs.com/v1/fixedRoute/public/da948d1b-09f7-4e4b-a658-cb06b000ddac/gtfs-rt/trip-updates.pb",
+        "realtime_alerts": "https://api.us.sparelabs.com/v1/fixedRoute/public/da948d1b-09f7-4e4b-a658-cb06b000ddac/gtfs-rt/service-alerts.pb"
+      }
+    },
+    {
+      "id": "f-decatur~il~us",
+      "spec": "gtfs",
+      "urls": {
+        "static_current": "https://api.us.sparelabs.com/v1/fixedRoute/public/513eeac6-e9a6-41b2-8ebe-ecc614b4f96e/gtfs.zip",
+        "static_historic": [
+          "https://gtfs.remix.com/dpts_decatur_il_us.zip"
+        ]
+      },
+      "operators": [
+        {
+          "onestop_id": "o-decatur~il~us",
+          "name": "Decatur Public Transit System",
+          "short_name": "DPTS",
+          "website": "https://decaturil.gov/departments/transit/",
+          "tags": {
+            "us_ntd_id": "50061"
+          }
+        }
+      ]
+    },
+    {
+      "id": "f-hctd~tx~us",
+      "spec": "gtfs",
+      "urls": {
+        "static_current": "https://api.us.sparelabs.com/v1/fixedRoute/public/a376fec9-97da-4d25-aa03-f0fbc665e4fa/gtfs.zip",
+        "static_historic": [
+          "https://data.trilliumtransit.com/gtfs/hctd-tx-us/hctd-tx-us.zip"
+        ]
+      },
+      "operators": [
+        {
+          "onestop_id": "o-hctd~tx~us",
+          "name": "Hill Country Transit District",
+          "website": "https://www.takethehop.com/",
+          "associated_feeds": [
+            {
+              "gtfs_agency_id": "5052"
+            },
+            {
+              "feed_onestop_id": "f-hctd~tx~us~rt"
+            }
+          ],
+          "tags": {
+            "us_ntd_id": "60091"
+          }
+        }
+      ]
+    },
+    {
+      "id": "f-hctd~tx~us~rt",
+      "spec": "gtfs-rt",
+      "urls": {
+        "realtime_vehicle_positions": "https://api.us.sparelabs.com/v1/fixedRoute/public/a376fec9-97da-4d25-aa03-f0fbc665e4fa/gtfs-rt/vehicle-positions.pb",
+        "realtime_trip_updates": "https://api.us.sparelabs.com/v1/fixedRoute/public/a376fec9-97da-4d25-aa03-f0fbc665e4fa/gtfs-rt/trip-updates.pb",
+        "realtime_alerts": "https://api.us.sparelabs.com/v1/fixedRoute/public/a376fec9-97da-4d25-aa03-f0fbc665e4fa/gtfs-rt/service-alerts.pb"
+      }
+    },
+    {
+      "id": "f-jhm~md~us",
+      "spec": "gtfs",
+      "urls": {
+        "static_current": "https://api.us.sparelabs.com/v1/fixedRoute/public/dc015728-a0d6-401a-b20d-e13e57516a1b/gtfs.zip",
+        "static_historic": [
+          "https://jhm.transloc.com/Secure/Admin/Reports/GTFSDownload.aspx"
+        ]
+      },
+      "operators": [
+        {
+          "onestop_id": "o-jhm~md~us",
+          "name": "Johns Hopkins University Campus Shuttle",
+          "associated_feeds": [
+            {
+              "feed_onestop_id": "f-jhm~md~us~rt"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f-jhm~md~us~rt",
+      "spec": "gtfs-rt",
+      "urls": {
+        "realtime_vehicle_positions": "https://api.us.sparelabs.com/v1/fixedRoute/public/dc015728-a0d6-401a-b20d-e13e57516a1b/gtfs-rt/vehicle-positions.pb",
+        "realtime_trip_updates": "https://api.us.sparelabs.com/v1/fixedRoute/public/dc015728-a0d6-401a-b20d-e13e57516a1b/gtfs-rt/trip-updates.pb",
+        "realtime_alerts": "https://api.us.sparelabs.com/v1/fixedRoute/public/dc015728-a0d6-401a-b20d-e13e57516a1b/gtfs-rt/service-alerts.pb"
+      }
+    },
+    {
+      "id": "f-lubbock~tx~us",
+      "spec": "gtfs",
+      "urls": {
+        "static_current": "https://api.us.sparelabs.com/v1/fixedRoute/public/7d762b49-17a7-400a-b4bc-eeb204534a32/gtfs.zip",
+        "static_historic": [
+          "https://data.trilliumtransit.com/gtfs/lubbock-tx-us/lubbock-tx-us.zip"
+        ]
+      },
+      "operators": [
+        {
+          "onestop_id": "o-9tzw-citibus",
+          "name": "Citibus",
+          "website": "https://citibus.com/",
+          "associated_feeds": [
+            {
+              "feed_onestop_id": "f-lubbock~tx~us~rt"
+            },
+            {
+              "feed_onestop_id": "f-lubbock~tx~us~rt~alerts"
+            }
+          ],
+          "tags": {
+            "twitter_general": "citibuslubbock",
+            "us_ntd_id": "60010",
+            "wikidata_id": "Q5122457"
+          }
+        }
+      ]
+    },
+    {
+      "id": "f-thecityofcheyenne~wy~us",
+      "spec": "gtfs",
+      "urls": {
+        "static_current": "https://api.sparelabs.com/v1/fixedRoute/public/e599d785-76b9-46df-bb67-e9e99a8d47a7/gtfs.zip",
+        "static_historic": [
+          "https://rapid.nationalrtap.org/GTFSFileManagement/UserUploadFiles/5226/CTP_gtfs.zip"
+        ]
+      },
+      "operators": [
+        {
+          "onestop_id": "o-thecityofcheyenne~wy~us",
+          "name": "Cheyenne Transit Program",
+          "short_name": "CTP",
+          "associated_feeds": [
+            {
+              "feed_onestop_id": "f-thecityofcheyenne~wy~us~rt"
+            }
+          ],
+          "tags": {
+            "us_ntd_id": "80020"
+          }
+        }
+      ]
+    },
+    {
+      "id": "f-thecityofcheyenne~wy~us~rt",
+      "spec": "gtfs-rt",
+      "urls": {
+        "realtime_vehicle_positions": "https://api.sparelabs.com/v1/fixedRoute/public/e599d785-76b9-46df-bb67-e9e99a8d47a7/gtfs-rt/vehicle-positions.pb",
+        "realtime_trip_updates": "https://api.sparelabs.com/v1/fixedRoute/public/e599d785-76b9-46df-bb67-e9e99a8d47a7/gtfs-rt/trip-updates.pb",
+        "realtime_alerts": "https://api.sparelabs.com/v1/fixedRoute/public/e599d785-76b9-46df-bb67-e9e99a8d47a7/gtfs-rt/service-alerts.pb"
+      }
+    },
+    {
+      "id": "f-university~of~maryland~baltimore",
+      "spec": "gtfs",
+      "urls": {
+        "static_current": "https://api.us2.sparelabs.com/v1/fixedRoute/public/a51fa5e9-f930-4e63-ba9d-e5594b7da1fc/gtfs.zip",
+        "static_historic": [
+          "https://umb.ridesystems.net/Secure/Admin/Reports/GTFSDownload.aspx"
+        ]
+      },
+      "operators": [
+        {
+          "onestop_id": "o-university~of~maryland~baltimore",
+          "name": "University of Maryland, Baltimore",
+          "associated_feeds": [
+            {
+              "feed_onestop_id": "f-university~of~maryland~baltimore~rt"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f-university~of~maryland~baltimore~rt",
+      "spec": "gtfs-rt",
+      "urls": {
+        "realtime_vehicle_positions": "https://api.us2.sparelabs.com/v1/fixedRoute/public/a51fa5e9-f930-4e63-ba9d-e5594b7da1fc/gtfs-rt/vehicle-positions.pb",
+        "realtime_trip_updates": "https://api.us2.sparelabs.com/v1/fixedRoute/public/a51fa5e9-f930-4e63-ba9d-e5594b7da1fc/gtfs-rt/trip-updates.pb",
+        "realtime_alerts": "https://api.us2.sparelabs.com/v1/fixedRoute/public/a51fa5e9-f930-4e63-ba9d-e5594b7da1fc/gtfs-rt/service-alerts.pb"
+      }
+    }
+  ]
+}

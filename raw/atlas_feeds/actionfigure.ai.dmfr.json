@@ -1,0 +1,105 @@
+{
+  "$schema": "https://dmfr.transit.land/json-schema/dmfr.schema-v0.6.0.json",
+  "feeds": [
+    {
+      "id": "f-9qc-placercountytransit",
+      "spec": "gtfs",
+      "urls": {
+        "static_current": "https://feed.actionfigure.ai/placer-county-transit.zip",
+        "static_historic": [
+          "https://data.trilliumtransit.com/gtfs/placercounty-ca-us/placercounty-ca-us.zip",
+          "http://iportal.sacrt.com/gtfs/PCT/20080914/google_transit.zip"
+        ]
+      },
+      "tags": {
+        "calitp_dataset_id": "reclUxmuws84qZ0n7"
+      },
+      "operators": [
+        {
+          "onestop_id": "o-9qc-placercountytransit",
+          "name": "Placer County Transit",
+          "website": "https://selahwa.gov/transit/",
+          "associated_feeds": [
+            {
+              "gtfs_agency_id": "874"
+            }
+          ],
+          "tags": {
+            "calitp_organization_id": "recDD2rnkl2m7IV8u",
+            "twitter_general": "pctpa",
+            "us_ntd_id": "90196",
+            "wikidata_id": "Q7200309"
+          }
+        }
+      ]
+    },
+    {
+      "id": "f-drt3-909983",
+      "spec": "gtfs",
+      "urls": {
+        "static_current": "https://feed.actionfigure.ai/massport-ma.zip",
+        "static_historic": [
+          "https://data.trilliumtransit.com/gtfs/massport-ma-us/massport-ma-us.zip",
+          "https://www.massport.com/media/ptydscvm/massport_gtfs-1013-4.zip"
+        ]
+      },
+      "operators": [
+        {
+          "onestop_id": "o-drt3-loganexpress",
+          "name": "Logan Express",
+          "website": "https://www.massport.com/logan-airport/getting-to-logan/logan-express",
+          "associated_feeds": [
+            {
+              "gtfs_agency_id": "2274"
+            }
+          ],
+          "tags": {
+            "wikidata_id": "Q71737904"
+          }
+        },
+        {
+          "onestop_id": "o-drt3pb-massport",
+          "supersedes_ids": [
+            "o-drt3p-massport"
+          ],
+          "name": "Massport",
+          "website": "https://www.massport.com/logan-airport/getting-to-logan/on-airport-shuttle",
+          "associated_feeds": [
+            {
+              "gtfs_agency_id": "2272"
+            }
+          ],
+          "tags": {
+            "twitter_general": "Massport",
+            "wikidata_id": "Q2777980"
+          }
+        }
+      ]
+    },
+    {
+      "id": "f-shuttleum~md~us",
+      "spec": "gtfs",
+      "urls": {
+        "static_current": "https://feed.actionfigure.ai/university-of-maryland-shuttle-um.zip",
+        "static_historic": [
+          "http://gtfs-source-feeds.transit.land/shuttleum-md-us.zip",
+          "https://github.com/transitland/gtfs-archives-not-hosted-elsewhere/raw/master/shuttleum-md-us.zip"
+        ]
+      },
+      "license": {
+        "url": "https://github.com/transitland/gtfs-archives-not-hosted-elsewhere/blob/master/interline-gtfs-license.md"
+      },
+      "operators": [
+        {
+          "onestop_id": "o-dqcm-shuttle~um",
+          "name": "Shuttle-UM",
+          "website": "https://transportation.umd.edu/shuttle-um",
+          "tags": {
+            "twitter_general": "dots_umd",
+            "wikidata_id": "Q7505684"
+          }
+        }
+      ]
+    }
+  ]
+}

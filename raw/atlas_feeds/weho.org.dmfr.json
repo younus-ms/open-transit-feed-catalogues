@@ -1,0 +1,44 @@
+{
+  "$schema": "https://dmfr.transit.land/json-schema/dmfr.schema-v0.6.0.json",
+  "feeds": [
+    {
+      "id": "f-west~hollywood",
+      "spec": "gtfs",
+      "urls": {
+        "static_current": "https://cityofwesthollywood.tripshot.com/v1/gtfs.zip",
+        "static_historic": [
+          "https://www.weho.org/home/showdocument?id=53383&t=637901042129473913"
+        ]
+      },
+      "tags": {
+        "mdb_source_id": "3655"
+      },
+      "operators": [
+        {
+          "onestop_id": "o-west~hollywood",
+          "name": "City of West Hollywood",
+          "short_name": "WeHo Cityline Shuttles",
+          "website": "https://www.weho.org/services/public-transportation-transit-options/cityline-shuttle",
+          "associated_feeds": [
+            {
+              "feed_onestop_id": "f-west~hollywood~rt"
+            }
+          ],
+          "tags": {
+            "calitp_organization_id": "rec2LbE0IBKBAkvQr",
+            "us_ntd_id": "90294"
+          }
+        }
+      ]
+    },
+    {
+      "id": "f-west~hollywood~rt",
+      "spec": "gtfs-rt",
+      "urls": {
+        "realtime_vehicle_positions": "https://cityofwesthollywood.tripshot.com/v1/gtfs/realtime/vehiclePosition/CA558DDC-D7F2-4B48-9CAC-DEEA1134F820",
+        "realtime_trip_updates": "https://cityofwesthollywood.tripshot.com/v1/gtfs/realtime/tripUpdate/CA558DDC-D7F2-4B48-9CAC-DEEA1134F820",
+        "realtime_alerts": "https://cityofwesthollywood.tripshot.com/v1/gtfs/realtime/serviceAlert/CA558DDC-D7F2-4B48-9CAC-DEEA1134F820"
+      }
+    }
+  ]
+}

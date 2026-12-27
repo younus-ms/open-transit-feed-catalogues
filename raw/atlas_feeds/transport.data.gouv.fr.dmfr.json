@@ -1,0 +1,197 @@
+{
+  "$schema": "https://dmfr.transit.land/json-schema/dmfr.schema-v0.6.0.json",
+  "feeds": [
+    {
+      "id": "f-amibusintercomdelavireaunoireau~seau~amibus",
+      "spec": "gtfs",
+      "urls": {
+        "static_current": "https://www.data.gouv.fr/api/1/datasets/r/fc31923a-0fde-486a-852a-f3321c7c99a5",
+        "static_historic": [
+          "https://transport.data.gouv.fr/resources/82316/download"
+        ]
+      },
+      "license": {
+        "spdx_identifier": "etalab-2.0",
+        "url": "https://transport.data.gouv.fr/datasets/tiva-urbain-reseau-urbain-a-vire-intercom-de-la-vire-au-noireau-2025-2026"
+      },
+      "tags": {
+        "exclude_from_global_query": "true",
+        "udata_dataset": "tiva-urbain-reseau-urbain-a-vire-intercom-de-la-vire-au-noireau-2025-2026",
+        "udata_host": "www.data.gouv.fr"
+      }
+    },
+    {
+      "id": "f-bacs~ecouflant~cantenaypinard~fr",
+      "spec": "gtfs",
+      "urls": {
+        "static_current": "https://www.data.gouv.fr/api/1/datasets/r/6246947e-4aed-442c-baef-a160465b76f1",
+        "static_historic": [
+          "https://transport.data.gouv.fr/resources/83579/download"
+        ]
+      },
+      "license": {
+        "spdx_identifier": "etalab-2.0",
+        "url": "https://transport.data.gouv.fr/datasets/bacs-de-ecouflant-cantenay-epinard-et-pruille"
+      },
+      "tags": {
+        "udata_dataset": "bacs-de-ecouflant-cantenay-epinard-et-pruille",
+        "udata_host": "www.data.gouv.fr"
+      }
+    },
+    {
+      "id": "f-elsa~seau~deslestat~fr~rt",
+      "spec": "gtfs-rt",
+      "urls": {
+        "realtime_trip_updates": "https://proxy.transport.data.gouv.fr/resource/fluo-tis-selestat-gtfs-rt-trip-update"
+      },
+      "license": {
+        "spdx_identifier": "etalab-2.0",
+        "url": "https://transport.data.gouv.fr/datasets/offre-de-transport-du-reseau-elsa-petr-selestat-alsace-centrale"
+      }
+    },
+    {
+      "id": "f-fluograndest68~seau~interurbain~rt",
+      "spec": "gtfs-rt",
+      "urls": {
+        "realtime_vehicle_positions": "https://proxy.transport.data.gouv.fr/resource/fluo-haut-rhin-68-gtfs-rt-vehicle-position",
+        "realtime_trip_updates": "https://proxy.transport.data.gouv.fr/resource/fluo-haut-rhin-68-gtfs-rt-trip-update",
+        "realtime_alerts": "https://proxy.transport.data.gouv.fr/resource/fluo-haut-rhin-68-gtfs-rt-alerts"
+      },
+      "license": {
+        "spdx_identifier": "etalab-2.0",
+        "url": "https://transport.data.gouv.fr/datasets/offre-de-transport-du-reseau-fluo-grand-est-haut-rhin-68"
+      }
+    },
+    {
+      "id": "f-forbus~seau~fr~rt",
+      "spec": "gtfs-rt",
+      "urls": {
+        "realtime_vehicle_positions": "https://proxy.transport.data.gouv.fr/resource/fluo-forbus-forbach-gtfs-rt-vehicle-position",
+        "realtime_trip_updates": "https://proxy.transport.data.gouv.fr/resource/fluo-forbus-forbach-gtfs-rt-trip-update"
+      },
+      "license": {
+        "spdx_identifier": "etalab-2.0",
+        "url": "https://transport.data.gouv.fr/datasets/fr-200052264-t0007-0000-1"
+      }
+    },
+    {
+      "id": "f-imagine~seau~depinal~fr~rt",
+      "spec": "gtfs-rt",
+      "urls": {
+        "realtime_trip_updates": "https://proxy.transport.data.gouv.fr/resource/fluo-imagine-epinal-gtfs-rt-trip-update"
+      },
+      "license": {
+        "spdx_identifier": "etalab-2.0",
+        "url": "https://transport.data.gouv.fr/datasets/fr-200052264-t0009-0000-1"
+      }
+    },
+    {
+      "id": "f-keolis~seau~riv~fr~rt",
+      "spec": "gtfs-rt",
+      "urls": {
+        "realtime_trip_updates": "https://proxy.transport.data.gouv.fr/resource/fluo-rivconnect-rives-de-moselle-gtfs-rt"
+      },
+      "license": {
+        "spdx_identifier": "etalab-2.0",
+        "url": "https://transport.data.gouv.fr/datasets/offre-de-transport-du-reseau-rivconnect-communaute-de-communes-rives-de-moselle"
+      }
+    },
+    {
+      "id": "f-mocacommunautdecommunescauxaustreberthe~seau~moca~rt",
+      "spec": "gtfs-rt",
+      "urls": {
+        "realtime_vehicle_positions": "https://proxy.transport.data.gouv.fr/resource/moca-caux-austreberthe-gtfs-rt-vehicle-position",
+        "realtime_trip_updates": "https://proxy.transport.data.gouv.fr/resource/moca-caux-austreberthe-gtfs-rt-trip-update",
+        "realtime_alerts": "https://proxy.transport.data.gouv.fr/resource/moca-caux-austreberthe-gtfs-rt"
+      },
+      "license": {
+        "spdx_identifier": "etalab-2.0",
+        "url": "https://transport.data.gouv.fr/datasets/moca-communaute-de-communes-caux-austreberthe"
+      }
+    },
+    {
+      "id": "f-mouvo~seau~mouv~fr~rt",
+      "spec": "gtfs-rt",
+      "urls": {
+        "realtime_trip_updates": "https://proxy.transport.data.gouv.fr/resource/fluo-mouveo-eprenay-gtfs-rt-trip-update"
+      },
+      "license": {
+        "spdx_identifier": "etalab-2.0",
+        "url": "https://transport.data.gouv.fr/datasets/fr-200052264-t0012-0000-1"
+      }
+    },
+    {
+      "id": "f-passo~seau~pass~fr~rt",
+      "spec": "gtfs-rt",
+      "urls": {
+        "realtime_trip_updates": "https://proxy.transport.data.gouv.fr/resource/fluo-passo-obernai-gtfs-rt-trip-update"
+      },
+      "license": {
+        "spdx_identifier": "etalab-2.0",
+        "url": "https://transport.data.gouv.fr/datasets/fr-200052264-t0041-0000-1"
+      }
+    },
+    {
+      "id": "f-paysdesecrins~seau~pays~fr~rt",
+      "spec": "gtfs-rt",
+      "urls": {
+        "realtime_vehicle_positions": "https://app.pysae.com/api/v2/groups/pays-des-ecrins/gtfs-rt",
+        "realtime_trip_updates": "https://app.pysae.com/api/v2/groups/pays-des-ecrins/gtfs-rt"
+      },
+      "license": {
+        "spdx_identifier": "etalab-2.0",
+        "url": "https://transport.data.gouv.fr/datasets/transports-en-commun-pays-des-ecrins"
+      }
+    },
+    {
+      "id": "f-sete~agglopole~mobilite~fr",
+      "spec": "gtfs",
+      "urls": {
+        "static_current": "https://drive.google.com/uc?export=download&id=1PUISUlg0tpVFTdr7NOzJ2w9KthNXpQNn"
+      },
+      "license": {
+        "spdx_identifier": "etalab-2.0",
+        "url": "https://transport.data.gouv.fr/datasets/reseau-bus-sete-agglopole-mobilite"
+      },
+      "operators": [
+        {
+          "onestop_id": "o-sete~agglopole~mobilite~fr",
+          "name": "Sète Agglopôle Mobilité",
+          "website": "https://www.mobilite.agglopole.fr/",
+          "associated_feeds": [
+            {
+              "feed_onestop_id": "f-sete~agglopole~mobilite~fr~rt"
+            }
+          ],
+          "tags": {
+            "wikidata_id": "Q3519640"
+          }
+        }
+      ]
+    },
+    {
+      "id": "f-sete~agglopole~mobilite~fr~rt",
+      "spec": "gtfs-rt",
+      "urls": {
+        "realtime_vehicle_positions": "https://sete.ceccli.com/gtfs/VehiclePositions.pb",
+        "realtime_trip_updates": "https://sete.ceccli.com/gtfs/TripUpdates.pb",
+        "realtime_alerts": "https://sete.ceccli.com/gtfs/Alerts.pb"
+      },
+      "license": {
+        "spdx_identifier": "etalab-2.0",
+        "url": "https://transport.data.gouv.fr/datasets/reseau-bus-sete-agglopole-mobilite"
+      }
+    },
+    {
+      "id": "f-sub~seau~moselleetmadon~fr~rt",
+      "spec": "gtfs-rt",
+      "urls": {
+        "realtime_trip_updates": "https://proxy.transport.data.gouv.fr/resource/fluo-sub-nancy-gtfs-rt-trip-update"
+      },
+      "license": {
+        "spdx_identifier": "etalab-2.0",
+        "url": "https://transport.data.gouv.fr/datasets/fr-200052264-t0039-0000-1"
+      }
+    }
+  ]
+}

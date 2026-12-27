@@ -1,0 +1,37 @@
+{
+ "languages": {
+  "ar": {
+   "lang": "ar",
+   "dir": "rtl",
+   "screens": {
+    "s-overview": 6405,
+    "s-series": 17791,
+    "s-comparison": 45255,
+    "s-sim": 8462,
+    "s-analyses": 88650,
+    "s-src": 5217
+   },
+   "analysesSeen": 121,
+   "controlsUsed": 192,
+   "missing": []
+  },
+  "en": {
+   "lang": "en",
+   "dir": "ltr",
+   "screens": {
+    "s-overview": 6967,
+    "s-series": 18157,
+    "s-comparison": 46102,
+    "s-sim": 8897,
+    "s-analyses": 95323,
+    "s-src": 5887
+   },
+   "analysesSeen": 121,
+   "controlsUsed": 384,
+   "missing": []
+  }
+ },
+ "errors": [],
+ "clicks": 384,
+ "passed": true
+}

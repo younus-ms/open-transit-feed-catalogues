@@ -1,0 +1,89 @@
+{
+  "$schema": "https://dmfr.transit.land/json-schema/dmfr.schema-v0.6.0.json",
+  "feeds": [
+    {
+      "id": "f-udb-tampereenjoukkoliikenne",
+      "spec": "gtfs",
+      "urls": {
+        "static_current": "https://data.itsfactory.fi/journeys/files/gtfs/latest/gtfs_tampere.zip",
+        "static_historic": [
+          "https://data.itsfactory.fi/journeys/files/gtfs/latest/gtfs_tampere.zip"
+        ]
+      },
+      "license": {
+        "spdx_identifier": "CC-BY-4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/deed.fi",
+        "use_without_attribution": "no",
+        "create_derived_product": "yes"
+      },
+      "operators": [
+        {
+          "onestop_id": "o-udb-tampereenjoukkoliikenne",
+          "name": "Tampereen joukkoliikenne",
+          "short_name": "Nysse",
+          "website": "https://nysse.fi",
+          "associated_feeds": [
+            {
+              "gtfs_agency_id": "Nysse"
+            },
+            {
+              "gtfs_agency_id": "1003",
+              "feed_onestop_id": "f-fintraffic~fi"
+            },
+            {
+              "gtfs_agency_id": "1004",
+              "feed_onestop_id": "f-fintraffic~fi"
+            },
+            {
+              "gtfs_agency_id": "1006",
+              "feed_onestop_id": "f-fintraffic~fi"
+            },
+            {
+              "gtfs_agency_id": "1007",
+              "feed_onestop_id": "f-fintraffic~fi"
+            },
+            {
+              "gtfs_agency_id": "1011",
+              "feed_onestop_id": "f-fintraffic~fi"
+            },
+            {
+              "gtfs_agency_id": "1016",
+              "feed_onestop_id": "f-fintraffic~fi"
+            },
+            {
+              "gtfs_agency_id": "1561",
+              "feed_onestop_id": "f-fintraffic~fi"
+            },
+            {
+              "gtfs_agency_id": "1858",
+              "feed_onestop_id": "f-fintraffic~fi"
+            },
+            {
+              "gtfs_agency_id": "3772",
+              "feed_onestop_id": "f-fintraffic~fi"
+            },
+            {
+              "gtfs_agency_id": "3774",
+              "feed_onestop_id": "f-fintraffic~fi"
+            },
+            {
+              "gtfs_agency_id": "3775",
+              "feed_onestop_id": "f-fintraffic~fi"
+            },
+            {
+              "gtfs_agency_id": "3805",
+              "feed_onestop_id": "f-fintraffic~fi"
+            },
+            {
+              "gtfs_agency_id": "3806",
+              "feed_onestop_id": "f-fintraffic~fi"
+            }
+          ],
+          "tags": {
+            "wikidata_id": "Q17474475"
+          }
+        }
+      ]
+    }
+  ]
+}

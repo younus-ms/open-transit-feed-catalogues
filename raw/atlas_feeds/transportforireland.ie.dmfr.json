@@ -1,0 +1,978 @@
+{
+  "$schema": "https://dmfr.transit.land/json-schema/dmfr.schema-v0.6.0.json",
+  "feeds": [
+    {
+      "id": "f-gc-aircoach",
+      "spec": "gtfs",
+      "urls": {
+        "static_current": "https://www.transportforireland.ie/transitData/Data/GTFS_Aircoach.zip",
+        "static_historic": [
+          "https://www.transportforireland.ie/transitData/google_transit_aircoach.zip"
+        ]
+      },
+      "license": {
+        "url": "https://data.gov.ie/licence",
+        "use_without_attribution": "no",
+        "create_derived_product": "yes",
+        "attribution_text": "Contains Irish Public Sector Data licensed under a Creative Commons Attribution 4.0 International (CC BY 4.0) licence."
+      },
+      "tags": {
+        "gtfs_data_exchange": "aircoach"
+      },
+      "operators": [
+        {
+          "onestop_id": "o-gc-aircoach",
+          "name": "Aircoach",
+          "website": "http://www.aircoach.ie"
+        }
+      ]
+    },
+    {
+      "id": "f-gc-citylink",
+      "spec": "gtfs",
+      "urls": {
+        "static_current": "https://www.transportforireland.ie/transitData/Data/GTFS_Citylink.zip",
+        "static_historic": [
+          "https://www.transportforireland.ie/transitData/google_transit_citylink.zip"
+        ]
+      },
+      "license": {
+        "url": "https://data.gov.ie/licence",
+        "use_without_attribution": "no",
+        "create_derived_product": "yes",
+        "attribution_text": "Contains Irish Public Sector Data licensed under a Creative Commons Attribution 4.0 International (CC BY 4.0) licence."
+      },
+      "operators": [
+        {
+          "onestop_id": "o-gc-citylink",
+          "name": "Citylink",
+          "website": "http://www.citylink.ie",
+          "associated_feeds": [
+            {
+              "gtfs_agency_id": "526"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f-gc-donegalcoastalcruises~arranmorecar~passengerferryservice~ar",
+      "spec": "gtfs",
+      "urls": {
+        "static_current": "https://www.transportforireland.ie/transitData/Data/GTFS_Ferry_Cable_Flight.zip",
+        "static_historic": [
+          "https://www.transportforireland.ie/transitData/google_transit_ferries.zip"
+        ]
+      },
+      "license": {
+        "url": "https://data.gov.ie/licence"
+      },
+      "operators": [
+        {
+          "onestop_id": "o-gc0v8gh-corkcountycouncil",
+          "name": "Dursey Island Cable Car",
+          "website": "http://www.durseyisland.ie/cable-car-timetable.html",
+          "associated_feeds": [
+            {
+              "gtfs_agency_id": "Cable"
+            }
+          ]
+        },
+        {
+          "onestop_id": "o-gc0vy9-bereislandferries",
+          "name": "Bere Island Ferries",
+          "website": "http://www.bereislandferries.com",
+          "associated_feeds": [
+            {
+              "gtfs_agency_id": "FY-BI"
+            }
+          ]
+        },
+        {
+          "onestop_id": "o-gc1kf7-vincentodriscoll",
+          "name": "Vincent O'Driscoll",
+          "website": "http://sherkinisland.eu/ferry",
+          "associated_feeds": [
+            {
+              "gtfs_agency_id": "FY-SI"
+            }
+          ]
+        },
+        {
+          "onestop_id": "o-gc1q02-whiddyislandferry",
+          "name": "Whiddy Island Ferry",
+          "website": "http://www.whiddyferry.com",
+          "associated_feeds": [
+            {
+              "gtfs_agency_id": "FY-WH"
+            }
+          ]
+        },
+        {
+          "onestop_id": "o-gc374-shannonferrygroup",
+          "name": "ShannonFerry Group",
+          "website": "http://www.shannonferries.com",
+          "associated_feeds": [
+            {
+              "gtfs_agency_id": "FY-SH"
+            }
+          ]
+        },
+        {
+          "onestop_id": "o-gc3j-doolinferries",
+          "name": "Doolin Ferries",
+          "website": "http://www.doolinferries.com",
+          "associated_feeds": [
+            {
+              "gtfs_agency_id": "FY-DO"
+            }
+          ]
+        },
+        {
+          "onestop_id": "o-gc3n-aranislandferries",
+          "name": "Aran Island Ferries",
+          "website": "http://aranislandferries.com",
+          "associated_feeds": [
+            {
+              "gtfs_agency_id": "FY-AI"
+            }
+          ]
+        },
+        {
+          "onestop_id": "o-gc4p42-doyleshippinggroup",
+          "name": "Cross River Ferry",
+          "website": "http://crossriverferries.ie",
+          "associated_feeds": [
+            {
+              "gtfs_agency_id": "FY-CR"
+            }
+          ]
+        },
+        {
+          "onestop_id": "o-gc711q-passageeastferrycompany",
+          "name": "Passage East Ferry Company",
+          "website": "http://www.passageferry.ie",
+          "associated_feeds": [
+            {
+              "gtfs_agency_id": "FY-PE"
+            }
+          ]
+        },
+        {
+          "onestop_id": "o-gc8bb-inishbofinislanddiscovery",
+          "name": "Inishbofin Island Discovery",
+          "website": "http://inishbofinislanddiscovery.com",
+          "associated_feeds": [
+            {
+              "gtfs_agency_id": "FY-IB"
+            }
+          ]
+        },
+        {
+          "onestop_id": "o-gc8cy-theclareislandferrycompany",
+          "name": "The Clare Island Ferry Company",
+          "website": "http://www.clareislandferry.com",
+          "associated_feeds": [
+            {
+              "gtfs_agency_id": "FY-CI"
+            }
+          ]
+        },
+        {
+          "onestop_id": "o-gccbz-arranmorecar~passengerferryservice",
+          "name": "Arranmore Car & Passenger Ferry Service",
+          "website": "http://arranmoreferry.com",
+          "associated_feeds": [
+            {
+              "gtfs_agency_id": "FY-AR"
+            }
+          ]
+        },
+        {
+          "onestop_id": "o-gcf1-donegalcoastalcruises",
+          "name": "Donegal Coastal Cruises",
+          "website": "http://www.toryislandferry.com/AboutUs.htm",
+          "associated_feeds": [
+            {
+              "gtfs_agency_id": "FY-TO"
+            }
+          ]
+        },
+        {
+          "onestop_id": "o-gcsj3d-strangfordferry",
+          "name": "Strangford Ferry",
+          "website": "https://www.nidirect.gov.uk/articles/strangford-ferry-timetable",
+          "associated_feeds": [
+            {
+              "gtfs_agency_id": "FY-SL"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f-gc3x-citydirect",
+      "spec": "gtfs",
+      "urls": {
+        "static_current": "https://www.transportforireland.ie/transitData/Data/GTFS_City_Direct.zip",
+        "static_historic": [
+          "https://www.transportforireland.ie/transitData/google_transit_citydirect.zip"
+        ]
+      },
+      "license": {
+        "url": "https://data.gov.ie/licence",
+        "use_without_attribution": "no",
+        "create_derived_product": "yes",
+        "attribution_text": "Contains Irish Public Sector Data licensed under a Creative Commons Attribution 4.0 International (CC BY 4.0) licence."
+      },
+      "operators": [
+        {
+          "onestop_id": "o-gc3x-citydirect",
+          "name": "City Direct",
+          "website": "https://citydirect.ie/"
+        }
+      ]
+    },
+    {
+      "id": "f-gc6-bernardkavanagh~sons",
+      "spec": "gtfs",
+      "urls": {
+        "static_current": "https://www.transportforireland.ie/transitData/Data/GTFS_Bernard_Kavanagh.zip",
+        "static_historic": [
+          "https://www.transportforireland.ie/transitData/google_transit_bkavanagh.zip"
+        ]
+      },
+      "license": {
+        "url": "https://data.gov.ie/licence",
+        "use_without_attribution": "no",
+        "create_derived_product": "yes",
+        "attribution_text": "Contains Irish Public Sector Data licensed under a Creative Commons Attribution 4.0 International (CC BY 4.0) licence."
+      },
+      "operators": [
+        {
+          "onestop_id": "o-gc6-bernardkavanagh~sons",
+          "name": "Bernard Kavanagh & Sons",
+          "website": "http://www.bernardkavanaghcoaches.com",
+          "associated_feeds": [
+            {
+              "gtfs_agency_id": "026"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f-gc6-dublincoach",
+      "spec": "gtfs",
+      "urls": {
+        "static_current": "https://www.transportforireland.ie/transitData/Data/GTFS_Dublin_Coach.zip",
+        "static_historic": [
+          "https://www.transportforireland.ie/transitData/google_transit_dublincoach.zip"
+        ]
+      },
+      "license": {
+        "url": "https://data.gov.ie/licence",
+        "use_without_attribution": "no",
+        "create_derived_product": "yes",
+        "attribution_text": "Contains Irish Public Sector Data licensed under a Creative Commons Attribution 4.0 International (CC BY 4.0) licence."
+      },
+      "operators": [
+        {
+          "onestop_id": "o-gc6-dublincoach",
+          "name": "Dublin Coach",
+          "website": "http://dublincoach.ie"
+        }
+      ]
+    },
+    {
+      "id": "f-gc6-johnkearns",
+      "spec": "gtfs",
+      "urls": {
+        "static_current": "https://www.transportforireland.ie/transitData/Data/GTFS_Kearns_Transport.zip",
+        "static_historic": [
+          "https://www.transportforireland.ie/transitData/google_transit_kearns.zip"
+        ]
+      },
+      "license": {
+        "url": "https://data.gov.ie/licence",
+        "use_without_attribution": "no",
+        "create_derived_product": "yes",
+        "attribution_text": "Contains Irish Public Sector Data licensed under a Creative Commons Attribution 4.0 International (CC BY 4.0) licence."
+      },
+      "operators": [
+        {
+          "onestop_id": "o-gc6-johnkearns",
+          "name": "John Kearns",
+          "website": "http://www.kearnstransport.com",
+          "associated_feeds": [
+            {
+              "gtfs_agency_id": "240"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f-gc6-locallinkcarlowkilkenny~locallinkcork~locallinkkildare~loc",
+      "spec": "gtfs",
+      "urls": {
+        "static_current": "https://www.transportforireland.ie/transitData/Data/GTFS_Local_Link.zip",
+        "static_historic": [
+          "https://www.transportforireland.ie/transitData/google_transit_locallink.zip"
+        ]
+      },
+      "operators": [
+        {
+          "onestop_id": "o-gc61-locallinkcork",
+          "name": "Local Link - Cork",
+          "website": "https://locallink.ie",
+          "associated_feeds": [
+            {
+              "gtfs_agency_id": "LLCK"
+            }
+          ]
+        },
+        {
+          "onestop_id": "o-gc69-locallinkcarlowkilkenny",
+          "name": "Local Link - Carlow Kilkenny",
+          "website": "https://locallink.ie",
+          "associated_feeds": [
+            {
+              "gtfs_agency_id": "LLCWKK"
+            }
+          ]
+        },
+        {
+          "onestop_id": "o-gc75-locallinkwexford",
+          "name": "Local Link - Wexford",
+          "website": "https://locallink.ie",
+          "associated_feeds": [
+            {
+              "gtfs_agency_id": "LLWX"
+            }
+          ]
+        },
+        {
+          "onestop_id": "o-gc7j-locallinkkildare",
+          "name": "Local Link - Kildare",
+          "website": "https://locallink.ie",
+          "associated_feeds": [
+            {
+              "gtfs_agency_id": "LLKE"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f-gc6-slievebloomcoachtours",
+      "spec": "gtfs",
+      "urls": {
+        "static_current": "https://www.transportforireland.ie/transitData/Data/GTFS_Slieve_Bloom.zip",
+        "static_historic": [
+          "https://www.transportforireland.ie/transitData/google_transit_sbloom.zip"
+        ]
+      },
+      "license": {
+        "url": "https://data.gov.ie/licence",
+        "use_without_attribution": "no",
+        "create_derived_product": "yes",
+        "attribution_text": "Contains Irish Public Sector Data licensed under a Creative Commons Attribution 4.0 International (CC BY 4.0) licence."
+      },
+      "operators": [
+        {
+          "onestop_id": "o-gc6-slievebloomcoachtours",
+          "name": "Slieve Bloom Coach Tours",
+          "website": "http://www.slievebloomcoaches.ie",
+          "associated_feeds": [
+            {
+              "gtfs_agency_id": "700"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f-gc7-wexfordbus",
+      "spec": "gtfs",
+      "urls": {
+        "static_current": "https://www.transportforireland.ie/transitData/Data/GTFS_Wexford_Bus.zip",
+        "static_historic": [
+          "https://www.transportforireland.ie/transitData/google_transit_wexfordbus.zip"
+        ]
+      },
+      "license": {
+        "url": "https://data.gov.ie/licence",
+        "use_without_attribution": "no",
+        "create_derived_product": "yes",
+        "attribution_text": "Contains Irish Public Sector Data licensed under a Creative Commons Attribution 4.0 International (CC BY 4.0) licence."
+      },
+      "operators": [
+        {
+          "onestop_id": "o-gc7-wexfordbus",
+          "name": "Wexford Bus",
+          "website": "http://wexfordbus.com",
+          "associated_feeds": [
+            {
+              "gtfs_agency_id": "587"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f-gc7h-jjkavanagh~sons",
+      "spec": "gtfs",
+      "urls": {
+        "static_current": "https://www.transportforireland.ie/transitData/Data/GTFS_JJ_Kavanagh.zip",
+        "static_historic": [
+          "https://www.transportforireland.ie/transitData/google_transit_jjkavanagh.zip"
+        ]
+      },
+      "license": {
+        "url": "https://data.gov.ie/licence",
+        "use_without_attribution": "no",
+        "create_derived_product": "yes",
+        "attribution_text": "Contains Irish Public Sector Data licensed under a Creative Commons Attribution 4.0 International (CC BY 4.0) licence."
+      },
+      "operators": [
+        {
+          "onestop_id": "o-gc7h-jjkavanagh~sons",
+          "supersedes_ids": [
+            "o-gc7-jjkavanagh"
+          ],
+          "name": "J.J.Kavanagh & Sons",
+          "website": "http://jjkavanagh.ie",
+          "associated_feeds": [
+            {
+              "gtfs_agency_id": "293"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f-gc7x-expressbus",
+      "spec": "gtfs",
+      "urls": {
+        "static_current": "https://www.transportforireland.ie/transitData/Data/GTFS_Express_Bus.zip",
+        "static_historic": [
+          "https://www.transportforireland.ie/transitData/google_transit_expressbus.zip"
+        ]
+      },
+      "license": {
+        "url": "https://data.gov.ie/licence",
+        "use_without_attribution": "no",
+        "create_derived_product": "yes",
+        "attribution_text": "Contains Irish Public Sector Data licensed under a Creative Commons Attribution 4.0 International (CC BY 4.0) licence."
+      },
+      "operators": [
+        {
+          "onestop_id": "o-gc7x-expressbus",
+          "name": "Express Bus",
+          "website": "http://www.expressbus.ie"
+        }
+      ]
+    },
+    {
+      "id": "f-gc7x-nitelinkdublinbus",
+      "spec": "gtfs",
+      "urls": {
+        "static_current": "https://www.transportforireland.ie/transitData/Data/GTFS_Nitelink.zip",
+        "static_historic": [
+          "https://www.transportforireland.ie/transitData/google_transit_nitelink.zip"
+        ]
+      },
+      "license": {
+        "url": "https://data.gov.ie/licence",
+        "use_without_attribution": "no",
+        "create_derived_product": "yes",
+        "attribution_text": "Contains Irish Public Sector Data licensed under a Creative Commons Attribution 4.0 International (CC BY 4.0) licence."
+      },
+      "operators": [
+        {
+          "onestop_id": "o-gc7x-nitelinkdublinbus",
+          "name": "Dublin Bus Nitelink",
+          "website": "http://www.transportforireland.ie",
+          "associated_feeds": [
+            {
+              "gtfs_agency_id": "NTLK"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f-gc7x-swordsexpress",
+      "spec": "gtfs",
+      "urls": {
+        "static_current": "https://www.transportforireland.ie/transitData/Data/GTFS_Swords_Express.zip",
+        "static_historic": [
+          "https://www.transportforireland.ie/transitData/google_transit_swordsexpress.zip"
+        ]
+      },
+      "license": {
+        "url": "https://data.gov.ie/licence",
+        "use_without_attribution": "no",
+        "create_derived_product": "yes",
+        "attribution_text": "Contains Irish Public Sector Data licensed under a Creative Commons Attribution 4.0 International (CC BY 4.0) licence."
+      },
+      "operators": [
+        {
+          "onestop_id": "o-gc7x-swordsexpress",
+          "name": "Swords Express",
+          "website": "http://www.swordsexpress.com",
+          "associated_feeds": [
+            {
+              "gtfs_agency_id": "135"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f-gc9-mcgrathcoaches",
+      "spec": "gtfs",
+      "urls": {
+        "static_current": "https://www.transportforireland.ie/transitData/Data/GTFS_McGrath.zip",
+        "static_historic": [
+          "https://www.transportforireland.ie/transitData/google_transit_mcgrath.zip"
+        ]
+      },
+      "license": {
+        "url": "https://data.gov.ie/licence",
+        "use_without_attribution": "no",
+        "create_derived_product": "yes",
+        "attribution_text": "Contains Irish Public Sector Data licensed under a Creative Commons Attribution 4.0 International (CC BY 4.0) licence."
+      },
+      "operators": [
+        {
+          "onestop_id": "o-gc9-mcgrathcoaches",
+          "name": "McGrath Coaches",
+          "website": "http://mcgrathcoaches.com",
+          "associated_feeds": [
+            {
+              "gtfs_agency_id": "363"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f-gce-matthewscoachhire",
+      "spec": "gtfs",
+      "urls": {
+        "static_current": "https://www.transportforireland.ie/transitData/Data/GTFS_Matthews.zip",
+        "static_historic": [
+          "https://www.transportforireland.ie/transitData/google_transit_matthews.zip"
+        ]
+      },
+      "license": {
+        "url": "https://data.gov.ie/licence",
+        "use_without_attribution": "no",
+        "create_derived_product": "yes",
+        "attribution_text": "Contains Irish Public Sector Data licensed under a Creative Commons Attribution 4.0 International (CC BY 4.0) licence."
+      },
+      "operators": [
+        {
+          "onestop_id": "o-gce-matthewscoachhire",
+          "name": "Matthews Coach Hire",
+          "website": "http://www.matthews.ie",
+          "associated_feeds": [
+            {
+              "gtfs_agency_id": "573"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f-national~transport~authority~ie~rt",
+      "spec": "gtfs-rt",
+      "urls": {
+        "realtime_vehicle_positions": "https://api.nationaltransport.ie/gtfsr/v2/Vehicles",
+        "realtime_trip_updates": "https://api.nationaltransport.ie/gtfsr/v2/TripUpdates"
+      },
+      "license": {
+        "url": "https://developer.nationaltransport.ie/usagepolicy"
+      },
+      "authorization": {
+        "type": "header",
+        "param_name": "x-api-key",
+        "info_url": "https://developer.nationaltransport.ie/"
+      }
+    },
+    {
+      "id": "f-small~operators~ie",
+      "supersedes_ids": [
+        "f-gc-mcnultycoaches~johnodonoghue~sons~patrickgallagherchurchill",
+        "f-ashbourneconnect~ie",
+        "f-corduff~ie",
+        "f-westlink~coaches~ie",
+        "f-gc3-burkesbus",
+        "f-gc3d-catherinemadigan",
+        "f-gc3f-josephfoley~michaeldonegan",
+        "f-gc76-michaelgray",
+        "f-gc9-busfedateoranta",
+        "f-gc9-farragherinternationaltravelservices",
+        "f-gcd-johnmcginley",
+        "f-gcd-john~michaelmcgeehan",
+        "f-gce-collinscoaches",
+        "f-gce7n-halpennytransport",
+        "f-gcf-josephmangan",
+        "f-gcf2-seamusdoherty",
+        "f-gc317-traleepeoplesbusservice",
+        "f-gc6v-pjmartley",
+        "f-gc3y-michaelhealy",
+        "f-gc6u-kbuggycoaches",
+        "f-dublin~express~ie"
+      ],
+      "spec": "gtfs",
+      "urls": {
+        "static_current": "https://www.transportforireland.ie/transitData/Data/GTFS_Small_Operators.zip"
+      },
+      "license": {
+        "url": "https://data.gov.ie/licence",
+        "use_without_attribution": "no",
+        "create_derived_product": "yes",
+        "attribution_text": "Contains Irish Public Sector Data licensed under a Creative Commons Attribution 4.0 International (CC BY 4.0) licence."
+      },
+      "operators": [
+        {
+          "onestop_id": "o-gc1-donalharrington",
+          "name": "Donal Harrington Coach Service",
+          "short_name": "West Cork Coaches",
+          "website": "http://westcorkcoaches.com",
+          "associated_feeds": [
+            {
+              "gtfs_agency_id": "610"
+            }
+          ]
+        },
+        {
+          "onestop_id": "o-gc3-burkesbus",
+          "name": "Burkesbus",
+          "website": "http://www.burkesbus.com",
+          "associated_feeds": [
+            {
+              "gtfs_agency_id": "200"
+            }
+          ]
+        },
+        {
+          "onestop_id": "o-gc317-traleepeoplesbusservice",
+          "name": "Tralee Peoples Bus Service",
+          "website": "http://www.transportforireland.ie",
+          "associated_feeds": [
+            {
+              "gtfs_agency_id": "1024"
+            }
+          ]
+        },
+        {
+          "onestop_id": "o-gc3cg-josephfoley",
+          "name": "Joseph Foley",
+          "website": "http://www.transportforireland.ie",
+          "associated_feeds": [
+            {
+              "gtfs_agency_id": "593"
+            }
+          ]
+        },
+        {
+          "onestop_id": "o-gc3d-catherinemadigan",
+          "name": "Catherine Madigan",
+          "website": "http://www.transportforireland.ie",
+          "associated_feeds": [
+            {
+              "gtfs_agency_id": "619"
+            }
+          ]
+        },
+        {
+          "onestop_id": "o-gc3y-michaelhealy",
+          "name": "Michael Healy",
+          "website": "http://healybus.com",
+          "associated_feeds": [
+            {
+              "gtfs_agency_id": "1059"
+            }
+          ]
+        },
+        {
+          "onestop_id": "o-gc6v-pjmartley",
+          "name": "PJ Martley",
+          "short_name": "Martleys",
+          "website": "http://www.martleys.com",
+          "associated_feeds": [
+            {
+              "gtfs_agency_id": "940"
+            }
+          ]
+        },
+        {
+          "onestop_id": "o-gc6xj-brendanobuggy",
+          "supersedes_ids": [
+            "o-gc6u-kbuggycoaches"
+          ],
+          "name": "K Buggy Coaches",
+          "website": "http://www.transportforireland.ie",
+          "associated_feeds": [
+            {
+              "gtfs_agency_id": "754"
+            }
+          ]
+        },
+        {
+          "onestop_id": "o-gc7-ardcavancoachtours",
+          "name": "Ardcavan Coach Tours",
+          "website": "http://ardcavan.com",
+          "associated_feeds": [
+            {
+              "gtfs_agency_id": "214"
+            }
+          ]
+        },
+        {
+          "onestop_id": "o-gc76-michaelgray",
+          "name": "Michael Gray",
+          "website": "http://www.transportforireland.ie",
+          "associated_feeds": [
+            {
+              "gtfs_agency_id": "620"
+            }
+          ]
+        },
+        {
+          "onestop_id": "o-gc7e3-johnroche",
+          "name": "John Roche",
+          "website": "http://www.transportforireland.ie",
+          "associated_feeds": [
+            {
+              "gtfs_agency_id": "1014"
+            }
+          ]
+        },
+        {
+          "onestop_id": "o-gc9-busfedateoranta",
+          "name": "Bus Feda Teoranta",
+          "website": "http://busfeda.ie",
+          "associated_feeds": [
+            {
+              "gtfs_agency_id": "967"
+            }
+          ]
+        },
+        {
+          "onestop_id": "o-gc9-farragherinternationaltravelservices",
+          "name": "Farragher International Travel Services",
+          "website": "http://www.transportforireland.ie",
+          "associated_feeds": [
+            {
+              "gtfs_agency_id": "351"
+            }
+          ]
+        },
+        {
+          "onestop_id": "o-gcd-johnmcginley",
+          "name": "John McGinley Coaches",
+          "website": "http://www.johnmcginley.com",
+          "associated_feeds": [
+            {
+              "gtfs_agency_id": "609"
+            }
+          ]
+        },
+        {
+          "onestop_id": "o-gcd-mcgeehan~coaches",
+          "name": "McGeehan Coaches",
+          "website": "http://mcgeehancoaches.com",
+          "associated_feeds": [
+            {
+              "gtfs_agency_id": "219"
+            }
+          ]
+        },
+        {
+          "onestop_id": "o-gcde-leydoncoaches",
+          "name": "Leydon Coaches",
+          "website": "http://www.transportforireland.ie",
+          "associated_feeds": [
+            {
+              "gtfs_agency_id": "1011"
+            }
+          ]
+        },
+        {
+          "onestop_id": "o-gce-collinscoaches",
+          "name": "Collins Coaches",
+          "website": "http://www.collinscoaches.ie",
+          "associated_feeds": [
+            {
+              "gtfs_agency_id": "866"
+            }
+          ]
+        },
+        {
+          "onestop_id": "o-gce-mcconnonsbuses",
+          "name": "McConnon's Buses",
+          "website": "http://www.mcconnonsbuses.com",
+          "associated_feeds": [
+            {
+              "gtfs_agency_id": "690"
+            }
+          ]
+        },
+        {
+          "onestop_id": "o-gce7n-halpennytransport",
+          "name": "Halpenny Transport",
+          "website": "http://www.halpennytravel.com",
+          "associated_feeds": [
+            {
+              "gtfs_agency_id": "291"
+            }
+          ]
+        },
+        {
+          "onestop_id": "o-gcf-josephmangan",
+          "name": "Joseph Mangan",
+          "website": "http://www.mangantours.ie",
+          "associated_feeds": [
+            {
+              "gtfs_agency_id": "514"
+            }
+          ]
+        },
+        {
+          "onestop_id": "o-gcf2-seamusdoherty",
+          "name": "Seamus Doherty",
+          "website": "http://www.transportforireland.ie",
+          "associated_feeds": [
+            {
+              "gtfs_agency_id": "132"
+            }
+          ]
+        },
+        {
+          "onestop_id": "o-gcf3-patrickgallagherchurchill",
+          "name": "Patrick Gallagher Travel",
+          "website": "http://www.patrickgallaghertravel.com",
+          "associated_feeds": [
+            {
+              "gtfs_agency_id": "312"
+            }
+          ]
+        },
+        {
+          "onestop_id": "o-gcf9-mcgonaglebusandcoachhire",
+          "name": "McGonagle Bus & Coach Hire",
+          "website": "http://www.mcgonaglebushire.com",
+          "associated_feeds": [
+            {
+              "gtfs_agency_id": "1030"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f-transport~for~ireland~realtime~operators",
+      "supersedes_ids": [
+        "f-gc7-dublinbus",
+        "f-goahead~ie",
+        "f-gc-busÉireann",
+        "f-gc7x-luas",
+        "f-gc6-irishrail~irishrail~irishrail~irishrail",
+        "f-waterford~ie",
+        "f-goacommuter~ie",
+        "f-goaodma~ie"
+      ],
+      "spec": "gtfs",
+      "urls": {
+        "static_current": "https://www.transportforireland.ie/transitData/Data/GTFS_Realtime.zip"
+      },
+      "license": {
+        "url": "https://data.gov.ie/licence",
+        "use_without_attribution": "no",
+        "create_derived_product": "yes",
+        "attribution_text": "Contains Irish Public Sector Data licensed under a Creative Commons Attribution 4.0 International (CC BY 4.0) licence."
+      },
+      "operators": [
+        {
+          "onestop_id": "o-gc-buséireann",
+          "supersedes_ids": [
+            "o-gc-busÉireann"
+          ],
+          "name": "Bus Éireann",
+          "website": "https://www.buseireann.ie",
+          "associated_feeds": [
+            {
+              "gtfs_agency_id": "2"
+            },
+            {
+              "gtfs_agency_id": "WFRD"
+            },
+            {
+              "feed_onestop_id": "f-national~transport~authority~ie~rt"
+            }
+          ]
+        },
+        {
+          "onestop_id": "o-gc-irishrail",
+          "name": "Iarnród Éireann / Irish Rail",
+          "website": "https://www.irishrail.ie/en-ie/",
+          "associated_feeds": [
+            {
+              "gtfs_agency_id": "IR"
+            },
+            {
+              "feed_onestop_id": "f-national~transport~authority~ie~rt"
+            }
+          ]
+        },
+        {
+          "onestop_id": "o-gc7-dublinbus",
+          "name": "Bus Átha Cliath - Dublin Bus",
+          "website": "https://www.dublinbus.ie/",
+          "associated_feeds": [
+            {
+              "gtfs_agency_id": "1"
+            },
+            {
+              "feed_onestop_id": "f-national~transport~authority~ie~rt"
+            }
+          ]
+        },
+        {
+          "onestop_id": "o-gc7x-luas",
+          "name": "LUAS",
+          "website": "https://luas.ie",
+          "associated_feeds": [
+            {
+              "gtfs_agency_id": "10000"
+            },
+            {
+              "feed_onestop_id": "f-national~transport~authority~ie~rt"
+            }
+          ]
+        },
+        {
+          "onestop_id": "o-go~ahead~ireland",
+          "name": "Go-Ahead Ireland",
+          "website": "https://www.goaheadireland.ie/",
+          "associated_feeds": [
+            {
+              "gtfs_agency_id": "3"
+            },
+            {
+              "gtfs_agency_id": "03C"
+            },
+            {
+              "feed_onestop_id": "f-national~transport~authority~ie~rt"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

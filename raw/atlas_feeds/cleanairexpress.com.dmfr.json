@@ -1,0 +1,27 @@
+{
+  "$schema": "https://dmfr.transit.land/json-schema/dmfr.schema-v0.6.0.json",
+  "feeds": [
+    {
+      "id": "f-clean~air~express~ca~us",
+      "spec": "gtfs",
+      "urls": {
+        "static_current": "https://cleanairexpress.com/wp-content/uploads/GTFS.zip"
+      },
+      "tags": {
+        "calitp_dataset_id": "recLhUJUDjFXcmOte"
+      },
+      "operators": [
+        {
+          "onestop_id": "o-clean~air~express~ca~us",
+          "name": "Clean Air Express",
+          "website": "http://www.cleanairexpress.com",
+          "tags": {
+            "calitp_organization_id": "recBiunkSvSVhXa6J",
+            "us_ntd_id": "90303",
+            "wikidata_id": "Q7419215"
+          }
+        }
+      ]
+    }
+  ]
+}

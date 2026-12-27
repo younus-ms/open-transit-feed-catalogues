@@ -1,0 +1,5980 @@
+[
+{
+"provider_slug": "10-15-transit",
+"provider": "10-15 Transit",
+"location": "Ottumwa, IA 52501, USA",
+"loc_slug": "642-ottumwa-ia-52501-usa",
+"page": 1
+},
+{
+"provider_slug": "128-business-council",
+"provider": "128 Business Council",
+"location": "Waltham, MA, USA",
+"loc_slug": "564-waltham-ma-usa",
+"page": 1
+},
+{
+"provider_slug": "9-town-transit",
+"provider": "9 Town Transit",
+"location": "Middlesex County, CT, USA",
+"loc_slug": "554-middlesex-county-ct-usa",
+"page": 1
+},
+{
+"provider_slug": "aachener-verkehrsverbund",
+"provider": "Aachener Verkehrsverbund",
+"location": "Aachen, Germany",
+"loc_slug": "606-aachen-germany",
+"page": 1
+},
+{
+"provider_slug": "abq-ride",
+"provider": "ABQ Ride",
+"location": "Albuquerque, NM, USA",
+"loc_slug": "81-albuquerque-nm-usa",
+"page": 1
+},
+{
+"provider_slug": "action-buses",
+"provider": "Action Buses",
+"location": "Canberra ACT, Australia",
+"loc_slug": "8-canberra-act-australia",
+"page": 1
+},
+{
+"provider_slug": "ac-transit",
+"provider": "AC Transit",
+"location": "Oakland, CA, USA",
+"loc_slug": "69-oakland-ca-usa",
+"page": 1
+},
+{
+"provider_slug": "actv",
+"provider": "ACTV",
+"location": "Venice, Italy",
+"loc_slug": "471-venice-italy",
+"page": 1
+},
+{
+"provider_slug": "addison-county-transit",
+"provider": "Addison County Transit",
+"location": "Addison County, VT, USA",
+"loc_slug": "416-addison-county-vt-usa",
+"page": 1
+},
+{
+"provider_slug": "adelaide-metro",
+"provider": "Adelaide Metro",
+"location": "Adelaide SA, Australia",
+"loc_slug": "4-adelaide-sa-australia",
+"page": 1
+},
+{
+"provider_slug": "advance-transit",
+"provider": "Advance Transit",
+"location": "Hartford, VT, USA",
+"loc_slug": "417-hartford-vt-usa",
+"page": 1
+},
+{
+"provider_slug": "agence-metropolitaine-de-transport",
+"provider": "Agence métropolitaine de transport",
+"location": "Montreal, QC, Canada",
+"loc_slug": "56-montreal-qc-canada",
+"page": 1
+},
+{
+"provider_slug": "agenzia-mobilita-ambiente-territorio",
+"provider": "Agenzia Mobilità Ambiente Territorio",
+"location": "Milan, Italy",
+"loc_slug": "247-milan-italy",
+"page": 1
+},
+{
+"provider_slug": "airport-valet-express",
+"provider": "Airport Valet Express",
+"location": "Bakersfield, CA, USA",
+"loc_slug": "246-bakersfield-ca-usa",
+"page": 1
+},
+{
+"provider_slug": "air-pullman-s-p-a",
+"provider": "Air Pullman S.p.A.",
+"location": "Milan, Italy",
+"loc_slug": "247-milan-italy",
+"page": 1
+},
+{
+"provider_slug": "albany-transit-system",
+"provider": "Albany Transit System",
+"location": "Albany, OR, USA",
+"loc_slug": "328-albany-or-usa",
+"page": 1
+},
+{
+"provider_slug": "alcaldia-esteli",
+"provider": "Alcaldía Estelí",
+"location": "Esteli, Nicaragua",
+"loc_slug": "725-esteli-nicaragua",
+"page": 1
+},
+{
+"provider_slug": "alcatraz-cruises-hornblower",
+"provider": "Alcatraz Cruises - Hornblower",
+"location": "San Francisco, CA, USA",
+"loc_slug": "68-san-francisco-ca-usa",
+"page": 1
+},
+{
+"provider_slug": "alexandria-transit-company",
+"provider": "Alexandria Transit Company",
+"location": "Alexandria, VA, USA",
+"loc_slug": "324-alexandria-va-usa",
+"page": 1
+},
+{
+"provider_slug": "alhambra-community-transit",
+"provider": "Alhambra Community Transit",
+"location": "California, USA",
+"loc_slug": "67-california-usa",
+"page": 1
+},
+{
+"provider_slug": "alilaguna",
+"provider": "Alilaguna",
+"location": "Venice, Italy",
+"loc_slug": "471-venice-italy",
+"page": 1
+},
+{
+"provider_slug": "allegany-county-transit",
+"provider": "Allegany County Transit",
+"location": "Allegany, MD, USA",
+"loc_slug": "134-allegany-md-usa",
+"page": 1
+},
+{
+"provider_slug": "all-points-transit",
+"provider": "All Points Transit",
+"location": "Colorado, USA",
+"loc_slug": "107-colorado-usa",
+"page": 1
+},
+{
+"provider_slug": "altamont-corridor-express",
+"provider": "Altamont Corridor Express",
+"location": "Stockton, CA, USA",
+"loc_slug": "252-stockton-ca-usa",
+"page": 1
+},
+{
+"provider_slug": "amador-transit",
+"provider": "Amador Transit",
+"location": "Amador County, CA, USA",
+"loc_slug": "297-amador-county-ca-usa",
+"page": 1
+},
+{
+"provider_slug": "amarillo-city-transit",
+"provider": "Amarillo City Transit",
+"location": "Amarillo, TX, USA",
+"loc_slug": "740-amarillo-tx-usa",
+"page": 2
+},
+{
+"provider_slug": "amat-palermo-spa",
+"provider": "Amat Palermo SpA",
+"location": "Palermo, Italy",
+"loc_slug": "399-palermo-italy",
+"page": 2
+},
+{
+"provider_slug": "amazon",
+"provider": "Amazon",
+"location": "Seattle, WA, USA",
+"loc_slug": "66-seattle-wa-usa",
+"page": 2
+},
+{
+"provider_slug": "amb-mobilitat",
+"provider": "AMB Mobilitat",
+"location": "Barcelona, Spain",
+"loc_slug": "669-barcelona-spain",
+"page": 2
+},
+{
+"provider_slug": "amt-genova",
+"provider": "AMT Genova",
+"location": "Genoa, Metropolitan City of Genoa, Italy",
+"loc_slug": "677-genoa-metropolitan-city-of-genoa-italy",
+"page": 2
+},
+{
+"provider_slug": "amtrak",
+"provider": "Amtrak",
+"location": "United States",
+"loc_slug": "31-united-states",
+"page": 2
+},
+{
+"provider_slug": "anaheim-resort-transportation",
+"provider": "Anaheim Resort Transportation",
+"location": "Anaheim, CA, USA",
+"loc_slug": "312-anaheim-ca-usa",
+"page": 2
+},
+{
+"provider_slug": "angel-island-ferry",
+"provider": "Angel Island Ferry",
+"location": "San Francisco, CA, USA",
+"loc_slug": "68-san-francisco-ca-usa",
+"page": 2
+},
+{
+"provider_slug": "annapolis-transit",
+"provider": "Annapolis Transit",
+"location": "Annapolis, MD, USA",
+"loc_slug": "424-annapolis-md-usa",
+"page": 2
+},
+{
+"provider_slug": "ann-arbor-transportation-authority",
+"provider": "Ann Arbor Area Transportation Authority",
+"location": "Ann Arbor, MI, USA",
+"loc_slug": "136-ann-arbor-mi-usa",
+"page": 2
+},
+{
+"provider_slug": "arcadia-transit",
+"provider": "Arcadia Transit",
+"location": "California, USA",
+"loc_slug": "67-california-usa",
+"page": 2
+},
+{
+"provider_slug": "arcata-mad-river-transit-system",
+"provider": "Arcata & Mad River Transit System",
+"location": "Humboldt County, CA, USA",
+"loc_slug": "137-humboldt-county-ca-usa",
+"page": 2
+},
+{
+"provider_slug": "arlington-transit",
+"provider": "Arlington Transit",
+"location": "Arlington, VA, USA",
+"loc_slug": "139-arlington-va-usa",
+"page": 2
+},
+{
+"provider_slug": "artxanda-funicular",
+"provider": "Artxanda Funicular",
+"location": "Bilbao, Biscay, Spain",
+"loc_slug": "484-bilbao-biscay-spain",
+"page": 2
+},
+{
+"provider_slug": "arvin-transit",
+"provider": "Arvin Transit",
+"location": "California, USA",
+"loc_slug": "67-california-usa",
+"page": 2
+},
+{
+"provider_slug": "asheville-transit-service",
+"provider": "Asheville Transit Service",
+"location": "Asheville, NC, USA",
+"loc_slug": "141-asheville-nc-usa",
+"page": 2
+},
+{
+"provider_slug": "association-of-train-operating-companies",
+"provider": "Association of Train Operating Companies",
+"location": "United Kingdom",
+"loc_slug": "177-united-kingdom",
+"page": 2
+},
+{
+"provider_slug": "athens-public-transit",
+"provider": "Athens Public Transit",
+"location": "Athens, OH 45701, USA",
+"loc_slug": "216-athens-oh-45701-usa",
+"page": 2
+},
+{
+"provider_slug": "athens-urban-transport-organisation",
+"provider": "Athens Urban Transport Organisation",
+"location": "Athens, Greece",
+"loc_slug": "432-athens-greece",
+"page": 2
+},
+{
+"provider_slug": "atomic-city-transit",
+"provider": "Atomic City Transit",
+"location": "Los Alamos, NM 87544, USA",
+"loc_slug": "732-los-alamos-nm-87544-usa",
+"page": 2
+},
+{
+"provider_slug": "atp-esercizio-srl",
+"provider": "ATP Esercizio Srl",
+"location": "Genoa, Metropolitan City of Genoa, Italy",
+"loc_slug": "677-genoa-metropolitan-city-of-genoa-italy",
+"page": 2
+},
+{
+"provider_slug": "auburn-transit",
+"provider": "Auburn Transit",
+"location": "California, USA",
+"loc_slug": "67-california-usa",
+"page": 2
+},
+{
+"provider_slug": "auckland-transport",
+"provider": "Auckland Transport",
+"location": "Auckland, New Zealand",
+"loc_slug": "132-auckland-new-zealand",
+"page": 2
+},
+{
+"provider_slug": "autolinee-mugello-valdisieve",
+"provider": "Autolinee Mugello Valdisieve",
+"location": "Mugello, 50032 Borgo San Lorenzo FI, Italy",
+"loc_slug": "549-mugello-50032-borgo-san-lorenzo-fi-italy",
+"page": 2
+},
+{
+"provider_slug": "autolinee-varesine",
+"provider": "Autolinee Varesine",
+"location": "Varese VA, Italy",
+"loc_slug": "380-varese-va-italy",
+"page": 2
+},
+{
+"provider_slug": "avalon-transit",
+"provider": "Avalon Transit",
+"location": "Santa Catalina Island, California 90704, USA",
+"loc_slug": "651-santa-catalina-island-california-90704-usa",
+"page": 3
+},
+{
+"provider_slug": "avon-transit-colorado",
+"provider": "Avon Transit",
+"location": "Colorado, USA",
+"loc_slug": "107-colorado-usa",
+"page": 3
+},
+{
+"provider_slug": "avon-transit",
+"provider": "Avon Transit",
+"location": "Colorado, USA",
+"loc_slug": "107-colorado-usa",
+"page": 3
+},
+{
+"provider_slug": "azienda-trasporti-dellarea-fiorentina",
+"provider": "Azienda Trasporti dell'Area Fiorentina",
+"location": "Florence, Italy",
+"loc_slug": "543-florence-italy",
+"page": 3
+},
+{
+"provider_slug": "azienda-varesina-trasporti",
+"provider": "Azienda Varesina Trasporti",
+"location": "Varese VA, Italy",
+"loc_slug": "380-varese-va-italy",
+"page": 3
+},
+{
+"provider_slug": "baldwin-park-transit",
+"provider": "Baldwin Park Transit",
+"location": "California, USA",
+"loc_slug": "67-california-usa",
+"page": 3
+},
+{
+"provider_slug": "barrie-transit",
+"provider": "Barrie Transit",
+"location": "Barrie, ON, Canada",
+"loc_slug": "379-barrie-on-canada",
+"page": 3
+},
+{
+"provider_slug": "bart",
+"provider": "BART",
+"location": "San Francisco, CA, USA",
+"loc_slug": "68-san-francisco-ca-usa",
+"page": 3
+},
+{
+"provider_slug": "basin-transit-service",
+"provider": "Basin Transit Service",
+"location": "Klamath Falls, OR, USA",
+"loc_slug": "344-klamath-falls-or-usa",
+"page": 3
+},
+{
+"provider_slug": "bay-area-transit-authority",
+"provider": "Bay Area Transit Authority",
+"location": "Traverse City, MI, USA",
+"loc_slug": "738-traverse-city-mi-usa",
+"page": 3
+},
+{
+"provider_slug": "bay-of-plenty-regional-council",
+"provider": "Bay of Plenty Regional Council",
+"location": "Tauranga, New Zealand",
+"loc_slug": "750-tauranga-new-zealand",
+"page": 3
+},
+{
+"provider_slug": "bay-of-plenty-regional-council-bus-service",
+"provider": "Bay of Plenty Regional Council Bus Service",
+"location": "Bay of Plenty, New Zealand",
+"loc_slug": "784-bay-of-plenty-new-zealand",
+"page": 3
+},
+{
+"provider_slug": "bay-town-trolley",
+"provider": "Bay Town Trolley",
+"location": "Panama City, FL, USA",
+"loc_slug": "406-panama-city-fl-usa",
+"page": 3
+},
+{
+"provider_slug": "bc-ferries",
+"provider": "BC Ferries",
+"location": "Vancouver, BC, Canada",
+"loc_slug": "45-vancouver-bc-canada",
+"page": 3
+},
+{
+"provider_slug": "bc-transit",
+"provider": "BC Transit",
+"location": "British Columbia, Canada",
+"loc_slug": "44-british-columbia-canada",
+"page": 3
+},
+{
+"provider_slug": "bean-shuttle",
+"provider": "Bean Shuttle",
+"location": "Prague, Czechia",
+"loc_slug": "588-prague-czechia",
+"page": 3
+},
+{
+"provider_slug": "bear-transit",
+"provider": "Bear Transit",
+"location": "Berkeley, CA, USA",
+"loc_slug": "711-berkeley-ca-usa",
+"page": 3
+},
+{
+"provider_slug": "beaver-county-transit-authority",
+"provider": "Beaver County Transit Authority",
+"location": "Beaver County, PA, USA",
+"loc_slug": "743-beaver-county-pa-usa",
+"page": 3
+},
+{
+"provider_slug": "bellflower-bus",
+"provider": "Bellflower Bus",
+"location": "California, USA",
+"loc_slug": "67-california-usa",
+"page": 3
+},
+{
+"provider_slug": "bell-gardens-trolley",
+"provider": "Bell Gardens Trolley",
+"location": "California, USA",
+"loc_slug": "67-california-usa",
+"page": 3
+},
+{
+"provider_slug": "beloit-transit",
+"provider": "Beloit Transit",
+"location": "Beloit, WI 53511, USA",
+"loc_slug": "563-beloit-wi-53511-usa",
+"page": 3
+},
+{
+"provider_slug": "ben-franklin-transit",
+"provider": "Ben Franklin Transit",
+"location": "Richland, WA, USA",
+"loc_slug": "632-richland-wa-usa",
+"page": 3
+},
+{
+"provider_slug": "bent-county-transportation",
+"provider": "Bent County Transportation",
+"location": "Colorado, USA",
+"loc_slug": "107-colorado-usa",
+"page": 3
+},
+{
+"provider_slug": "benton-county-transportation",
+"provider": "Benton County Transportation",
+"location": "Benton County, OR, USA",
+"loc_slug": "330-benton-county-or-usa",
+"page": 3
+},
+{
+"provider_slug": "bhtrans",
+"provider": "BHTRANS",
+"location": "Belo Horizonte, Belo Horizonte - State of Minas Gerais, Brazil",
+"loc_slug": "481-belo-horizonte-belo-horizonte-state-of-minas-gerais-brazil",
+"page": 3
+},
+{
+"provider_slug": "bibus",
+"provider": "Bibus",
+"location": "Brest, France",
+"loc_slug": "442-brest-france",
+"page": 4
+},
+{
+"provider_slug": "bilbobus",
+"provider": "Bilbobus",
+"location": "Bilbao, Biscay, Spain",
+"loc_slug": "484-bilbao-biscay-spain",
+"page": 4
+},
+{
+"provider_slug": "biokom-nonprofit",
+"provider": "BIOKOM Nonprofit",
+"location": "Pécs, Hungary",
+"loc_slug": "607-pecs-hungary",
+"page": 4
+},
+{
+"provider_slug": "birmingham-jefferson-county-transit-authority",
+"provider": "Birmingham Jefferson County Transit Authority",
+"location": "Birmingham, AL, USA",
+"loc_slug": "503-birmingham-al-usa",
+"page": 4
+},
+{
+"provider_slug": "bi-state-development-agency",
+"provider": "Bi-State Development Agency",
+"location": "Saint Louis, MO, USA",
+"loc_slug": "290-saint-louis-mo-usa",
+"page": 4
+},
+{
+"provider_slug": "bizkaibus",
+"provider": "Bizkaibus",
+"location": "Bilbao, Biscay, Spain",
+"loc_slug": "484-bilbao-biscay-spain",
+"page": 4
+},
+{
+"provider_slug": "bkk",
+"provider": "BKK",
+"location": "Budapest, Hungary",
+"loc_slug": "62-budapest-hungary",
+"page": 4
+},
+{
+"provider_slug": "blackhawk-and-central-city-tramway",
+"provider": "Blackhawk and Central City Tramway",
+"location": "Colorado, USA",
+"loc_slug": "107-colorado-usa",
+"page": 4
+},
+{
+"provider_slug": "blacksburg-transit",
+"provider": "Blacksburg Transit",
+"location": "Blacksburg, VA, USA",
+"loc_slug": "264-blacksburg-va-usa",
+"page": 4
+},
+{
+"provider_slug": "bloomington-transit",
+"provider": "Bloomington Transit",
+"location": "Bloomington, IN, USA",
+"loc_slug": "285-bloomington-in-usa",
+"page": 4
+},
+{
+"provider_slug": "blossom-express",
+"provider": "Blossom Express",
+"location": "California, USA",
+"loc_slug": "67-california-usa",
+"page": 4
+},
+{
+"provider_slug": "blue-gold-fleet",
+"provider": "Blue & Gold Fleet",
+"location": "San Francisco, CA, USA",
+"loc_slug": "68-san-francisco-ca-usa",
+"page": 4
+},
+{
+"provider_slug": "blue-grass-ultra-transit-service",
+"provider": "Blue Grass Ultra-Transit Service",
+"location": "Frankfort, KY 40601, USA",
+"loc_slug": "650-frankfort-ky-40601-usa",
+"page": 4
+},
+{
+"provider_slug": "blue-lake-rancheria-transit-system",
+"provider": "Blue Lake Rancheria Transit System",
+"location": "Humboldt County, CA, USA",
+"loc_slug": "137-humboldt-county-ca-usa",
+"page": 4
+},
+{
+"provider_slug": "blue-star-transportation",
+"provider": "Blue Star Transportation",
+"location": "Portland, OR, USA",
+"loc_slug": "64-portland-or-usa",
+"page": 4
+},
+{
+"provider_slug": "bodo-verkehrsverbund",
+"provider": "bodo Verkehrsverbund",
+"location": "Ravensburg, Germany",
+"loc_slug": "794-ravensburg-germany",
+"page": 4
+},
+{
+"provider_slug": "bogomap",
+"provider": "BogoMap",
+"location": "Bogotá, Bogota, Colombia",
+"loc_slug": "404-bogota-bogota-colombia",
+"page": 4
+},
+{
+"provider_slug": "bogor-angkots",
+"provider": "Bogor Angkots",
+"location": "Bogor, Bogor City, West Java, Indonesia",
+"loc_slug": "527-bogor-bogor-city-west-java-indonesia",
+"page": 4
+},
+{
+"provider_slug": "brampton-transit",
+"provider": "Brampton Transit",
+"location": "Brampton, ON, Canada",
+"loc_slug": "51-brampton-on-canada",
+"page": 4
+},
+{
+"provider_slug": "breckenridge-free-ride",
+"provider": "Breckenridge Free Ride",
+"location": "Colorado, USA",
+"loc_slug": "107-colorado-usa",
+"page": 4
+},
+{
+"provider_slug": "brightline-trains-llc",
+"provider": "Brightline Trains LLC",
+"location": "Florida, USA",
+"loc_slug": "74-florida-usa",
+"page": 4
+},
+{
+"provider_slug": "broward-county-transit",
+"provider": "Broward County Transit",
+"location": "Fort Lauderdale, FL, USA",
+"loc_slug": "182-fort-lauderdale-fl-usa",
+"page": 4
+},
+{
+"provider_slug": "bullhead-area-transit-system",
+"provider": "Bullhead Area Transit System",
+"location": "Bullhead City, AZ, USA",
+"loc_slug": "491-bullhead-city-az-usa",
+"page": 4
+},
+{
+"provider_slug": "b-rgerbus-leupoldsgr-n-landkreis-hof",
+"provider": "Bürgerbus Leupoldsgrün (Landkreis Hof)",
+"location": "Leupoldsgrün, Germany",
+"loc_slug": "728-leupoldsgr-n-germany",
+"page": 4
+},
+{
+"provider_slug": "burlington-transit",
+"provider": "Burlington Transit",
+"location": "Burlington, ON, Canada",
+"loc_slug": "212-burlington-on-canada",
+"page": 4
+},
+{
+"provider_slug": "burlington-urban-service",
+"provider": "Burlington Urban Service",
+"location": "Burlington, IA, USA",
+"loc_slug": "648-burlington-ia-usa",
+"page": 5
+},
+{
+"provider_slug": "bus-it-waikato",
+"provider": "Bus It Waikato",
+"location": "Waikato District, Waikato, New Zealand",
+"loc_slug": "786-waikato-district-waikato-new-zealand",
+"page": 5
+},
+{
+"provider_slug": "bustang",
+"provider": "Bustang",
+"location": "Denver, CO, USA",
+"loc_slug": "108-denver-co-usa",
+"page": 5
+},
+{
+"provider_slug": "butler-county-regional-transit-authority",
+"provider": "Butler County Regional Transit Authority",
+"location": "Butler County, PA, USA",
+"loc_slug": "747-butler-county-pa-usa",
+"page": 5
+},
+{
+"provider_slug": "butte-silver-bow-transit",
+"provider": "Butte Silver Bow Transit",
+"location": "Butte, MT, USA",
+"loc_slug": "302-butte-mt-usa",
+"page": 5
+},
+{
+"provider_slug": "bwi-airport-shuttle",
+"provider": "BWI Airport Shuttle",
+"location": "Baltimore, MD, USA",
+"loc_slug": "425-baltimore-md-usa",
+"page": 5
+},
+{
+"provider_slug": "byron-easybus",
+"provider": "Byron Easybus",
+"location": "Byron Bay NSW 2481, Australia",
+"loc_slug": "540-byron-bay-nsw-2481-australia",
+"page": 5
+},
+{
+"provider_slug": "calabasas-transit-system",
+"provider": "Calabasas Transit System",
+"location": "California, USA",
+"loc_slug": "67-california-usa",
+"page": 5
+},
+{
+"provider_slug": "calaveras-transit",
+"provider": "Calaveras Transit",
+"location": "San Andreas, CA, USA",
+"loc_slug": "305-san-andreas-ca-usa",
+"page": 5
+},
+{
+"provider_slug": "calgary-transit",
+"provider": "Calgary Transit",
+"location": "Calgary, AB, Canada",
+"loc_slug": "186-calgary-ab-canada",
+"page": 5
+},
+{
+"provider_slug": "caltrain",
+"provider": "Caltrain",
+"location": "San Francisco, CA, USA",
+"loc_slug": "68-san-francisco-ca-usa",
+"page": 5
+},
+{
+"provider_slug": "calvert-county-public-transportation",
+"provider": "Calvert County Public Transportation",
+"location": "Maryland, USA",
+"loc_slug": "133-maryland-usa",
+"page": 5
+},
+{
+"provider_slug": "camara-municipal-de-agueda",
+"provider": "Câmara Municipal de Águeda",
+"location": "3750 Agueda, Portugal",
+"loc_slug": "731-3750-agueda-portugal",
+"page": 5
+},
+{
+"provider_slug": "camarillo-area-transit",
+"provider": "Camarillo Area Transit",
+"location": "California, USA",
+"loc_slug": "67-california-usa",
+"page": 5
+},
+{
+"provider_slug": "cambus",
+"provider": "CAMBUS",
+"location": "Iowa City, IA, USA",
+"loc_slug": "682-iowa-city-ia-usa",
+"page": 5
+},
+{
+"provider_slug": "campbell-river-transit-system",
+"provider": "Campbell River Transit System",
+"location": "British Columbia, Canada",
+"loc_slug": "44-british-columbia-canada",
+"page": 5
+},
+{
+"provider_slug": "canberra-metro-operations",
+"provider": "Canberra Metro Operations",
+"location": "Canberra ACT, Australia",
+"loc_slug": "8-canberra-act-australia",
+"page": 5
+},
+{
+"provider_slug": "canby-area-transit",
+"provider": "Canby Area Transit",
+"location": "Canby, OR 97013, USA",
+"loc_slug": "458-canby-or-97013-usa",
+"page": 5
+},
+{
+"provider_slug": "capital-area-transit",
+"provider": "Capital Area Transit",
+"location": "Harrisburg, PA, USA",
+"loc_slug": "742-harrisburg-pa-usa",
+"page": 5
+},
+{
+"provider_slug": "capital-area-transportation-authority",
+"provider": "Capital Area Transportation Authority",
+"location": "Lansing, MI, USA",
+"loc_slug": "287-lansing-mi-usa",
+"page": 5
+},
+{
+"provider_slug": "cdta",
+"provider": "Capital District Transportation Authority",
+"location": "Albany, NY, USA",
+"loc_slug": "85-albany-ny-usa",
+"page": 5
+},
+{
+"provider_slug": "capital-metro",
+"provider": "Capital Metro",
+"location": "Austin, TX, USA",
+"loc_slug": "37-austin-tx-usa",
+"page": 5
+},
+{
+"provider_slug": "capital-trailways",
+"provider": "Capital Trailways",
+"location": "Alabama, USA",
+"loc_slug": "237-alabama-usa",
+"page": 5
+},
+{
+"provider_slug": "capital-transit",
+"provider": "Capital Transit",
+"location": "Juneau, AK, USA",
+"loc_slug": "505-juneau-ak-usa",
+"page": 5
+},
+{
+"provider_slug": "capitol-corridor",
+"provider": "Capitol Corridor",
+"location": "Oakland, CA, USA",
+"loc_slug": "69-oakland-ca-usa",
+"page": 5
+},
+{
+"provider_slug": "carabus",
+"provider": "Carabus",
+"location": "17200 Royan, France",
+"loc_slug": "586-17200-royan-france",
+"page": 6
+},
+{
+"provider_slug": "caravan-airport-transportation",
+"provider": "Caravan Airport Transportation",
+"location": "Portland, OR, USA",
+"loc_slug": "64-portland-or-usa",
+"page": 6
+},
+{
+"provider_slug": "carris",
+"provider": "Carris",
+"location": "Lisbon, Portugal",
+"loc_slug": "671-lisbon-portugal",
+"page": 6
+},
+{
+"provider_slug": "carroll-area-transit-system",
+"provider": "Carroll Area Transit System",
+"location": "Carroll County, MD, USA",
+"loc_slug": "426-carroll-county-md-usa",
+"page": 6
+},
+{
+"provider_slug": "carson-circuit",
+"provider": "Carson Circuit",
+"location": "California, USA",
+"loc_slug": "67-california-usa",
+"page": 6
+},
+{
+"provider_slug": "cascade-point",
+"provider": "Cascade POINT",
+"location": "Eugene, OR, USA",
+"loc_slug": "225-eugene-or-usa",
+"page": 6
+},
+{
+"provider_slug": "cascades-east-transit",
+"provider": "Cascades East Transit",
+"location": "Bend, OR, USA",
+"loc_slug": "331-bend-or-usa",
+"page": 6
+},
+{
+"provider_slug": "casco-bay-lines",
+"provider": "Casco Bay Lines",
+"location": "Maine, USA",
+"loc_slug": "558-maine-usa",
+"page": 6
+},
+{
+"provider_slug": "catabus",
+"provider": "CATABUS",
+"location": "State College, PA, USA",
+"loc_slug": "394-state-college-pa-usa",
+"page": 6
+},
+{
+"provider_slug": "cat-tran-shuttle",
+"provider": "Cat Tran Shuttle",
+"location": "Tucson, AZ, USA",
+"loc_slug": "433-tucson-az-usa",
+"page": 6
+},
+{
+"provider_slug": "ccc-xpress",
+"provider": "CCC Xpress",
+"location": "Clackamas County, OR, USA",
+"loc_slug": "490-clackamas-county-or-usa",
+"page": 6
+},
+{
+"provider_slug": "cecil-transit",
+"provider": "Cecil Transit",
+"location": "Cecil County, MD, USA",
+"loc_slug": "427-cecil-county-md-usa",
+"page": 6
+},
+{
+"provider_slug": "cedar-rapids-transit",
+"provider": "Cedar Rapids Transit",
+"location": "Cedar Rapids, IA, USA",
+"loc_slug": "626-cedar-rapids-ia-usa",
+"page": 6
+},
+{
+"provider_slug": "central-arkansas-transit-authority",
+"provider": "Central Arkansas Transit Authority",
+"location": "Little Rock, AR, USA",
+"loc_slug": "240-little-rock-ar-usa",
+"page": 6
+},
+{
+"provider_slug": "central-florida-regional-transportation-authority",
+"provider": "Central Florida Regional Transportation Authority",
+"location": "Orlando, FL, USA",
+"loc_slug": "281-orlando-fl-usa",
+"page": 6
+},
+{
+"provider_slug": "central-maryland-regional-transit",
+"provider": "Central Maryland Regional Transit",
+"location": "Laurel, MD, USA",
+"loc_slug": "215-laurel-md-usa",
+"page": 6
+},
+{
+"provider_slug": "central-new-york-rta",
+"provider": "Central New York RTA",
+"location": "New York, USA",
+"loc_slug": "84-new-york-usa",
+"page": 6
+},
+{
+"provider_slug": "central-ohio-transit-authority",
+"provider": "Central Ohio Transit Authority",
+"location": "Columbus, OH, USA",
+"loc_slug": "172-columbus-oh-usa",
+"page": 6
+},
+{
+"provider_slug": "central-oregon-breeze",
+"provider": "Central Oregon Breeze",
+"location": "Bend, OR, USA",
+"loc_slug": "331-bend-or-usa",
+"page": 6
+},
+{
+"provider_slug": "champaign-urbana-mass-transit-district",
+"provider": "Champaign-Urbana Mass Transit District",
+"location": "Champaign, IL, USA",
+"loc_slug": "147-champaign-il-usa",
+"page": 6
+},
+{
+"provider_slug": "chapel-hill-transit",
+"provider": "Chapel Hill Transit",
+"location": "Chapel Hill, NC, USA",
+"loc_slug": "274-chapel-hill-nc-usa",
+"page": 6
+},
+{
+"provider_slug": "charles-county-vango",
+"provider": "Charles County VanGO",
+"location": "Maryland, USA",
+"loc_slug": "133-maryland-usa",
+"page": 6
+},
+{
+"provider_slug": "charleston-area-regional-transportation-authority",
+"provider": "Charleston Area Regional Transportation Authority",
+"location": "Charleston, SC, USA",
+"loc_slug": "395-charleston-sc-usa",
+"page": 6
+},
+{
+"provider_slug": "charlotte-area-transit-system",
+"provider": "Charlotte Area Transit System",
+"location": "Charlotte, NC, USA",
+"loc_slug": "798-charlotte-nc-usa",
+"page": 6
+},
+{
+"provider_slug": "charlottesville-area-transit",
+"provider": "Charlottesville Area Transit",
+"location": "Charlottesville, VA, USA",
+"loc_slug": "695-charlottesville-va-usa",
+"page": 6
+},
+{
+"provider_slug": "charm-city-circulator",
+"provider": "Charm City Circulator",
+"location": "Maryland, USA",
+"loc_slug": "133-maryland-usa",
+"page": 7
+},
+{
+"provider_slug": "chattanooga-area-regional-transportation-authority",
+"provider": "Chattanooga Area Regional Transportation Authority",
+"location": "Chattanooga, TN, USA",
+"loc_slug": "265-chattanooga-tn-usa",
+"page": 7
+},
+{
+"provider_slug": "cherriots",
+"provider": "Cherriots",
+"location": "Salem, OR, USA",
+"loc_slug": "208-salem-or-usa",
+"page": 7
+},
+{
+"provider_slug": "chiang-mai-university",
+"provider": "Chiang Mai University",
+"location": "Chiang Mai, Mueang Chiang Mai District, Chiang Mai, Thailand",
+"loc_slug": "584-chiang-mai-mueang-chiang-mai-district-chiang-mai-thailand",
+"page": 7
+},
+{
+"provider_slug": "chicago-transit-authority",
+"provider": "Chicago Transit Authority",
+"location": "Chicago, IL, USA",
+"loc_slug": "146-chicago-il-usa",
+"page": 7
+},
+{
+"provider_slug": "chittenden-county-transportation-authority",
+"provider": "Chittenden County Transportation Authority",
+"location": "Chittenden County, VT, USA",
+"loc_slug": "418-chittenden-county-vt-usa",
+"page": 7
+},
+{
+"provider_slug": "christchurch-metro",
+"provider": "Christchurch Metro",
+"location": "Christchurch, New Zealand",
+"loc_slug": "59-christchurch-new-zealand",
+"page": 7
+},
+{
+"provider_slug": "cincinnati-metro",
+"provider": "Cincinnati Metro",
+"location": "Cincinnati, OH, USA",
+"loc_slug": "173-cincinnati-oh-usa",
+"page": 7
+},
+{
+"provider_slug": "citibus",
+"provider": "Citibus",
+"location": "Texas, USA",
+"loc_slug": "35-texas-usa",
+"page": 7
+},
+{
+"provider_slug": "cities-area-transit",
+"provider": "Cities Area Transit",
+"location": "Grand Forks, ND, USA",
+"loc_slug": "604-grand-forks-nd-usa",
+"page": 7
+},
+{
+"provider_slug": "citrus-county-transit",
+"provider": "Citrus County Transit",
+"location": "Citrus County, FL, USA",
+"loc_slug": "408-citrus-county-fl-usa",
+"page": 7
+},
+{
+"provider_slug": "city-2-city-shuttle",
+"provider": "City 2 City Shuttle",
+"location": "Eugene, OR, USA",
+"loc_slug": "225-eugene-or-usa",
+"page": 7
+},
+{
+"provider_slug": "city-coach",
+"provider": "City Coach",
+"location": "Vacaville, CA, USA",
+"loc_slug": "736-vacaville-ca-usa",
+"page": 7
+},
+{
+"provider_slug": "citylink",
+"provider": "CityLink",
+"location": "Peoria, IL, USA",
+"loc_slug": "575-peoria-il-usa",
+"page": 7
+},
+{
+"provider_slug": "citymapper",
+"provider": "Citymapper",
+"location": "London, UK",
+"loc_slug": "621-london-uk",
+"page": 7
+},
+{
+"provider_slug": "city-of-atlanta",
+"provider": "City of Atlanta",
+"location": "Atlanta, GA, USA",
+"loc_slug": "95-atlanta-ga-usa",
+"page": 7
+},
+{
+"provider_slug": "city-of-escalon",
+"provider": "City of Escalon",
+"location": "Escalon, CA 95320, USA",
+"loc_slug": "452-escalon-ca-95320-usa",
+"page": 7
+},
+{
+"provider_slug": "city-of-fountain-transit",
+"provider": "City of Fountain Transit",
+"location": "Colorado, USA",
+"loc_slug": "107-colorado-usa",
+"page": 7
+},
+{
+"provider_slug": "city-of-glendale",
+"provider": "City of Glendale",
+"location": "Glendale, CA, USA",
+"loc_slug": "469-glendale-ca-usa",
+"page": 7
+},
+{
+"provider_slug": "city-of-hameenlinna",
+"provider": "City of Hämeenlinna",
+"location": "Hämeenlinna, Finland",
+"loc_slug": "633-hameenlinna-finland",
+"page": 7
+},
+{
+"provider_slug": "city-of-joensuu",
+"provider": "City of Joensuu",
+"location": "Joensuu, Finland",
+"loc_slug": "536-joensuu-finland",
+"page": 7
+},
+{
+"provider_slug": "city-of-jyvaskyla",
+"provider": "City of Jyväskylä",
+"location": "Jyväskylä, Finland",
+"loc_slug": "532-jyvaskyla-finland",
+"page": 7
+},
+{
+"provider_slug": "city-of-kajaani",
+"provider": "City of Kajaani",
+"location": "Kajaani, Finland",
+"loc_slug": "712-kajaani-finland",
+"page": 7
+},
+{
+"provider_slug": "city-of-kingston",
+"provider": "City of Kingston",
+"location": "Kingston, ON, Canada",
+"loc_slug": "574-kingston-on-canada",
+"page": 7
+},
+{
+"provider_slug": "city-of-kotka",
+"provider": "City of Kotka",
+"location": "Kotka, Finland",
+"loc_slug": "635-kotka-finland",
+"page": 7
+},
+{
+"provider_slug": "city-of-kouvola",
+"provider": "City of Kouvola",
+"location": "Kouvola, Finland",
+"loc_slug": "636-kouvola-finland",
+"page": 8
+},
+{
+"provider_slug": "city-of-kuopio",
+"provider": "City of Kuopio",
+"location": "Kuopio, Finland",
+"loc_slug": "535-kuopio-finland",
+"page": 8
+},
+{
+"provider_slug": "city-of-lahti",
+"provider": "City of Lahti",
+"location": "Lahti, Finland",
+"loc_slug": "638-lahti-finland",
+"page": 8
+},
+{
+"provider_slug": "city-of-lappeenranta",
+"provider": "City of Lappeenranta",
+"location": "Lappeenranta, Finland",
+"loc_slug": "639-lappeenranta-finland",
+"page": 8
+},
+{
+"provider_slug": "city-of-lodi-grapeline",
+"provider": "City of Lodi GrapeLine",
+"location": "Lodi, CA, USA",
+"loc_slug": "513-lodi-ca-usa",
+"page": 8
+},
+{
+"provider_slug": "city-of-mikkeli",
+"provider": "City of Mikkeli",
+"location": "Mikkeli, Finland",
+"loc_slug": "637-mikkeli-finland",
+"page": 8
+},
+{
+"provider_slug": "city-of-milton-freewater",
+"provider": "City of Milton-Freewater",
+"location": "Milton-Freewater, OR 97862, USA",
+"loc_slug": "332-milton-freewater-or-97862-usa",
+"page": 8
+},
+{
+"provider_slug": "city-of-oulu",
+"provider": "City of Oulu",
+"location": "Oulu, Finland",
+"loc_slug": "533-oulu-finland",
+"page": 8
+},
+{
+"provider_slug": "city-of-racine",
+"provider": "City of Racine",
+"location": "Racine, WI, USA",
+"loc_slug": "601-racine-wi-usa",
+"page": 8
+},
+{
+"provider_slug": "city-of-san-luis-obispo",
+"provider": "City of San Luis Obispo",
+"location": "San Luis Obispo, CA, USA",
+"loc_slug": "512-san-luis-obispo-ca-usa",
+"page": 8
+},
+{
+"provider_slug": "city-of-santa-monica",
+"provider": "City of Santa Monica",
+"location": "Santa Monica, CA, USA",
+"loc_slug": "195-santa-monica-ca-usa",
+"page": 8
+},
+{
+"provider_slug": "city-of-saskatoon",
+"provider": "City of Saskatoon",
+"location": "Saskatoon, SK, Canada",
+"loc_slug": "197-saskatoon-sk-canada",
+"page": 8
+},
+{
+"provider_slug": "city-of-south-portland",
+"provider": "City of South Portland",
+"location": "Portland, ME, USA",
+"loc_slug": "741-portland-me-usa",
+"page": 8
+},
+{
+"provider_slug": "city-of-torrance",
+"provider": "City of Torrance",
+"location": "Torrance, CA, USA",
+"loc_slug": "295-torrance-ca-usa",
+"page": 8
+},
+{
+"provider_slug": "city-of-turku",
+"provider": "City of Turku",
+"location": "Turku, Finland",
+"loc_slug": "534-turku-finland",
+"page": 8
+},
+{
+"provider_slug": "city-of-vaasa",
+"provider": "City of Vaasa",
+"location": "Vaasa, Finland",
+"loc_slug": "634-vaasa-finland",
+"page": 8
+},
+{
+"provider_slug": "city-of-windsor",
+"provider": "City of Windsor",
+"location": "Windsor, ON, Canada",
+"loc_slug": "573-windsor-on-canada",
+"page": 8
+},
+{
+"provider_slug": "clear-creek-county-transit",
+"provider": "Clear Creek County Transit",
+"location": "Colorado, USA",
+"loc_slug": "107-colorado-usa",
+"page": 8
+},
+{
+"provider_slug": "clemson-area-transit",
+"provider": "Clemson Area Transit",
+"location": "Clemson, SC, USA",
+"loc_slug": "269-clemson-sc-usa",
+"page": 8
+},
+{
+"provider_slug": "clinton-mta",
+"provider": "Clinton MTA",
+"location": "Clinton, IA, USA",
+"loc_slug": "643-clinton-ia-usa",
+"page": 8
+},
+{
+"provider_slug": "clovis-transit",
+"provider": "Clovis Transit",
+"location": "Clovis, CA, USA",
+"loc_slug": "797-clovis-ca-usa",
+"page": 8
+},
+{
+"provider_slug": "coach-company",
+"provider": "Coach Company",
+"location": "Boston, MA, USA",
+"loc_slug": "93-boston-ma-usa",
+"page": 8
+},
+{
+"provider_slug": "cobb-community-transit",
+"provider": "Cobb Community Transit",
+"location": "Cobb County, GA, USA",
+"loc_slug": "280-cobb-county-ga-usa",
+"page": 8
+},
+{
+"provider_slug": "codiac-transpo",
+"provider": "Codiac Transpo",
+"location": "Moncton, NB, Canada",
+"loc_slug": "598-moncton-nb-canada",
+"page": 8
+},
+{
+"provider_slug": "colectivos-buenos-aires",
+"provider": "Colectivos Buenos Aires",
+"location": "Buenos Aires, Autonomous City of Buenos Aires, Argentina",
+"loc_slug": "401-buenos-aires-autonomous-city-of-buenos-aires-argentina",
+"page": 8
+},
+{
+"provider_slug": "collegamenti-marittimi-grandi-navi-veloci",
+"provider": "Collegamenti marittimi Grandi Navi Veloci",
+"location": "Sardinia, Italy",
+"loc_slug": "735-sardinia-italy",
+"page": 9
+},
+{
+"provider_slug": "collegamenti-marittimi-moby",
+"provider": "Collegamenti marittimi Moby",
+"location": "Sardinia, Italy",
+"loc_slug": "735-sardinia-italy",
+"page": 9
+},
+{
+"provider_slug": "collegamenti-marittimi-sardinia-ferries",
+"provider": "Collegamenti marittimi Sardinia Ferries",
+"location": "Sardinia, Italy",
+"loc_slug": "735-sardinia-italy",
+"page": 9
+},
+{
+"provider_slug": "collegamenti-marittimi-tirrenia",
+"provider": "Collegamenti marittimi Tirrenia",
+"location": "Sardinia, Italy",
+"loc_slug": "735-sardinia-italy",
+"page": 9
+},
+{
+"provider_slug": "colorado-mountain-express",
+"provider": "Colorado Mountain Express",
+"location": "Denver, CO, USA",
+"loc_slug": "108-denver-co-usa",
+"page": 9
+},
+{
+"provider_slug": "columbia-area-transit",
+"provider": "Columbia Area Transit",
+"location": "Hood River County, OR, USA",
+"loc_slug": "333-hood-river-county-or-usa",
+"page": 9
+},
+{
+"provider_slug": "cc-rider",
+"provider": "Columbia County Rider",
+"location": "Columbia County, OR, USA",
+"loc_slug": "334-columbia-county-or-usa",
+"page": 9
+},
+{
+"provider_slug": "comboios-de-portugal",
+"provider": "Comboios de Portugal",
+"location": "Lisbon, Portugal",
+"loc_slug": "671-lisbon-portugal",
+"page": 9
+},
+{
+"provider_slug": "communaute-urbaine-du-grand-nancy",
+"provider": "Communauté urbaine du Grand Nancy",
+"location": "Nancy, France",
+"loc_slug": "446-nancy-france",
+"page": 9
+},
+{
+"provider_slug": "community-transit",
+"provider": "Community Transit",
+"location": "Everett, WA, USA",
+"loc_slug": "336-everett-wa-usa",
+"page": 9
+},
+{
+"provider_slug": "commute-org-san-mateo-county-shuttles",
+"provider": "Commute.org San Mateo County Shuttles",
+"location": "San Mateo, CA, USA",
+"loc_slug": "698-san-mateo-ca-usa",
+"page": 9
+},
+{
+"provider_slug": "compania-del-tranvia-de-san-sebastian",
+"provider": "Compañía del Tranvía de San Sebastián",
+"location": "San Sebastián, Gipuzkoa, Spain",
+"loc_slug": "508-san-sebastian-gipuzkoa-spain",
+"page": 9
+},
+{
+"provider_slug": "compton-renaissance-transit",
+"provider": "Compton Renaissance Transit",
+"location": "California, USA",
+"loc_slug": "67-california-usa",
+"page": 9
+},
+{
+"provider_slug": "confederated-tribes-of-the-umatilla-indian-reservation",
+"provider": "Confederated Tribes of the Umatilla Indian Reservation",
+"location": "Pendleton, OR 97801, USA",
+"loc_slug": "337-pendleton-or-97801-usa",
+"page": 9
+},
+{
+"provider_slug": "connecticut-transit",
+"provider": "Connecticut Transit",
+"location": "Connecticut, USA",
+"loc_slug": "227-connecticut-usa",
+"page": 9
+},
+{
+"provider_slug": "connect-transit-texas",
+"provider": "Connect Transit",
+"location": "Texas, USA",
+"loc_slug": "35-texas-usa",
+"page": 9
+},
+{
+"provider_slug": "connect-transit",
+"provider": "Connect Transit",
+"location": "Bloomington, IL, USA",
+"loc_slug": "489-bloomington-il-usa",
+"page": 9
+},
+{
+"provider_slug": "consorcio-regional-de-transportes-de-madrid",
+"provider": "Consorcio Regional de Transportes de Madrid",
+"location": "Madrid, Spain",
+"loc_slug": "167-madrid-spain",
+"page": 9
+},
+{
+"provider_slug": "coopthai-nct",
+"provider": "Coopthai NCT",
+"location": "Chiang Mai, Mueang Chiang Mai District, Chiang Mai, Thailand",
+"loc_slug": "584-chiang-mai-mueang-chiang-mai-district-chiang-mai-thailand",
+"page": 9
+},
+{
+"provider_slug": "coos-county-area-transit",
+"provider": "Coos County Area Transit",
+"location": "Coos County, OR, USA",
+"loc_slug": "338-coos-county-or-usa",
+"page": 9
+},
+{
+"provider_slug": "coralville-transit",
+"provider": "Coralville Transit",
+"location": "Coralville, IA, USA",
+"loc_slug": "683-coralville-ia-usa",
+"page": 9
+},
+{
+"provider_slug": "cornwall-transit",
+"provider": "Cornwall Transit",
+"location": "Ontario, Canada",
+"loc_slug": "46-ontario-canada",
+"page": 9
+},
+{
+"provider_slug": "corona-cruiser",
+"provider": "Corona Cruiser",
+"location": "Corona, CA, USA",
+"loc_slug": "306-corona-ca-usa",
+"page": 9
+},
+{
+"provider_slug": "corpus-christi-rta",
+"provider": "Corpus Christi RTA",
+"location": "Corpus Christi, TX, USA",
+"loc_slug": "41-corpus-christi-tx-usa",
+"page": 9
+},
+{
+"provider_slug": "corvallis-transit-system",
+"provider": "Corvallis Transit System",
+"location": "Corvallis, OR, USA",
+"loc_slug": "339-corvallis-or-usa",
+"page": 9
+},
+{
+"provider_slug": "cottonwood-area-transit",
+"provider": "Cottonwood Area Transit",
+"location": "Cottonwood, AZ, USA",
+"loc_slug": "190-cottonwood-az-usa",
+"page": 10
+},
+{
+"provider_slug": "county-connection",
+"provider": "County Connection",
+"location": "Concord, CA, USA",
+"loc_slug": "176-concord-ca-usa",
+"page": 10
+},
+{
+"provider_slug": "county-ride",
+"provider": "County Ride",
+"location": "Queen Anne's County, MD, USA",
+"loc_slug": "428-queen-annes-county-md-usa",
+"page": 10
+},
+{
+"provider_slug": "cripple-creek-transportation",
+"provider": "Cripple Creek Transportation",
+"location": "Colorado, USA",
+"loc_slug": "107-colorado-usa",
+"page": 10
+},
+{
+"provider_slug": "ctm-cagliari",
+"provider": "CTM Cagliari",
+"location": "Cagliari, Province of Cagliari, Italy",
+"loc_slug": "710-cagliari-province-of-cagliari-italy",
+"page": 10
+},
+{
+"provider_slug": "c-tran",
+"provider": "C-TRAN",
+"location": "Vancouver, WA, USA",
+"loc_slug": "209-vancouver-wa-usa",
+"page": 10
+},
+{
+"provider_slug": "c-tran-vancouver",
+"provider": "C-TRAN",
+"location": "Vancouver, BC, Canada",
+"loc_slug": "45-vancouver-bc-canada",
+"page": 10
+},
+{
+"provider_slug": "cudahy-area-rapid-transit",
+"provider": "Cudahy Area Rapid Transit",
+"location": "California, USA",
+"loc_slug": "67-california-usa",
+"page": 10
+},
+{
+"provider_slug": "culver-city-bus",
+"provider": "Culver City Bus",
+"location": "Culver City, CA, USA",
+"loc_slug": "699-culver-city-ca-usa",
+"page": 10
+},
+{
+"provider_slug": "cuneo",
+"provider": "Cuneo",
+"location": "12100 Cuneo CN, Italy",
+"loc_slug": "467-12100-cuneo-cn-italy",
+"page": 10
+},
+{
+"provider_slug": "curry-public-transit",
+"provider": "Curry Public Transit",
+"location": "Brookings, OR, USA",
+"loc_slug": "340-brookings-or-usa",
+"page": 10
+},
+{
+"provider_slug": "dakk",
+"provider": "DAKK",
+"location": "Szeged, Hungary",
+"loc_slug": "468-szeged-hungary",
+"page": 10
+},
+{
+"provider_slug": "dart",
+"provider": "DART",
+"location": "Dallas, TX, USA",
+"loc_slug": "38-dallas-tx-usa",
+"page": 10
+},
+{
+"provider_slug": "dart-first-state",
+"provider": "DART First State",
+"location": "Delaware, USA",
+"loc_slug": "163-delaware-usa",
+"page": 10
+},
+{
+"provider_slug": "delhi-transport-corporation",
+"provider": "Delhi Transport Corporation",
+"location": "Delhi, India",
+"loc_slug": "694-delhi-india",
+"page": 10
+},
+{
+"provider_slug": "delmarva-community-transit",
+"provider": "Delmarva Community Transit",
+"location": "Maryland, USA",
+"loc_slug": "133-maryland-usa",
+"page": 10
+},
+{
+"provider_slug": "denton-county-transportation-authority",
+"provider": "Denton County Transportation Authority",
+"location": "Denton, TX, USA",
+"loc_slug": "709-denton-tx-usa",
+"page": 10
+},
+{
+"provider_slug": "des-moines-area-regional-transit-authority",
+"provider": "Des Moines Area Regional Transit Authority",
+"location": "Des Moines, IA, USA",
+"loc_slug": "398-des-moines-ia-usa",
+"page": 10
+},
+{
+"provider_slug": "detroit-department-of-transportation",
+"provider": "Detroit Department of Transportation",
+"location": "Detroit, MI, USA",
+"loc_slug": "217-detroit-mi-usa",
+"page": 10
+},
+{
+"provider_slug": "detroit-transportation-corporation",
+"provider": "Detroit Transportation Corporation",
+"location": "Detroit, MI, USA",
+"loc_slug": "217-detroit-mi-usa",
+"page": 10
+},
+{
+"provider_slug": "deutsche-bahn",
+"provider": "Deutsche Bahn",
+"location": "Germany",
+"loc_slug": "168-germany",
+"page": 10
+},
+{
+"provider_slug": "deutsche-bahn-stuttgart",
+"provider": "Deutsche Bahn",
+"location": "Stuttgart, Germany",
+"loc_slug": "690-stuttgart-germany",
+"page": 10
+},
+{
+"provider_slug": "de-waterbus",
+"provider": "De Waterbus",
+"location": "Antwerp, Belgium",
+"loc_slug": "702-antwerp-belgium",
+"page": 10
+},
+{
+"provider_slug": "diamond-express",
+"provider": "Diamond Express",
+"location": "Oakridge, OR, USA",
+"loc_slug": "341-oakridge-or-usa",
+"page": 10
+},
+{
+"provider_slug": "ding-verkehrsverbund",
+"provider": "DING Verkehrsverbund",
+"location": "Germany",
+"loc_slug": "168-germany",
+"page": 10
+},
+{
+"provider_slug": "dodger-area-rapid-transit",
+"provider": "Dodger Area Rapid Transit",
+"location": "Fort Dodge, IA 50501, USA",
+"loc_slug": "630-fort-dodge-ia-50501-usa",
+"page": 11
+},
+{
+"provider_slug": "donan-bus",
+"provider": "Donan Bus",
+"location": "Muroran, Hokkaido, Japan",
+"loc_slug": "679-muroran-hokkaido-japan",
+"page": 11
+},
+{
+"provider_slug": "downeylink",
+"provider": "DowneyLINK",
+"location": "California, USA",
+"loc_slug": "67-california-usa",
+"page": 11
+},
+{
+"provider_slug": "dtpm-santiago",
+"provider": "DTPM Santiago",
+"location": "South America",
+"loc_slug": "387-south-america",
+"page": 11
+},
+{
+"provider_slug": "dtpm-santiago-santiago",
+"provider": "DTPM Santiago",
+"location": "Santiago, Santiago Metropolitan Region, Chile",
+"loc_slug": "665-santiago-santiago-metropolitan-region-chile",
+"page": 11
+},
+{
+"provider_slug": "duarte-transit",
+"provider": "Duarte Transit",
+"location": "Duarte, CA, USA",
+"loc_slug": "561-duarte-ca-usa",
+"page": 11
+},
+{
+"provider_slug": "duke-university",
+"provider": "Duke University",
+"location": "Durham, NC, USA",
+"loc_slug": "275-durham-nc-usa",
+"page": 11
+},
+{
+"provider_slug": "duluth-transit",
+"provider": "Duluth Transit",
+"location": "Duluth, MN, USA",
+"loc_slug": "149-duluth-mn-usa",
+"page": 11
+},
+{
+"provider_slug": "durango-transit",
+"provider": "Durango Transit",
+"location": "Colorado, USA",
+"loc_slug": "107-colorado-usa",
+"page": 11
+},
+{
+"provider_slug": "durham-region-transit",
+"provider": "Durham Region Transit",
+"location": "Durham Regional Municipality, ON, Canada",
+"loc_slug": "581-durham-regional-municipality-on-canada",
+"page": 11
+},
+{
+"provider_slug": "eastern-sierra-transit",
+"provider": "Eastern Sierra Transit",
+"location": "Bishop, CA 93514, USA",
+"loc_slug": "453-bishop-ca-93514-usa",
+"page": 11
+},
+{
+"provider_slug": "eco-transit",
+"provider": "ECO Transit",
+"location": "Eagle County, CO, USA",
+"loc_slug": "555-eagle-county-co-usa",
+"page": 11
+},
+{
+"provider_slug": "edmonton-transit-system",
+"provider": "Edmonton Transit System",
+"location": "Edmonton, AB, Canada",
+"loc_slug": "43-edmonton-ab-canada",
+"page": 11
+},
+{
+"provider_slug": "el-dorado-transit",
+"provider": "El Dorado Transit",
+"location": "El Dorado County, CA, USA",
+"loc_slug": "500-el-dorado-county-ca-usa",
+"page": 11
+},
+{
+"provider_slug": "elevated-transit",
+"provider": "Elevated Transit",
+"location": "Utah, USA",
+"loc_slug": "89-utah-usa",
+"page": 11
+},
+{
+"provider_slug": "el-monte-transit",
+"provider": "El Monte Transit",
+"location": "El Monte, CA, USA",
+"loc_slug": "624-el-monte-ca-usa",
+"page": 11
+},
+{
+"provider_slug": "embark",
+"provider": "Embark",
+"location": "Oklahoma City, OK, USA",
+"loc_slug": "377-oklahoma-city-ok-usa",
+"page": 11
+},
+{
+"provider_slug": "emerald-coast-rider",
+"provider": "Emerald Coast Rider",
+"location": "Okaloosa County, FL, USA",
+"loc_slug": "411-okaloosa-county-fl-usa",
+"page": 11
+},
+{
+"provider_slug": "emery-go-round",
+"provider": "Emery Go-Round",
+"location": "Emeryville, CA, USA",
+"loc_slug": "568-emeryville-ca-usa",
+"page": 11
+},
+{
+"provider_slug": "empresa-malaguena-de-transportes",
+"provider": "Empresa Malagueña de Transportes",
+"location": "Andalusia, Spain",
+"loc_slug": "615-andalusia-spain",
+"page": 11
+},
+{
+"provider_slug": "empresa-publica-de-transportes-e-circulacao",
+"provider": "Empresa Publica de Transportes e Circulação",
+"location": "Porto Alegre - RS, Brazil",
+"loc_slug": "390-porto-alegre-rs-brazil",
+"page": 11
+},
+{
+"provider_slug": "emt-madrid",
+"provider": "EMT Madrid",
+"location": "Madrid, Spain",
+"loc_slug": "167-madrid-spain",
+"page": 11
+},
+{
+"provider_slug": "emtu",
+"provider": "EMTU",
+"location": "São Paulo, State of São Paulo, Brazil",
+"loc_slug": "666-sao-paulo-state-of-sao-paulo-brazil",
+"page": 11
+},
+{
+"provider_slug": "emt-valencia",
+"provider": "EMT Valencia",
+"location": "Valencia, Spain",
+"loc_slug": "517-valencia-spain",
+"page": 11
+},
+{
+"provider_slug": "entur",
+"provider": "Entur",
+"location": "Norway",
+"loc_slug": "83-norway",
+"page": 11
+},
+{
+"provider_slug": "envida",
+"provider": "Envida",
+"location": "Colorado, USA",
+"loc_slug": "107-colorado-usa",
+"page": 12
+},
+{
+"provider_slug": "erie-metropolitan-transit-authority",
+"provider": "Erie Metropolitan Transit Authority",
+"location": "Erie, PA, USA",
+"loc_slug": "800-erie-pa-usa",
+"page": 12
+},
+{
+"provider_slug": "escambia-county-area-transit",
+"provider": "Escambia County Area Transit",
+"location": "Pensacola, FL, USA",
+"loc_slug": "412-pensacola-fl-usa",
+"page": 12
+},
+{
+"provider_slug": "estes-park-transit",
+"provider": "Estes Park Transit",
+"location": "Colorado, USA",
+"loc_slug": "107-colorado-usa",
+"page": 12
+},
+{
+"provider_slug": "euskotren",
+"provider": "Euskotren",
+"location": "Bilbao, Biscay, Spain",
+"loc_slug": "484-bilbao-biscay-spain",
+"page": 12
+},
+{
+"provider_slug": "everett-transit",
+"provider": "Everett Transit",
+"location": "Everett, WA, USA",
+"loc_slug": "336-everett-wa-usa",
+"page": 12
+},
+{
+"provider_slug": "fairfax-connector",
+"provider": "Fairfax Connector",
+"location": "Fairfax, VA, USA",
+"loc_slug": "213-fairfax-va-usa",
+"page": 12
+},
+{
+"provider_slug": "fairfax-cue",
+"provider": "Fairfax CUE",
+"location": "Fairfax, VA, USA",
+"loc_slug": "213-fairfax-va-usa",
+"page": 12
+},
+{
+"provider_slug": "fairfield-and-suisun-transit",
+"provider": "Fairfield and Suisun Transit",
+"location": "Fairfield, CA, USA",
+"loc_slug": "244-fairfield-ca-usa",
+"page": 12
+},
+{
+"provider_slug": "ferries",
+"provider": "Ferries",
+"location": "Finland",
+"loc_slug": "530-finland",
+"page": 12
+},
+{
+"provider_slug": "ferrocarriles-de-la-generalidad-valenciana",
+"provider": "Ferrocarriles de la Generalidad Valenciana",
+"location": "Valencia, Spain",
+"loc_slug": "517-valencia-spain",
+"page": 12
+},
+{
+"provider_slug": "ferrocarriles-de-la-generalidad-valenciana-alicante",
+"provider": "Ferrocarriles de la Generalidad Valenciana",
+"location": "Alicante, Spain",
+"loc_slug": "692-alicante-spain",
+"page": 12
+},
+{
+"provider_slug": "ferrotramviaria",
+"provider": "Ferrotramviaria",
+"location": "Bari, Italy",
+"loc_slug": "315-bari-italy",
+"page": 12
+},
+{
+"provider_slug": "ferrotramviaria-spa",
+"provider": "Ferrotramviaria SpA",
+"location": "Bari, Italy",
+"loc_slug": "609-bari-italy",
+"page": 12
+},
+{
+"provider_slug": "fertagus",
+"provider": "Fertagus",
+"location": "Lisbon, Portugal",
+"loc_slug": "671-lisbon-portugal",
+"page": 12
+},
+{
+"provider_slug": "filsland-verkehrsverbund",
+"provider": "Filsland Verkehrsverbund",
+"location": "Germany",
+"loc_slug": "168-germany",
+"page": 12
+},
+{
+"provider_slug": "flixbus",
+"provider": "FlixBus",
+"location": "Europe",
+"loc_slug": "60-europe",
+"page": 12
+},
+{
+"provider_slug": "flixbus-united-states",
+"provider": "Flixbus",
+"location": "United States",
+"loc_slug": "31-united-states",
+"page": 12
+},
+{
+"provider_slug": "florence-yachats-connector",
+"provider": "Florence Yachats Connector",
+"location": "Florence, OR 97439, USA",
+"loc_slug": "351-florence-or-97439-usa",
+"page": 12
+},
+{
+"provider_slug": "florida-department-of-transportation",
+"provider": "Florida Department of Transportation",
+"location": "Orlando, FL, USA",
+"loc_slug": "281-orlando-fl-usa",
+"page": 12
+},
+{
+"provider_slug": "foothill-transit",
+"provider": "Foothill Transit",
+"location": "San Gabriel Valley, Avocado Heights, CA 90601, USA",
+"loc_slug": "367-san-gabriel-valley-avocado-heights-ca-90601-usa",
+"page": 12
+},
+{
+"provider_slug": "fort-wayne-citilink",
+"provider": "Fort Wayne Citilink",
+"location": "Fort Wayne, IN, USA",
+"loc_slug": "286-fort-wayne-in-usa",
+"page": 12
+},
+{
+"provider_slug": "fort-worth-transportation-authority",
+"provider": "Fort Worth Transportation Authority",
+"location": "Fort Worth, TX, USA",
+"loc_slug": "86-fort-worth-tx-usa",
+"page": 12
+},
+{
+"provider_slug": "franklin-transit-authority",
+"provider": "Franklin Transit Authority",
+"location": "Nashville, TN, USA",
+"loc_slug": "175-nashville-tn-usa",
+"page": 12
+},
+{
+"provider_slug": "frederick-county-transit",
+"provider": "Frederick County TransIT",
+"location": "Maryland, USA",
+"loc_slug": "133-maryland-usa",
+"page": 12
+},
+{
+"provider_slug": "freiburger-verkehrs-ag",
+"provider": "Freiburger Verkehrs AG",
+"location": "Freiburg im Breisgau, Germany",
+"loc_slug": "787-freiburg-im-breisgau-germany",
+"page": 13
+},
+{
+"provider_slug": "fresno-area-express",
+"provider": "Fresno Area Express",
+"location": "Fresno, CA, USA",
+"loc_slug": "226-fresno-ca-usa",
+"page": 13
+},
+{
+"provider_slug": "fresno-county-rural-transit-agency",
+"provider": "Fresno County Rural Transit Agency",
+"location": "Fresno, CA, USA",
+"loc_slug": "226-fresno-ca-usa",
+"page": 13
+},
+{
+"provider_slug": "gas-kragujevac",
+"provider": "GAS Kragujevac",
+"location": "Kragujevac, Serbia",
+"loc_slug": "789-kragujevac-serbia",
+"page": 13
+},
+{
+"provider_slug": "ginko-network",
+"provider": "Ginko Network",
+"location": "25000 Besançon, France",
+"loc_slug": "757-25000-besancon-france",
+"page": 13
+},
+{
+"provider_slug": "glendale-beeline",
+"provider": "Glendale Beeline",
+"location": "Glendale, CA, USA",
+"loc_slug": "469-glendale-ca-usa",
+"page": 13
+},
+{
+"provider_slug": "glendora-transportation-division",
+"provider": "Glendora Transportation Division",
+"location": "California, USA",
+"loc_slug": "67-california-usa",
+"page": 13
+},
+{
+"provider_slug": "cary-transit",
+"provider": "GoCary",
+"location": "Cary, NC, USA",
+"loc_slug": "273-cary-nc-usa",
+"page": 13
+},
+{
+"provider_slug": "go-durham",
+"provider": "GoDurham",
+"location": "Durham, NC, USA",
+"loc_slug": "275-durham-nc-usa",
+"page": 13
+},
+{
+"provider_slug": "gold-coast-transit",
+"provider": "Gold Coast Transit",
+"location": "Oxnard, CA, USA",
+"loc_slug": "245-oxnard-ca-usa",
+"page": 13
+},
+{
+"provider_slug": "gold-country-stage",
+"provider": "Gold Country Stage",
+"location": "Nevada County, CA, USA",
+"loc_slug": "548-nevada-county-ca-usa",
+"page": 13
+},
+{
+"provider_slug": "golden-empire-transit-district",
+"provider": "Golden Empire Transit District",
+"location": "Bakersfield, CA, USA",
+"loc_slug": "246-bakersfield-ca-usa",
+"page": 13
+},
+{
+"provider_slug": "golden-gate-bridge-highway-transportation-district",
+"provider": "Golden Gate Bridge Highway & Transportation District",
+"location": "San Francisco, CA, USA",
+"loc_slug": "68-san-francisco-ca-usa",
+"page": 13
+},
+{
+"provider_slug": "go-raleigh",
+"provider": "GoRaleigh",
+"location": "Raleigh, NC, USA",
+"loc_slug": "272-raleigh-nc-usa",
+"page": 13
+},
+{
+"provider_slug": "go-transit",
+"provider": "GO Transit",
+"location": "Toronto, ON, Canada",
+"loc_slug": "49-toronto-on-canada",
+"page": 13
+},
+{
+"provider_slug": "go-transit-oshkosh",
+"provider": "GO Transit",
+"location": "Oshkosh, WI, USA",
+"loc_slug": "308-oshkosh-wi-usa",
+"page": 13
+},
+{
+"provider_slug": "triangle-transit",
+"provider": "GoTriangle",
+"location": "Durham, NC, USA",
+"loc_slug": "275-durham-nc-usa",
+"page": 13
+},
+{
+"provider_slug": "government-of-navarra",
+"provider": "Government of Navarra",
+"location": "Spain",
+"loc_slug": "166-spain",
+"page": 13
+},
+{
+"provider_slug": "gowal",
+"provider": "GoWal",
+"location": "Florida, USA",
+"loc_slug": "74-florida-usa",
+"page": 13
+},
+{
+"provider_slug": "go-west-shuttle",
+"provider": "Go West Shuttle",
+"location": "California, USA",
+"loc_slug": "67-california-usa",
+"page": 13
+},
+{
+"provider_slug": "grande-prairie-transit",
+"provider": "Grande Prairie Transit",
+"location": "Grande Prairie, AB, Canada",
+"loc_slug": "801-grande-prairie-ab-canada",
+"page": 13
+},
+{
+"provider_slug": "grand-nancy",
+"provider": "Grand Nancy",
+"location": "Nancy, France",
+"loc_slug": "446-nancy-france",
+"page": 13
+},
+{
+"provider_slug": "grand-river-transit",
+"provider": "Grand River Transit",
+"location": "Waterloo, ON, Canada",
+"loc_slug": "159-waterloo-on-canada",
+"page": 13
+},
+{
+"provider_slug": "grand-valley-transit",
+"provider": "Grand Valley Transit",
+"location": "Colorado, USA",
+"loc_slug": "107-colorado-usa",
+"page": 13
+},
+{
+"provider_slug": "greater-bridgeport-transit",
+"provider": "Greater Bridgeport Transit",
+"location": "Bridgeport, CT, USA",
+"loc_slug": "653-bridgeport-ct-usa",
+"page": 13
+},
+{
+"provider_slug": "greater-cleveland-regional-transit-authority",
+"provider": "Greater Cleveland Regional Transit Authority",
+"location": "Cleveland, OH, USA",
+"loc_slug": "171-cleveland-oh-usa",
+"page": 14
+},
+{
+"provider_slug": "greater-lafayette-public-transportation-corporation-citybus",
+"provider": "Greater Lafayette Public Transportation Corporation (CityBus)",
+"location": "Lafayette, IN, USA",
+"loc_slug": "733-lafayette-in-usa",
+"page": 14
+},
+{
+"provider_slug": "greater-lynchburg-transit-co",
+"provider": "Greater Lynchburg Transit Co.",
+"location": "Lynchburg, VA, USA",
+"loc_slug": "494-lynchburg-va-usa",
+"page": 14
+},
+{
+"provider_slug": "greater-portland-metro",
+"provider": "Greater Portland Metro",
+"location": "Maine, USA",
+"loc_slug": "558-maine-usa",
+"page": 14
+},
+{
+"provider_slug": "greater-sudbury-transit",
+"provider": "Greater Sudbury Transit",
+"location": "Sudbury, ON, Canada",
+"loc_slug": "514-sudbury-on-canada",
+"page": 14
+},
+{
+"provider_slug": "greenbus-thailand",
+"provider": "GreenBus Thailand",
+"location": "Chiang Mai, Mueang Chiang Mai District, Chiang Mai, Thailand",
+"loc_slug": "584-chiang-mai-mueang-chiang-mai-district-chiang-mai-thailand",
+"page": 14
+},
+{
+"provider_slug": "green-mountain-community-network",
+"provider": "Green Mountain Community Network",
+"location": "Bennington, VT 05201, USA",
+"loc_slug": "421-bennington-vt-05201-usa",
+"page": 14
+},
+{
+"provider_slug": "green-mountain-transit-agency",
+"provider": "Green Mountain Transit Agency",
+"location": "Vermont, USA",
+"loc_slug": "415-vermont-usa",
+"page": 14
+},
+{
+"provider_slug": "groome-transportation",
+"provider": "Groome Transportation",
+"location": "United States",
+"loc_slug": "31-united-states",
+"page": 14
+},
+{
+"provider_slug": "grta",
+"provider": "GRTA",
+"location": "Atlanta, GA, USA",
+"loc_slug": "95-atlanta-ga-usa",
+"page": 14
+},
+{
+"provider_slug": "gruppo-torinese-trasporti",
+"provider": "Gruppo Torinese Trasporti",
+"location": "Turin, Italy",
+"loc_slug": "79-turin-italy",
+"page": 14
+},
+{
+"provider_slug": "gsp-beograd",
+"provider": "GSP Beograd",
+"location": "Belgrade, Serbia",
+"loc_slug": "706-belgrade-serbia",
+"page": 14
+},
+{
+"provider_slug": "guadalupe-flyer",
+"provider": "Guadalupe Flyer",
+"location": "California, USA",
+"loc_slug": "67-california-usa",
+"page": 14
+},
+{
+"provider_slug": "guelph-transit",
+"provider": "Guelph Transit",
+"location": "Guelph, ON, Canada",
+"loc_slug": "82-guelph-on-canada",
+"page": 14
+},
+{
+"provider_slug": "gulf-coast-center",
+"provider": "Gulf Coast Center",
+"location": "Galveston, TX, USA",
+"loc_slug": "551-galveston-tx-usa",
+"page": 14
+},
+{
+"provider_slug": "gunnison-valley-rta",
+"provider": "Gunnison Valley RTA",
+"location": "Colorado, USA",
+"loc_slug": "107-colorado-usa",
+"page": 14
+},
+{
+"provider_slug": "gwinnett-county-transit",
+"provider": "Gwinnett County Transit",
+"location": "Gwinnett County, GA, USA",
+"loc_slug": "613-gwinnett-county-ga-usa",
+"page": 14
+},
+{
+"provider_slug": "gzk-bystry",
+"provider": "GZK Bystry",
+"location": "11-500 Gizycko, Poland",
+"loc_slug": "720-11-500-gizycko-poland",
+"page": 14
+},
+{
+"provider_slug": "hamburger-verkehrsverbund-gmbh",
+"provider": "Hamburger Verkehrsverbund GmbH",
+"location": "Hamburg, Germany",
+"loc_slug": "676-hamburg-germany",
+"page": 14
+},
+{
+"provider_slug": "hamilton-street-railway",
+"provider": "Hamilton Street Railway",
+"location": "Hamilton, ON, Canada",
+"loc_slug": "48-hamilton-on-canada",
+"page": 14
+},
+{
+"provider_slug": "hampton-roads-transit",
+"provider": "Hampton Roads Transit",
+"location": "Hampton, VA, USA",
+"loc_slug": "263-hampton-va-usa",
+"page": 14
+},
+{
+"provider_slug": "harford-transit",
+"provider": "Harford Transit",
+"location": "Harford County, MD, USA",
+"loc_slug": "429-harford-county-md-usa",
+"page": 14
+},
+{
+"provider_slug": "harrisonburg-transit",
+"provider": "Harrisonburg Transit",
+"location": "Harrisonburg, VA, USA",
+"loc_slug": "437-harrisonburg-va-usa",
+"page": 14
+},
+{
+"provider_slug": "helsinki-regional-transport",
+"provider": "Helsinki Regional Transport",
+"location": "Helsinki, Finland",
+"loc_slug": "538-helsinki-finland",
+"page": 14
+},
+{
+"provider_slug": "hernando-county-transit",
+"provider": "Hernando County Transit",
+"location": "Brooksville, FL, USA",
+"loc_slug": "409-brooksville-fl-usa",
+"page": 14
+},
+{
+"provider_slug": "hillsborough-area-regional-transit",
+"provider": "Hillsborough Area Regional Transit",
+"location": "Tampa, FL, USA",
+"loc_slug": "181-tampa-fl-usa",
+"page": 15
+},
+{
+"provider_slug": "hofbus",
+"provider": "HofBus",
+"location": "Hof, Germany",
+"loc_slug": "758-hof-germany",
+"page": 15
+},
+{
+"provider_slug": "horarios-do-funchal-transportes-publicos-s-a",
+"provider": "Horários do Funchal - Transportes Públicos, S.A.",
+"location": "Funchal, Portugal",
+"loc_slug": "730-funchal-portugal",
+"page": 15
+},
+{
+"provider_slug": "huntington-park-express",
+"provider": "Huntington Park Express",
+"location": "California, USA",
+"loc_slug": "67-california-usa",
+"page": 15
+},
+{
+"provider_slug": "huntsville-shuttle",
+"provider": "Huntsville Shuttle",
+"location": "Huntsville, AL, USA",
+"loc_slug": "238-huntsville-al-usa",
+"page": 15
+},
+{
+"provider_slug": "hut-airport-shuttle",
+"provider": "HUT Airport Shuttle",
+"location": "Portland, OR, USA",
+"loc_slug": "64-portland-or-usa",
+"page": 15
+},
+{
+"provider_slug": "idbus",
+"provider": "iDBUS",
+"location": "Paris, France",
+"loc_slug": "162-paris-france",
+"page": 15
+},
+{
+"provider_slug": "ile-de-france-mobilite",
+"provider": "Ile-de-France Mobilité",
+"location": "Paris, France",
+"loc_slug": "162-paris-france",
+"page": 15
+},
+{
+"provider_slug": "impulsyon",
+"provider": "Impulsyon",
+"location": "85000 La Roche-sur-Yon, France",
+"loc_slug": "780-85000-la-roche-sur-yon-france",
+"page": 15
+},
+{
+"provider_slug": "indygo",
+"provider": "IndyGo",
+"location": "Indianapolis, IN, USA",
+"loc_slug": "165-indianapolis-in-usa",
+"page": 15
+},
+{
+"provider_slug": "intercity-group",
+"provider": "InterCity Group",
+"location": "New Zealand",
+"loc_slug": "28-new-zealand",
+"page": 15
+},
+{
+"provider_slug": "intercity-transit",
+"provider": "Intercity Transit",
+"location": "Olympia, WA, USA",
+"loc_slug": "261-olympia-wa-usa",
+"page": 15
+},
+{
+"provider_slug": "inter-island-ferry",
+"provider": "Inter-Island Ferry",
+"location": "Klawock, AK 99925, USA",
+"loc_slug": "628-klawock-ak-99925-usa",
+"page": 15
+},
+{
+"provider_slug": "i-ride-trolley",
+"provider": "I-Ride Trolley",
+"location": "Orlando, FL, USA",
+"loc_slug": "281-orlando-fl-usa",
+"page": 15
+},
+{
+"provider_slug": "irigo",
+"provider": "Irigo",
+"location": "Angers, France",
+"loc_slug": "444-angers-france",
+"page": 15
+},
+{
+"provider_slug": "irish-rail",
+"provider": "Irish Rail",
+"location": "Ireland",
+"loc_slug": "578-ireland",
+"page": 15
+},
+{
+"provider_slug": "irtramma",
+"provider": "IRTRAMMA",
+"location": "Managua, Nicaragua",
+"loc_slug": "726-managua-nicaragua",
+"page": 15
+},
+{
+"provider_slug": "jacksonville-transportation-authority",
+"provider": "Jacksonville Transportation Authority",
+"location": "Jacksonville, FL, USA",
+"loc_slug": "234-jacksonville-fl-usa",
+"page": 15
+},
+{
+"provider_slug": "janesville-transit-system",
+"provider": "Janesville Transit System",
+"location": "Janesville, WI, USA",
+"loc_slug": "488-janesville-wi-usa",
+"page": 15
+},
+{
+"provider_slug": "jatran",
+"provider": "JATRAN",
+"location": "Jackson, MS, USA",
+"loc_slug": "414-jackson-ms-usa",
+"page": 15
+},
+{
+"provider_slug": "jeffco-express",
+"provider": "JeffCo Express",
+"location": "Jefferson County, MO, USA",
+"loc_slug": "300-jefferson-county-mo-usa",
+"page": 15
+},
+{
+"provider_slug": "jfk-airtrain",
+"provider": "JFK Airtrain",
+"location": "Queens, NY, USA",
+"loc_slug": "118-queens-ny-usa",
+"page": 15
+},
+{
+"provider_slug": "jkp-direkcija-za-javni-prevoz-grada-nisa",
+"provider": "JKP Direkcija za javni prevoz Grada Niša",
+"location": "Niš, Serbia",
+"loc_slug": "788-nis-serbia",
+"page": 15
+},
+{
+"provider_slug": "josephine-county-transit",
+"provider": "Josephine County Transit",
+"location": "Josephine County, OR, USA",
+"loc_slug": "345-josephine-county-or-usa",
+"page": 15
+},
+{
+"provider_slug": "kansas-city-area-transportation-authority",
+"provider": "Kansas City Area Transportation Authority",
+"location": "Kansas City, MO, USA",
+"loc_slug": "291-kansas-city-mo-usa",
+"page": 15
+},
+{
+"provider_slug": "karlsruher-verkehrsverbundes",
+"provider": "Karlsruher Verkehrsverbundes",
+"location": "Karlsruhe, Germany",
+"loc_slug": "622-karlsruhe-germany",
+"page": 16
+},
+{
+"provider_slug": "kauno-viesasis-transportas-kvt",
+"provider": "Kauno viešasis transportas (KVT)",
+"location": "Kaunas, Lithuania",
+"loc_slug": "477-kaunas-lithuania",
+"page": 16
+},
+{
+"provider_slug": "kautra",
+"provider": "Kautra",
+"location": "Druskininkai, Lithuania",
+"loc_slug": "480-druskininkai-lithuania",
+"page": 16
+},
+{
+"provider_slug": "kern-transit",
+"provider": "Kern Transit",
+"location": "Bakersfield, CA, USA",
+"loc_slug": "246-bakersfield-ca-usa",
+"page": 16
+},
+{
+"provider_slug": "ketchikan-gateway-borough",
+"provider": "Ketchikan Gateway Borough",
+"location": "Ketchikan, AK 99901, USA",
+"loc_slug": "570-ketchikan-ak-99901-usa",
+"page": 16
+},
+{
+"provider_slug": "key-west-transit",
+"provider": "Key West Transit",
+"location": "Key West, FL 33040, USA",
+"loc_slug": "678-key-west-fl-33040-usa",
+"page": 16
+},
+{
+"provider_slug": "king-county-metro",
+"provider": "King County Metro",
+"location": "Seattle, WA, USA",
+"loc_slug": "66-seattle-wa-usa",
+"page": 16
+},
+{
+"provider_slug": "kings-area-rural-transit",
+"provider": "Kings Area Rural Transit",
+"location": "Hanford, CA 93230, USA",
+"loc_slug": "685-hanford-ca-93230-usa",
+"page": 16
+},
+{
+"provider_slug": "kings-area-rural-transit-hanford",
+"provider": "Kings Area Rural Transit",
+"location": "Hanford, CA 93230, USA",
+"loc_slug": "685-hanford-ca-93230-usa",
+"page": 16
+},
+{
+"provider_slug": "kitsap-transit",
+"provider": "Kitsap Transit",
+"location": "Bremerton, WA, USA",
+"loc_slug": "214-bremerton-wa-usa",
+"page": 16
+},
+{
+"provider_slug": "klaip-da-transport",
+"provider": "Klaipėda Transport",
+"location": "Klaipėda, Lithuania",
+"loc_slug": "478-klaip-da-lithuania",
+"page": 16
+},
+{
+"provider_slug": "klamath-shuttle",
+"provider": "Klamath Shuttle",
+"location": "Klamath Falls, OR, USA",
+"loc_slug": "344-klamath-falls-or-usa",
+"page": 16
+},
+{
+"provider_slug": "knoxville-area-transit-kat",
+"provider": "Knoxville Area Transit (KAT)",
+"location": "Knoxville, TN, USA",
+"loc_slug": "631-knoxville-tn-usa",
+"page": 16
+},
+{
+"provider_slug": "kocaeli-buyuksehir-belediyesi",
+"provider": "Kocaeli Büyükşehir Belediyesi",
+"location": "Izmit, İzmit/Kocaeli, Turkey",
+"loc_slug": "662-izmit-zmit-kocaeli-turkey",
+"page": 16
+},
+{
+"provider_slug": "kochi-metro-rail-ltd",
+"provider": "Kochi Metro Rail Ltd",
+"location": "Kochi, Kerala, India",
+"loc_slug": "723-kochi-kerala-india",
+"page": 16
+},
+{
+"provider_slug": "koleje-mazowieckie",
+"provider": "Koleje Mazowieckie",
+"location": "Warsaw, Poland",
+"loc_slug": "518-warsaw-poland",
+"page": 16
+},
+{
+"provider_slug": "koleje-wielkopolskie",
+"provider": "Koleje Wielkopolskie",
+"location": "Greater Poland Voivodeship, Poland",
+"loc_slug": "722-greater-poland-voivodeship-poland",
+"page": 16
+},
+{
+"provider_slug": "kolumbus",
+"provider": "Kolumbus",
+"location": "Rogaland, Norway",
+"loc_slug": "188-rogaland-norway",
+"page": 16
+},
+{
+"provider_slug": "komia-liikenne",
+"provider": "Komia Liikenne",
+"location": "Seinäjoki, Finland",
+"loc_slug": "785-seinajoki-finland",
+"page": 16
+},
+{
+"provider_slug": "komunikacja-miejska-omianki",
+"provider": "Komunikacja Miejska Łomianki",
+"location": "Warsaw, Poland",
+"loc_slug": "518-warsaw-poland",
+"page": 16
+},
+{
+"provider_slug": "kwanwiang-transport",
+"provider": "Kwanwiang Transport",
+"location": "Chiang Mai, Mueang Chiang Mai District, Chiang Mai, Thailand",
+"loc_slug": "584-chiang-mai-mueang-chiang-mai-district-chiang-mai-thailand",
+"page": 16
+},
+{
+"provider_slug": "la-burundesa",
+"provider": "La Burundesa",
+"location": "Bilbao, Biscay, Spain",
+"loc_slug": "484-bilbao-biscay-spain",
+"page": 16
+},
+{
+"provider_slug": "la-campana",
+"provider": "La Campana",
+"location": "California, USA",
+"loc_slug": "67-california-usa",
+"page": 16
+},
+{
+"provider_slug": "ladot-transit-services",
+"provider": "LADOT Transit Services",
+"location": "Los Angeles, CA, USA",
+"loc_slug": "154-los-angeles-ca-usa",
+"page": 16
+},
+{
+"provider_slug": "la-go-bus",
+"provider": "LA Go Bus",
+"location": "Los Angeles, CA, USA",
+"loc_slug": "154-los-angeles-ca-usa",
+"page": 16
+},
+{
+"provider_slug": "laguna-beach-transit",
+"provider": "Laguna Beach Transit",
+"location": "Laguna Beach, CA, USA",
+"loc_slug": "307-laguna-beach-ca-usa",
+"page": 17
+},
+{
+"provider_slug": "lake-champlain-ferries",
+"provider": "Lake Champlain Ferries",
+"location": "Burlington, VT, USA",
+"loc_slug": "796-burlington-vt-usa",
+"page": 17
+},
+{
+"provider_slug": "lakes-region-explorer",
+"provider": "Lakes Region Explorer",
+"location": "Cumberland County, ME, USA",
+"loc_slug": "559-cumberland-county-me-usa",
+"page": 17
+},
+{
+"provider_slug": "laketran",
+"provider": "Laketran",
+"location": "Painesville Township, OH, USA",
+"loc_slug": "516-painesville-township-oh-usa",
+"page": 17
+},
+{
+"provider_slug": "lake-transit-authority",
+"provider": "Lake Transit Authority",
+"location": "Lower Lake, CA, USA",
+"loc_slug": "449-lower-lake-ca-usa",
+"page": 17
+},
+{
+"provider_slug": "la-metro",
+"provider": "LA Metro",
+"location": "Los Angeles, CA, USA",
+"loc_slug": "154-los-angeles-ca-usa",
+"page": 17
+},
+{
+"provider_slug": "lampoon-pattana-transport",
+"provider": "Lampoon Pattana Transport",
+"location": "Chiang Mai, Mueang Chiang Mai District, Chiang Mai, Thailand",
+"loc_slug": "584-chiang-mai-mueang-chiang-mai-district-chiang-mai-thailand",
+"page": 17
+},
+{
+"provider_slug": "lane-transit-district",
+"provider": "Lane Transit District",
+"location": "Eugene, OR, USA",
+"loc_slug": "225-eugene-or-usa",
+"page": 17
+},
+{
+"provider_slug": "lassen-rural-bus",
+"provider": "Lassen Rural Bus",
+"location": "Susanville, CA, USA",
+"loc_slug": "316-susanville-ca-usa",
+"page": 17
+},
+{
+"provider_slug": "la-union",
+"provider": "La Union",
+"location": "Bilbao, Biscay, Spain",
+"loc_slug": "484-bilbao-biscay-spain",
+"page": 17
+},
+{
+"provider_slug": "lawndale-beat",
+"provider": "Lawndale Beat",
+"location": "Lawndale, CA, USA",
+"loc_slug": "799-lawndale-ca-usa",
+"page": 17
+},
+{
+"provider_slug": "lehigh-and-northampton-transportation-authority",
+"provider": "Lehigh and Northampton Transportation Authority",
+"location": "Allentown, PA, USA",
+"loc_slug": "459-allentown-pa-usa",
+"page": 17
+},
+{
+"provider_slug": "leipziger-verkehrsbetriebe",
+"provider": "Leipziger Verkehrsbetriebe",
+"location": "Leipzig, Germany",
+"loc_slug": "729-leipzig-germany",
+"page": 17
+},
+{
+"provider_slug": "leter-bus",
+"provider": "Let'er Bus",
+"location": "Pendleton, OR 97801, USA",
+"loc_slug": "337-pendleton-or-97801-usa",
+"page": 17
+},
+{
+"provider_slug": "lextran",
+"provider": "Lextran",
+"location": "Lexington, KY, USA",
+"loc_slug": "207-lexington-ky-usa",
+"page": 17
+},
+{
+"provider_slug": "lignes-dazur",
+"provider": "Lignes d'Azur",
+"location": "Nice, France",
+"loc_slug": "541-nice-france",
+"page": 17
+},
+{
+"provider_slug": "lignes-urbaines-du-pays-de-grasse",
+"provider": "Lignes urbaines du Pays de Grasse",
+"location": "Grasse, France",
+"loc_slug": "754-grasse-france",
+"page": 17
+},
+{
+"provider_slug": "liikennevirasto",
+"provider": "Liikennevirasto",
+"location": "North Karelia, Finland",
+"loc_slug": "537-north-karelia-finland",
+"page": 17
+},
+{
+"provider_slug": "limoliner",
+"provider": "LimoLiner",
+"location": "Boston, MA, USA",
+"loc_slug": "93-boston-ma-usa",
+"page": 17
+},
+{
+"provider_slug": "lincoln-county-transit",
+"provider": "Lincoln County Transit",
+"location": "Lincoln County, OR, USA",
+"loc_slug": "346-lincoln-county-or-usa",
+"page": 17
+},
+{
+"provider_slug": "link-transit",
+"provider": "Link Transit",
+"location": "Wenatchee, WA, USA",
+"loc_slug": "299-wenatchee-wa-usa",
+"page": 17
+},
+{
+"provider_slug": "linn-benton-loop-bus",
+"provider": "Linn-Benton Loop Bus",
+"location": "Albany, OR, USA",
+"loc_slug": "328-albany-or-usa",
+"page": 17
+},
+{
+"provider_slug": "linn-shuttle",
+"provider": "Linn Shuttle",
+"location": "Linn County, OR, USA",
+"loc_slug": "347-linn-county-or-usa",
+"page": 17
+},
+{
+"provider_slug": "livermore-amador-valley-transit-authority",
+"provider": "Livermore Amador Valley Transit Authority",
+"location": "Livermore, CA, USA",
+"loc_slug": "507-livermore-ca-usa",
+"page": 17
+},
+{
+"provider_slug": "logan-express",
+"provider": "Logan Express",
+"location": "Boston, MA, USA",
+"loc_slug": "93-boston-ma-usa",
+"page": 17
+},
+{
+"provider_slug": "london-transit-commission",
+"provider": "London Transit Commission",
+"location": "London, ON, Canada",
+"loc_slug": "600-london-on-canada",
+"page": 18
+},
+{
+"provider_slug": "long-beach-transit",
+"provider": "Long Beach Transit",
+"location": "Long Beach, CA, USA",
+"loc_slug": "509-long-beach-ca-usa",
+"page": 18
+},
+{
+"provider_slug": "lsl-lahti",
+"provider": "LSL",
+"location": "Lahti, Finland",
+"loc_slug": "638-lahti-finland",
+"page": 18
+},
+{
+"provider_slug": "lsl",
+"provider": "LSL",
+"location": "Lahti, Finland",
+"loc_slug": "638-lahti-finland",
+"page": 18
+},
+{
+"provider_slug": "maanteeamet",
+"provider": "Maanteeamet",
+"location": "Estonia",
+"loc_slug": "369-estonia",
+"page": 18
+},
+{
+"provider_slug": "macs-transit",
+"provider": "MACS Transit",
+"location": "Fairbanks, AK, USA",
+"loc_slug": "474-fairbanks-ak-usa",
+"page": 18
+},
+{
+"provider_slug": "madera-area-express",
+"provider": "Madera Area Express",
+"location": "Madera, CA, USA",
+"loc_slug": "317-madera-ca-usa",
+"page": 18
+},
+{
+"provider_slug": "madera-county-transit",
+"provider": "Madera County Transit",
+"location": "Madera, CA, USA",
+"loc_slug": "317-madera-ca-usa",
+"page": 18
+},
+{
+"provider_slug": "madison-county-transit",
+"provider": "Madison County Transit",
+"location": "Saint Louis, MO, USA",
+"loc_slug": "290-saint-louis-mo-usa",
+"page": 18
+},
+{
+"provider_slug": "malheur-council-on-aging-community-services",
+"provider": "Malheur Council on Aging & Community Services",
+"location": "Malheur County, OR, USA",
+"loc_slug": "497-malheur-county-or-usa",
+"page": 18
+},
+{
+"provider_slug": "manatee-county-area-transit-manatee-county",
+"provider": "Manatee County Area Transit",
+"location": "Manatee County, FL, USA",
+"loc_slug": "304-manatee-county-fl-usa",
+"page": 18
+},
+{
+"provider_slug": "manatee-county-area-transit",
+"provider": "Manatee County Area Transit",
+"location": "Bradenton, FL, USA",
+"loc_slug": "283-bradenton-fl-usa",
+"page": 18
+},
+{
+"provider_slug": "marble-valley-regional-transit-district",
+"provider": "Marble Valley Regional Transit District",
+"location": "Rutland, VT, USA",
+"loc_slug": "423-rutland-vt-usa",
+"page": 18
+},
+{
+"provider_slug": "mar-chiquita-srl",
+"provider": "Mar Chiquita SRL",
+"location": "Córdoba, Cordoba, Argentina",
+"loc_slug": "590-cordoba-cordoba-argentina",
+"page": 18
+},
+{
+"provider_slug": "marin-transit",
+"provider": "Marin Transit",
+"location": "Marin County, CA, USA",
+"loc_slug": "250-marin-county-ca-usa",
+"page": 18
+},
+{
+"provider_slug": "marshalltown-municipal-transit",
+"provider": "Marshalltown Municipal Transit",
+"location": "Marshalltown, IA 50158, USA",
+"loc_slug": "644-marshalltown-ia-50158-usa",
+"page": 18
+},
+{
+"provider_slug": "marta",
+"provider": "MARTA",
+"location": "Atlanta, GA, USA",
+"loc_slug": "95-atlanta-ga-usa",
+"page": 18
+},
+{
+"provider_slug": "mason-city-public-transit",
+"provider": "Mason City Public Transit",
+"location": "Mason City, IA 50401, USA",
+"loc_slug": "645-mason-city-ia-50401-usa",
+"page": 18
+},
+{
+"provider_slug": "mason-transit",
+"provider": "Mason Transit",
+"location": "Mason County, WA, USA",
+"loc_slug": "438-mason-county-wa-usa",
+"page": 18
+},
+{
+"provider_slug": "massdot",
+"provider": "massDOT",
+"location": "Massachusetts, USA",
+"loc_slug": "92-massachusetts-usa",
+"page": 18
+},
+{
+"provider_slug": "massport",
+"provider": "Massport",
+"location": "Boston, MA, USA",
+"loc_slug": "93-boston-ma-usa",
+"page": 18
+},
+{
+"provider_slug": "matbus",
+"provider": "MATBUS",
+"location": "Fargo, ND, USA",
+"loc_slug": "603-fargo-nd-usa",
+"page": 18
+},
+{
+"provider_slug": "mazamet",
+"provider": "MAZAMET",
+"location": "81100 Castres, France",
+"loc_slug": "781-81100-castres-france",
+"page": 18
+},
+{
+"provider_slug": "mbta",
+"provider": "MBTA",
+"location": "Boston, MA, USA",
+"loc_slug": "93-boston-ma-usa",
+"page": 18
+},
+{
+"provider_slug": "mendocino-transit-authority-mendocino-county",
+"provider": "Mendocino Transit Authority",
+"location": "Mendocino County, CA, USA",
+"loc_slug": "318-mendocino-county-ca-usa",
+"page": 18
+},
+{
+"provider_slug": "mendocino-transit-authority",
+"provider": "Mendocino Transit Authority",
+"location": "Mendocino, CA, USA",
+"loc_slug": "160-mendocino-ca-usa",
+"page": 19
+},
+{
+"provider_slug": "merced-transit-authority",
+"provider": "Merced Transit Authority",
+"location": "Merced, CA, USA",
+"loc_slug": "456-merced-ca-usa",
+"page": 19
+},
+{
+"provider_slug": "merseylink",
+"provider": "Merseylink",
+"location": "Tasmania, Australia",
+"loc_slug": "221-tasmania-australia",
+"page": 19
+},
+{
+"provider_slug": "mersin-belesiyesi-otob-s-hatlar",
+"provider": "Mersin Belesiyesi Otobüs Hatları",
+"location": "Mersin, Akdeniz/Mersin, Turkey",
+"loc_slug": "759-mersin-akdeniz-mersin-turkey",
+"page": 19
+},
+{
+"provider_slug": "metlink",
+"provider": "Metlink",
+"location": "Wellington, New Zealand",
+"loc_slug": "29-wellington-new-zealand",
+"page": 19
+},
+{
+"provider_slug": "metra",
+"provider": "Metra",
+"location": "Chicago, IL, USA",
+"loc_slug": "146-chicago-il-usa",
+"page": 19
+},
+{
+"provider_slug": "metro",
+"provider": "METRO",
+"location": "Houston, TX, USA",
+"loc_slug": "40-houston-tx-usa",
+"page": 19
+},
+{
+"provider_slug": "metro-bilbao",
+"provider": "Metro Bilbao",
+"location": "Bilbao, Biscay, Spain",
+"loc_slug": "484-bilbao-biscay-spain",
+"page": 19
+},
+{
+"provider_slug": "metrobus-transit",
+"provider": "Metrobus Transit",
+"location": "St. John's, NL, Canada",
+"loc_slug": "211-st-johns-nl-canada",
+"page": 19
+},
+{
+"provider_slug": "metro-de-lisboa",
+"provider": "Metro de Lisboa",
+"location": "Lisbon, Portugal",
+"loc_slug": "671-lisbon-portugal",
+"page": 19
+},
+{
+"provider_slug": "metro-de-malaga",
+"provider": "Metro de Málaga",
+"location": "Málaga, Spain",
+"loc_slug": "701-malaga-spain",
+"page": 19
+},
+{
+"provider_slug": "metrolink",
+"provider": "Metrolink",
+"location": "Los Angeles, CA, USA",
+"loc_slug": "154-los-angeles-ca-usa",
+"page": 19
+},
+{
+"provider_slug": "metropole-europeenne-de-lille",
+"provider": "Métropole Européenne de Lille",
+"location": "Lille, France",
+"loc_slug": "763-lille-france",
+"page": 19
+},
+{
+"provider_slug": "metrotas",
+"provider": "MetroTas",
+"location": "Tasmania, Australia",
+"loc_slug": "221-tasmania-australia",
+"page": 19
+},
+{
+"provider_slug": "metrotransit",
+"provider": "MetroTransit",
+"location": "Halifax, NS, Canada",
+"loc_slug": "53-halifax-ns-canada",
+"page": 19
+},
+{
+"provider_slug": "metro-transit",
+"provider": "Metro Transit",
+"location": "Minneapolis, MN, USA",
+"loc_slug": "150-minneapolis-mn-usa",
+"page": 19
+},
+{
+"provider_slug": "metro-transit-madison",
+"provider": "Metro Transit",
+"location": "Madison, WI, USA",
+"loc_slug": "152-madison-wi-usa",
+"page": 19
+},
+{
+"provider_slug": "metro-warszawskie",
+"provider": "Metro Warszawskie",
+"location": "Warsaw, Poland",
+"loc_slug": "518-warsaw-poland",
+"page": 19
+},
+{
+"provider_slug": "metz-metropole",
+"provider": "Metz Métropole",
+"location": "Metz, France",
+"loc_slug": "611-metz-france",
+"page": 19
+},
+{
+"provider_slug": "mexico-city-federal-district-government",
+"provider": "Mexico City Federal District Government",
+"location": "Mexico City, Federal District, Mexico",
+"loc_slug": "104-mexico-city-federal-district-mexico",
+"page": 19
+},
+{
+"provider_slug": "miami-dade-county-transit",
+"provider": "Miami-Dade County Transit",
+"location": "Miami, FL, USA",
+"loc_slug": "75-miami-fl-usa",
+"page": 19
+},
+{
+"provider_slug": "michigan-flyer",
+"provider": "Michigan Flyer",
+"location": "East Lansing, MI, USA",
+"loc_slug": "557-east-lansing-mi-usa",
+"page": 19
+},
+{
+"provider_slug": "middlesex-3-tma",
+"provider": "Middlesex 3 TMA",
+"location": "Middlesex County, MA, USA",
+"loc_slug": "571-middlesex-county-ma-usa",
+"page": 19
+},
+{
+"provider_slug": "milton-transit",
+"provider": "Milton Transit",
+"location": "Milton, ON, Canada",
+"loc_slug": "640-milton-on-canada",
+"page": 19
+},
+{
+"provider_slug": "milwaukee-county-transit-system",
+"provider": "Milwaukee County Transit System",
+"location": "Milwaukee, WI, USA",
+"loc_slug": "153-milwaukee-wi-usa",
+"page": 19
+},
+{
+"provider_slug": "ministry-of-transport-and-communications",
+"provider": "Ministry of Transport and Communications",
+"location": "Finland",
+"loc_slug": "530-finland",
+"page": 20
+},
+{
+"provider_slug": "ministry-of-transport-and-road-safety",
+"provider": "Ministry of Transport and Road Safety",
+"location": "Israel",
+"loc_slug": "529-israel",
+"page": 20
+},
+{
+"provider_slug": "minnesota-valley-transit-authority",
+"provider": "Minnesota Valley Transit Authority",
+"location": "Minneapolis, MN, USA",
+"loc_slug": "150-minneapolis-mn-usa",
+"page": 20
+},
+{
+"provider_slug": "mission-bay-tma",
+"provider": "Mission Bay TMA",
+"location": "San Francisco, CA, USA",
+"loc_slug": "68-san-francisco-ca-usa",
+"page": 20
+},
+{
+"provider_slug": "miway",
+"provider": "MiWay",
+"location": "Mississauga, ON, Canada",
+"loc_slug": "482-mississauga-on-canada",
+"page": 20
+},
+{
+"provider_slug": "mks-krosno-przyjazdy-pl",
+"provider": "MKS Krosno / PRZYJAZDY.PL",
+"location": "Krosno, Poland",
+"loc_slug": "771-krosno-poland",
+"page": 20
+},
+{
+"provider_slug": "mobi-cascais",
+"provider": "Mobi Cascais",
+"location": "Cascais, Portugal",
+"loc_slug": "703-cascais-portugal",
+"page": 20
+},
+{
+"provider_slug": "mobilita-e-trasporti-molfetta",
+"provider": "Mobilità e Trasporti Molfetta",
+"location": "Molfetta BA, Italy",
+"loc_slug": "314-molfetta-ba-italy",
+"page": 20
+},
+{
+"provider_slug": "modesto-area-express",
+"provider": "Modesto Area Express",
+"location": "Modesto, CA, USA",
+"loc_slug": "319-modesto-ca-usa",
+"page": 20
+},
+{
+"provider_slug": "monkey-forest-ubud",
+"provider": "Monkey Forest Ubud",
+"location": "Bali, Indonesia",
+"loc_slug": "779-bali-indonesia",
+"page": 20
+},
+{
+"provider_slug": "monroe-county-transportation-authority",
+"provider": "Monroe County Transportation Authority",
+"location": "Monroe County, PA, USA",
+"loc_slug": "485-monroe-county-pa-usa",
+"page": 20
+},
+{
+"provider_slug": "montebello-bus-lines",
+"provider": "Montebello Bus Lines",
+"location": "California, USA",
+"loc_slug": "67-california-usa",
+"page": 20
+},
+{
+"provider_slug": "monterey-salinas-transit",
+"provider": "Monterey-Salinas Transit",
+"location": "Monterey, CA, USA",
+"loc_slug": "612-monterey-ca-usa",
+"page": 20
+},
+{
+"provider_slug": "montgomery-county-department-of-transportation",
+"provider": "Montgomery County Department of Transportation",
+"location": "Montgomery, MD, USA",
+"loc_slug": "185-montgomery-md-usa",
+"page": 20
+},
+{
+"provider_slug": "montgomery-transit",
+"provider": "Montgomery Transit",
+"location": "Montgomery, AL, USA",
+"loc_slug": "495-montgomery-al-usa",
+"page": 20
+},
+{
+"provider_slug": "mornington-railway",
+"provider": "Mornington Railway",
+"location": "Mornington Peninsula, VIC, Australia",
+"loc_slug": "591-mornington-peninsula-vic-australia",
+"page": 20
+},
+{
+"provider_slug": "mountain-line",
+"provider": "Mountain Line",
+"location": "Flagstaff, AZ, USA",
+"loc_slug": "191-flagstaff-az-usa",
+"page": 20
+},
+{
+"provider_slug": "mountain-line-missoula",
+"provider": "Mountain Line",
+"location": "Missoula, MT, USA",
+"loc_slug": "565-missoula-mt-usa",
+"page": 20
+},
+{
+"provider_slug": "mountain-metropolitan-transit",
+"provider": "Mountain Metropolitan Transit",
+"location": "Colorado Springs, CO, USA",
+"loc_slug": "282-colorado-springs-co-usa",
+"page": 20
+},
+{
+"provider_slug": "mountain-rides-transportation-authority",
+"provider": "Mountain Rides Transportation Authority",
+"location": "Ketchum, ID, USA",
+"loc_slug": "279-ketchum-id-usa",
+"page": 20
+},
+{
+"provider_slug": "mountain-transit",
+"provider": "Mountain Transit",
+"location": "Big Bear, CA, USA",
+"loc_slug": "451-big-bear-ca-usa",
+"page": 20
+},
+{
+"provider_slug": "movibus-s-r-l",
+"provider": "Movibus S.r.l.",
+"location": "Milan, Italy",
+"loc_slug": "247-milan-italy",
+"page": 20
+},
+{
+"provider_slug": "mpk-om-a",
+"provider": "MPK Łomża",
+"location": "18-400 Lomza, Poland",
+"loc_slug": "717-18-400-lomza-poland",
+"page": 20
+},
+{
+"provider_slug": "mpk-sa-w-krakowie",
+"provider": "MPK SA w Krakowie",
+"location": "Kraków, Poland",
+"loc_slug": "713-krakow-poland",
+"page": 20
+},
+{
+"provider_slug": "mpk-wroc-aw",
+"provider": "MPK Wrocław",
+"location": "Wrocław, Poland",
+"loc_slug": "486-wroc-aw-poland",
+"page": 20
+},
+{
+"provider_slug": "mta-maryland",
+"provider": "MTA Maryland",
+"location": "Maryland, USA",
+"loc_slug": "133-maryland-usa",
+"page": 21
+},
+{
+"provider_slug": "mt-hood-express",
+"provider": "Mt Hood Express",
+"location": "Sandy, OR, USA",
+"loc_slug": "348-sandy-or-usa",
+"page": 21
+},
+{
+"provider_slug": "m-nchner-verkehrs-und-tarifverbund",
+"provider": "Münchner Verkehrs- und Tarifverbund",
+"location": "Munich, Germany",
+"loc_slug": "734-munich-germany",
+"page": 21
+},
+{
+"provider_slug": "muscabus",
+"provider": "MuscaBus",
+"location": "Muscatine, IA 52761, USA",
+"loc_slug": "629-muscatine-ia-52761-usa",
+"page": 21
+},
+{
+"provider_slug": "mvgo",
+"provider": "MVgo",
+"location": "Mountain View, CA, USA",
+"loc_slug": "556-mountain-view-ca-usa",
+"page": 21
+},
+{
+"provider_slug": "mvk-zrt",
+"provider": "MVK Zrt",
+"location": "Miskolc, Hungary",
+"loc_slug": "608-miskolc-hungary",
+"page": 21
+},
+{
+"provider_slug": "mzdik-radom",
+"provider": "MZDiK Radom",
+"location": "Radom, Poland",
+"loc_slug": "674-radom-poland",
+"page": 21
+},
+{
+"provider_slug": "nagaibus",
+"provider": "Nagaibus",
+"location": "Gunma, Japan",
+"loc_slug": "778-gunma-japan",
+"page": 21
+},
+{
+"provider_slug": "naldo-verkehrsverbund",
+"provider": "naldo Verkehrsverbund",
+"location": "Hechingen, Germany",
+"loc_slug": "792-hechingen-germany",
+"page": 21
+},
+{
+"provider_slug": "napa-vine",
+"provider": "Napa VINE",
+"location": "California, USA",
+"loc_slug": "67-california-usa",
+"page": 21
+},
+{
+"provider_slug": "nashville-mta",
+"provider": "Nashville MTA",
+"location": "Nashville, TN, USA",
+"loc_slug": "175-nashville-tn-usa",
+"page": 21
+},
+{
+"provider_slug": "nassau-inter-county-express",
+"provider": "Nassau Inter-County Express",
+"location": "Nassau, NY, USA",
+"loc_slug": "200-nassau-ny-usa",
+"page": 21
+},
+{
+"provider_slug": "national-park-service",
+"provider": "National Park Service",
+"location": "United States",
+"loc_slug": "31-united-states",
+"page": 21
+},
+{
+"provider_slug": "net-nordesttrasporti",
+"provider": "NET - Nordesttrasporti",
+"location": "20900 Monza, Province of Monza and Brianza, Italy",
+"loc_slug": "790-20900-monza-province-of-monza-and-brianza-italy",
+"page": 21
+},
+{
+"provider_slug": "new-orleans-regional-transit-authority",
+"provider": "New Orleans Regional Transit Authority",
+"location": "New Orleans, LA, USA",
+"loc_slug": "243-new-orleans-la-usa",
+"page": 21
+},
+{
+"provider_slug": "mta",
+"provider": "New York City MTA",
+"location": "New York, NY, USA",
+"loc_slug": "91-new-york-ny-usa",
+"page": 21
+},
+{
+"provider_slug": "niagara-frontier-transportation-authority",
+"provider": "Niagara Frontier Transportation Authority",
+"location": "Buffalo, NY, USA",
+"loc_slug": "183-buffalo-ny-usa",
+"page": 21
+},
+{
+"provider_slug": "nj-transit",
+"provider": "NJ Transit",
+"location": "New Jersey, USA",
+"loc_slug": "293-new-jersey-usa",
+"page": 21
+},
+{
+"provider_slug": "norsk-reiseinformasjon-as",
+"provider": "Norsk Reiseinformasjon AS",
+"location": "Norway",
+"loc_slug": "83-norway",
+"page": 21
+},
+{
+"provider_slug": "north-carolina-state-university",
+"provider": "North Carolina State University",
+"location": "Raleigh, NC, USA",
+"loc_slug": "272-raleigh-nc-usa",
+"page": 21
+},
+{
+"provider_slug": "nctd",
+"provider": "North County Transit District",
+"location": "San Diego, CA, USA",
+"loc_slug": "155-san-diego-ca-usa",
+"page": 21
+},
+{
+"provider_slug": "northeast-oregon-public-transit",
+"provider": "Northeast Oregon Public Transit",
+"location": "La Grande, OR 97850, USA",
+"loc_slug": "329-la-grande-or-97850-usa",
+"page": 21
+},
+{
+"provider_slug": "northern-chiang-mai",
+"provider": "Northern Chiang Mai",
+"location": "Chiang Mai, Mueang Chiang Mai District, Chiang Mai, Thailand",
+"loc_slug": "584-chiang-mai-mueang-chiang-mai-district-chiang-mai-thailand",
+"page": 21
+},
+{
+"provider_slug": "northwest-point",
+"provider": "NorthWest POINT",
+"location": "Astoria, OR, USA",
+"loc_slug": "349-astoria-or-usa",
+"page": 21
+},
+{
+"provider_slug": "norwalk-transit-system",
+"provider": "Norwalk Transit System",
+"location": "Norwalk, CA, USA",
+"loc_slug": "610-norwalk-ca-usa",
+"page": 21
+},
+{
+"provider_slug": "nouvelle-aquitaine",
+"provider": "Nouvelle Aquitaine",
+"location": "Nouvelle-Aquitaine, France",
+"loc_slug": "783-nouvelle-aquitaine-france",
+"page": 22
+},
+{
+"provider_slug": "nt-department-of-transport",
+"provider": "NT Department of Transport",
+"location": "Darwin NT, Australia",
+"loc_slug": "374-darwin-nt-australia",
+"page": 22
+},
+{
+"provider_slug": "nyc-dot",
+"provider": "NYC DOT",
+"location": "New York, NY, USA",
+"loc_slug": "91-new-york-ny-usa",
+"page": 22
+},
+{
+"provider_slug": "nyc-ferry",
+"provider": "NYC Ferry",
+"location": "New York, NY, USA",
+"loc_slug": "91-new-york-ny-usa",
+"page": 22
+},
+{
+"provider_slug": "oakville-transit",
+"provider": "Oakville Transit",
+"location": "Oakville, ON, Canada",
+"loc_slug": "461-oakville-on-canada",
+"page": 22
+},
+{
+"provider_slug": "ocean-city-transportation",
+"provider": "Ocean City Transportation",
+"location": "Ocean City, MD, USA",
+"loc_slug": "430-ocean-city-md-usa",
+"page": 22
+},
+{
+"provider_slug": "oc-transpo",
+"provider": "OC Transpo",
+"location": "Ottawa, ON, Canada",
+"loc_slug": "47-ottawa-on-canada",
+"page": 22
+},
+{
+"provider_slug": "omnitrans",
+"provider": "OmniTrans",
+"location": "San Bernardino, CA, USA",
+"loc_slug": "220-san-bernardino-ca-usa",
+"page": 22
+},
+{
+"provider_slug": "openov",
+"provider": "OpenOV",
+"location": "Luxembourg",
+"loc_slug": "465-luxembourg",
+"page": 22
+},
+{
+"provider_slug": "opentransit",
+"provider": "OpenTransit",
+"location": "Shizuoka Prefecture, Japan",
+"loc_slug": "257-shizuoka-prefecture-japan",
+"page": 22
+},
+{
+"provider_slug": "orange-county-transportation-authority",
+"provider": "Orange County Transportation Authority",
+"location": "Orange County, CA, USA",
+"loc_slug": "156-orange-county-ca-usa",
+"page": 22
+},
+{
+"provider_slug": "oregon-express-shuttle",
+"provider": "Oregon Express Shuttle",
+"location": "Albany, OR, USA",
+"loc_slug": "328-albany-or-usa",
+"page": 22
+},
+{
+"provider_slug": "ostalbmobil-verkehrsverbund",
+"provider": "OstalbMobil – Verkehrsverbund",
+"location": "Ostalbkreis, Germany",
+"loc_slug": "793-ostalbkreis-germany",
+"page": 22
+},
+{
+"provider_slug": "otago-regional-council",
+"provider": "Otago Regional Council",
+"location": "Otago, New Zealand",
+"loc_slug": "749-otago-new-zealand",
+"page": 22
+},
+{
+"provider_slug": "oulun-joukkoliikenne",
+"provider": "Oulun joukkoliikenne",
+"location": "Oulu, Finland",
+"loc_slug": "533-oulu-finland",
+"page": 22
+},
+{
+"provider_slug": "ov",
+"provider": "OV",
+"location": "The Netherlands",
+"loc_slug": "194-the-netherlands",
+"page": 22
+},
+{
+"provider_slug": "pace",
+"provider": "Pace Suburban Bus",
+"location": "Chicago, IL, USA",
+"loc_slug": "146-chicago-il-usa",
+"page": 22
+},
+{
+"provider_slug": "pacific-crest-bus-lines",
+"provider": "Pacific Crest Bus Lines",
+"location": "Eugene, OR, USA",
+"loc_slug": "225-eugene-or-usa",
+"page": 22
+},
+{
+"provider_slug": "pacific-transit",
+"provider": "Pacific Transit",
+"location": "Pacific County, WA, USA",
+"loc_slug": "580-pacific-county-wa-usa",
+"page": 22
+},
+{
+"provider_slug": "palm-tran",
+"provider": "Palm Tran",
+"location": "West Palm Beach, FL, USA",
+"loc_slug": "462-west-palm-beach-fl-usa",
+"page": 22
+},
+{
+"provider_slug": "palos-verdes-peninsula-transit-authority",
+"provider": "Palos Verdes Peninsula Transit Authority",
+"location": "Palos Verdes Peninsula, CA, USA",
+"loc_slug": "454-palos-verdes-peninsula-ca-usa",
+"page": 22
+},
+{
+"provider_slug": "palo-verde-valley-transit-agency",
+"provider": "Palo Verde Valley Transit Agency",
+"location": "Palo Verde Valley, California 92266, USA",
+"loc_slug": "499-palo-verde-valley-california-92266-usa",
+"page": 22
+},
+{
+"provider_slug": "panevezio-autobusu-parkas",
+"provider": "Panevezio Autobusu Parkas",
+"location": "Panevėžys, Lithuania",
+"loc_slug": "479-panev-zys-lithuania",
+"page": 22
+},
+{
+"provider_slug": "pasadena-transit",
+"provider": "Pasadena Transit",
+"location": "Pasadena, CA, USA",
+"loc_slug": "697-pasadena-ca-usa",
+"page": 22
+},
+{
+"provider_slug": "pasco-county-public-transportation",
+"provider": "Pasco County Public Transportation",
+"location": "Pasco County, FL, USA",
+"loc_slug": "660-pasco-county-fl-usa",
+"page": 22
+},
+{
+"provider_slug": "pass-transit",
+"provider": "PASS Transit",
+"location": "Beaumont, CA, USA",
+"loc_slug": "298-beaumont-ca-usa",
+"page": 23
+},
+{
+"provider_slug": "patco",
+"provider": "PATCO",
+"location": "New Jersey, USA",
+"loc_slug": "293-new-jersey-usa",
+"page": 23
+},
+{
+"provider_slug": "people-mover-grant-county",
+"provider": "People Mover",
+"location": "Grant County, OR, USA",
+"loc_slug": "350-grant-county-or-usa",
+"page": 23
+},
+{
+"provider_slug": "people-mover",
+"provider": "People Mover",
+"location": "Anchorage, AK, USA",
+"loc_slug": "277-anchorage-ak-usa",
+"page": 23
+},
+{
+"provider_slug": "petaluma-transit-gtfs",
+"provider": "Petaluma Transit GTFS",
+"location": "Petaluma, CA, USA",
+"loc_slug": "496-petaluma-ca-usa",
+"page": 23
+},
+{
+"provider_slug": "philippines",
+"provider": "Philippines Dept of Transportation",
+"location": "Philippines",
+"loc_slug": "110-philippines",
+"page": 23
+},
+{
+"provider_slug": "piedmont-authority-for-regional-transportation",
+"provider": "Piedmont Authority for Regional Transportation",
+"location": "Greensboro, NC, USA",
+"loc_slug": "396-greensboro-nc-usa",
+"page": 23
+},
+{
+"provider_slug": "pierce-transit",
+"provider": "Pierce Transit",
+"location": "Pierce County, WA, USA",
+"loc_slug": "335-pierce-county-wa-usa",
+"page": 23
+},
+{
+"provider_slug": "pkp-szybka-kolej-miejska-w-trojmie-cie",
+"provider": "PKP Szybka Kolej Miejska w Trójmieście",
+"location": "Tricity, Poland, Poland",
+"loc_slug": "721-tricity-poland-poland",
+"page": 23
+},
+{
+"provider_slug": "placer-county-transit",
+"provider": "Placer County Transit",
+"location": "Placer County, CA, USA",
+"loc_slug": "296-placer-county-ca-usa",
+"page": 23
+},
+{
+"provider_slug": "plumas-transit",
+"provider": "Plumas Transit",
+"location": "Plumas County, CA, USA",
+"loc_slug": "320-plumas-county-ca-usa",
+"page": 23
+},
+{
+"provider_slug": "pocatello-regional-transit",
+"provider": "Pocatello Regional Transit",
+"location": "Pocatello, ID, USA",
+"loc_slug": "745-pocatello-id-usa",
+"page": 23
+},
+{
+"provider_slug": "port-authority-of-allegheny-county",
+"provider": "Port Authority of Allegheny County",
+"location": "Pittsburgh, PA, USA",
+"loc_slug": "206-pittsburgh-pa-usa",
+"page": 23
+},
+{
+"provider_slug": "port-authority-of-new-york-and-new-jersey",
+"provider": "Port Authority of New York and New Jersey",
+"location": "Jersey City, NJ, USA",
+"loc_slug": "294-jersey-city-nj-usa",
+"page": 23
+},
+{
+"provider_slug": "prtc",
+"provider": "Potomac and Rappahannock Transportation Commission",
+"location": "Woodbridge, VA, USA",
+"loc_slug": "262-woodbridge-va-usa",
+"page": 23
+},
+{
+"provider_slug": "praha",
+"provider": "Praha",
+"location": "Prague, Czechia",
+"loc_slug": "588-prague-czechia",
+"page": 23
+},
+{
+"provider_slug": "prairie-express-transit",
+"provider": "Prairie Express Transit",
+"location": "Colorado, USA",
+"loc_slug": "107-colorado-usa",
+"page": 23
+},
+{
+"provider_slug": "prazska-integrovana-doprava",
+"provider": "Prazska integrovana doprava",
+"location": "Prague, Czechia",
+"loc_slug": "588-prague-czechia",
+"page": 23
+},
+{
+"provider_slug": "prefeitura-de-bage",
+"provider": "Prefeitura de Bage",
+"location": "Bagé, RS, Brazil",
+"loc_slug": "572-bage-rs-brazil",
+"page": 23
+},
+{
+"provider_slug": "premprachatransport",
+"provider": "PremprachaTransport",
+"location": "Chiang Mai, Mueang Chiang Mai District, Chiang Mai, Thailand",
+"loc_slug": "761-chiang-mai-mueang-chiang-mai-district-chiang-mai-thailand",
+"page": 23
+},
+{
+"provider_slug": "prince-georges-county-thebus",
+"provider": "Prince George's County TheBus",
+"location": "Prince George's County, MD, USA",
+"loc_slug": "696-prince-georges-county-md-usa",
+"page": 23
+},
+{
+"provider_slug": "przyjazdy-pl-plock",
+"provider": "PRZYJAZDY.PL",
+"location": "Plock, Poland",
+"loc_slug": "775-plock-poland",
+"page": 23
+},
+{
+"provider_slug": "przyjazdy-pl",
+"provider": "PRZYJAZDY.PL",
+"location": "Bielawa, Poland",
+"loc_slug": "766-bielawa-poland",
+"page": 23
+},
+{
+"provider_slug": "przyjazdy-pl-nowy-sacz",
+"provider": "PRZYJAZDY.PL",
+"location": "33-300 Nowy Sacz, Poland",
+"loc_slug": "772-33-300-nowy-sacz-poland",
+"page": 23
+},
+{
+"provider_slug": "przyjazdy-pl-boles-awiec",
+"provider": "PRZYJAZDY.PL",
+"location": "59-700 Bolesławiec, Poland",
+"loc_slug": "767-59-700-boles-awiec-poland",
+"page": 23
+},
+{
+"provider_slug": "psta",
+"provider": "PSTA",
+"location": "Pinellas, FL, USA",
+"loc_slug": "180-pinellas-fl-usa",
+"page": 24
+},
+{
+"provider_slug": "ptv",
+"provider": "PTV",
+"location": "Melbourne VIC, Australia",
+"loc_slug": "323-melbourne-vic-australia",
+"page": 24
+},
+{
+"provider_slug": "puget-sound-region",
+"provider": "Puget Sound Region",
+"location": "Seattle, WA, USA",
+"loc_slug": "66-seattle-wa-usa",
+"page": 24
+},
+{
+"provider_slug": "pulaski-area-transit",
+"provider": "Pulaski Area Transit",
+"location": "Pulaski, VA, USA",
+"loc_slug": "311-pulaski-va-usa",
+"page": 24
+},
+{
+"provider_slug": "quadri-orari-aspo",
+"provider": "Quadri orari ASPO",
+"location": "Sardinia, Italy",
+"loc_slug": "735-sardinia-italy",
+"page": 24
+},
+{
+"provider_slug": "quadri-orari-atp-nuoro",
+"provider": "Quadri orari ATP Nuoro",
+"location": "Sardinia, Italy",
+"loc_slug": "735-sardinia-italy",
+"page": 24
+},
+{
+"provider_slug": "quadri-orari-atp-sassari",
+"provider": "Quadri orari ATP Sassari",
+"location": "Sardinia, Italy",
+"loc_slug": "735-sardinia-italy",
+"page": 24
+},
+{
+"provider_slug": "quadri-orari-linee-contributate",
+"provider": "Quadri orari linee contributate",
+"location": "Sardinia, Italy",
+"loc_slug": "735-sardinia-italy",
+"page": 24
+},
+{
+"provider_slug": "quadri-orari-traghetti",
+"provider": "Quadri orari traghetti",
+"location": "Sardinia, Italy",
+"loc_slug": "735-sardinia-italy",
+"page": 24
+},
+{
+"provider_slug": "quadri-orari-trenitalia",
+"provider": "Quadri orari TRENITALIA",
+"location": "Sardinia, Italy",
+"loc_slug": "735-sardinia-italy",
+"page": 24
+},
+{
+"provider_slug": "quail-trail-public-transit",
+"provider": "Quail Trail Public Transit",
+"location": "Klamath Falls, OR, USA",
+"loc_slug": "344-klamath-falls-or-usa",
+"page": 24
+},
+{
+"provider_slug": "rabbit-transit",
+"provider": "Rabbit Transit",
+"location": "York, PA, USA",
+"loc_slug": "292-york-pa-usa",
+"page": 24
+},
+{
+"provider_slug": "rab-db-zugbus-regionalverkehr-alb-bodensee",
+"provider": "RAB - DB ZugBus Regionalverkehr Alb-Bodensee",
+"location": "Ulm, Germany",
+"loc_slug": "370-ulm-germany",
+"page": 24
+},
+{
+"provider_slug": "radford-transit",
+"provider": "Radford Transit",
+"location": "Radford, VA, USA",
+"loc_slug": "310-radford-va-usa",
+"page": 24
+},
+{
+"provider_slug": "red-apple-transit",
+"provider": "Red Apple Transit",
+"location": "Farmington, NM, USA",
+"loc_slug": "566-farmington-nm-usa",
+"page": 24
+},
+{
+"provider_slug": "redding-area-bus-authority",
+"provider": "Redding Area Bus Authority",
+"location": "Redding, CA, USA",
+"loc_slug": "251-redding-ca-usa",
+"page": 24
+},
+{
+"provider_slug": "redwood-coast-transit",
+"provider": "Redwood Coast Transit",
+"location": "Crescent City, CA, USA",
+"loc_slug": "450-crescent-city-ca-usa",
+"page": 24
+},
+{
+"provider_slug": "regie-autonome-des-transports-parisiens",
+"provider": "Régie Autonome des Transports Parisiens",
+"location": "Paris, France",
+"loc_slug": "162-paris-france",
+"page": 24
+},
+{
+"provider_slug": "regional-district-of-nanaimo-transit-system",
+"provider": "Regional District of Nanaimo Transit System",
+"location": "Nanaimo, BC, Canada",
+"loc_slug": "748-nanaimo-bc-canada",
+"page": 24
+},
+{
+"provider_slug": "regional-municipality-of-niagara",
+"provider": "Regional Municipality of Niagara",
+"location": "Niagara Regional Municipality, ON, Canada",
+"loc_slug": "546-niagara-regional-municipality-on-canada",
+"page": 24
+},
+{
+"provider_slug": "regional-transit-system",
+"provider": "Regional Transit System",
+"location": "Gainesville, FL, USA",
+"loc_slug": "248-gainesville-fl-usa",
+"page": 24
+},
+{
+"provider_slug": "regional-transportation-agency-of-central-maryland",
+"provider": "Regional Transportation Agency of Central Maryland",
+"location": "Maryland, USA",
+"loc_slug": "133-maryland-usa",
+"page": 24
+},
+{
+"provider_slug": "region-bretagne",
+"provider": "Région Bretagne",
+"location": "Brittany, France",
+"loc_slug": "782-brittany-france",
+"page": 24
+},
+{
+"provider_slug": "region-des-pays-de-la-loire",
+"provider": "Région des Pays de la Loire",
+"location": "Nantes, France",
+"loc_slug": "441-nantes-france",
+"page": 24
+},
+{
+"provider_slug": "regione-piemonte",
+"provider": "Regione Piemonte",
+"location": "Piedmont, Italy",
+"loc_slug": "522-piedmont-italy",
+"page": 24
+},
+{
+"provider_slug": "region-marche",
+"provider": "Region Marche",
+"location": "Marche, Italy",
+"loc_slug": "544-marche-italy",
+"page": 25
+},
+{
+"provider_slug": "rejseplanen",
+"provider": "Rejseplanen",
+"location": "Denmark",
+"loc_slug": "510-denmark",
+"page": 25
+},
+{
+"provider_slug": "renfe",
+"provider": "Renfe",
+"location": "Spain",
+"loc_slug": "166-spain",
+"page": 25
+},
+{
+"provider_slug": "reseau-de-transport-de-la-capitale",
+"provider": "Réseau de transport de la Capitale",
+"location": "Quebec City, QC, Canada",
+"loc_slug": "55-quebec-city-qc-canada",
+"page": 25
+},
+{
+"provider_slug": "reseau-de-transport-de-longueuil",
+"provider": "Réseau de transport de Longueuil",
+"location": "Longueuil, QC, Canada",
+"loc_slug": "57-longueuil-qc-canada",
+"page": 25
+},
+{
+"provider_slug": "rhein-neckar-verkehr",
+"provider": "Rhein-Neckar-Verkehr",
+"location": "Mannheim, Germany",
+"loc_slug": "470-mannheim-germany",
+"page": 25
+},
+{
+"provider_slug": "rhode-island-public-transit-authority",
+"provider": "Rhode Island Public Transit Authority",
+"location": "Providence, RI, USA",
+"loc_slug": "271-providence-ri-usa",
+"page": 25
+},
+{
+"provider_slug": "rhody-express",
+"provider": "Rhody Express",
+"location": "Florence, OR 97439, USA",
+"loc_slug": "351-florence-or-97439-usa",
+"page": 25
+},
+{
+"provider_slug": "ride-connection",
+"provider": "Ride Connection",
+"location": "Portland, OR, USA",
+"loc_slug": "64-portland-or-usa",
+"page": 25
+},
+{
+"provider_slug": "rider-transit",
+"provider": "Rider Transit",
+"location": "Cabarrus County, NC, USA",
+"loc_slug": "567-cabarrus-county-nc-usa",
+"page": 25
+},
+{
+"provider_slug": "ride-sitka",
+"provider": "RIDE Sitka",
+"location": "Sitka, AK, USA",
+"loc_slug": "515-sitka-ak-usa",
+"page": 25
+},
+{
+"provider_slug": "ridgerunner",
+"provider": "Ridgerunner",
+"location": "California, USA",
+"loc_slug": "67-california-usa",
+"page": 25
+},
+{
+"provider_slug": "rigas-satiksme",
+"provider": "Rīgas Satiksme",
+"location": "Rīga, Latvia",
+"loc_slug": "236-riga-latvia",
+"page": 25
+},
+{
+"provider_slug": "rio-vista-delta-breeze",
+"provider": "Rio Vista Delta Breeze",
+"location": "Rio Vista, CA, USA",
+"loc_slug": "381-rio-vista-ca-usa",
+"page": 25
+},
+{
+"provider_slug": "rivercities-transit",
+"provider": "RiverCities Transit",
+"location": "Longview, WA, USA",
+"loc_slug": "457-longview-wa-usa",
+"page": 25
+},
+{
+"provider_slug": "riverside-transit-agency",
+"provider": "Riverside Transit Agency",
+"location": "Riverside, CA, USA",
+"loc_slug": "386-riverside-ca-usa",
+"page": 25
+},
+{
+"provider_slug": "road-runner-transit",
+"provider": "Road Runner Transit",
+"location": "Colorado, USA",
+"loc_slug": "107-colorado-usa",
+"page": 25
+},
+{
+"provider_slug": "roam-transit",
+"provider": "Roam Transit",
+"location": "Banff, AB, Canada",
+"loc_slug": "652-banff-ab-canada",
+"page": 25
+},
+{
+"provider_slug": "roaring-fork-transportation-authority",
+"provider": "Roaring Fork Transportation Authority",
+"location": "Aspen, CO 81611, USA",
+"loc_slug": "627-aspen-co-81611-usa",
+"page": 25
+},
+{
+"provider_slug": "rochester-city-lines",
+"provider": "Rochester City Lines",
+"location": "Rochester, MN, USA",
+"loc_slug": "569-rochester-mn-usa",
+"page": 25
+},
+{
+"provider_slug": "rochester-genesee-regional-transportation-authority",
+"provider": "Rochester Genesee Regional Transportation Authority",
+"location": "Rochester, NY, USA",
+"loc_slug": "184-rochester-ny-usa",
+"page": 25
+},
+{
+"provider_slug": "rodoviaria-de-lisboa",
+"provider": "Rodoviária de Lisboa",
+"location": "Lisbon, Portugal",
+"loc_slug": "671-lisbon-portugal",
+"page": 25
+},
+{
+"provider_slug": "rogue-valley-transportation-district",
+"provider": "Rogue Valley Transportation District",
+"location": "Medford, OR, USA",
+"loc_slug": "352-medford-or-usa",
+"page": 25
+},
+{
+"provider_slug": "roma-servizi-per-la-mobilita",
+"provider": "Roma Servizi per la Mobilità",
+"location": "Rome, Italy",
+"loc_slug": "402-rome-italy",
+"page": 25
+},
+{
+"provider_slug": "rosemead-explorer",
+"provider": "Rosemead Explorer",
+"location": "California, USA",
+"loc_slug": "67-california-usa",
+"page": 25
+},
+{
+"provider_slug": "rtc-southern-nevada",
+"provider": "RTC Southern Nevada",
+"location": "Las Vegas, NV, USA",
+"loc_slug": "73-las-vegas-nv-usa",
+"page": 26
+},
+{
+"provider_slug": "rtc-washoe",
+"provider": "RTC Washoe",
+"location": "Reno, NV, USA",
+"loc_slug": "72-reno-nv-usa",
+"page": 26
+},
+{
+"provider_slug": "rtd-denver",
+"provider": "RTD Denver",
+"location": "Denver, CO, USA",
+"loc_slug": "108-denver-co-usa",
+"page": 26
+},
+{
+"provider_slug": "rural-community-transportation",
+"provider": "Rural Community Transportation",
+"location": "Vermont, USA",
+"loc_slug": "415-vermont-usa",
+"page": 26
+},
+{
+"provider_slug": "ruter",
+"provider": "Ruter",
+"location": "Oslo, Norway",
+"loc_slug": "189-oslo-norway",
+"page": 26
+},
+{
+"provider_slug": "sacramento-regional-transit",
+"provider": "Sacramento Regional Transit",
+"location": "Sacramento, CA, USA",
+"loc_slug": "96-sacramento-ca-usa",
+"page": 26
+},
+{
+"provider_slug": "sage-stage",
+"provider": "Sage Stage",
+"location": "Modoc County, CA, USA",
+"loc_slug": "353-modoc-county-ca-usa",
+"page": 26
+},
+{
+"provider_slug": "saint-john-transit",
+"provider": "Saint John Transit",
+"location": "New Brunswick, Canada",
+"loc_slug": "597-new-brunswick-canada",
+"page": 26
+},
+{
+"provider_slug": "saint-marys-transit-system",
+"provider": "Saint Mary's Transit System",
+"location": "Maryland, USA",
+"loc_slug": "133-maryland-usa",
+"page": 26
+},
+{
+"provider_slug": "saint-petersburg",
+"provider": "Saint Petersburg",
+"location": "St Petersburg, Russia",
+"loc_slug": "594-st-petersburg-russia",
+"page": 26
+},
+{
+"provider_slug": "samtrans",
+"provider": "SamTrans",
+"location": "San Francisco, CA, USA",
+"loc_slug": "68-san-francisco-ca-usa",
+"page": 26
+},
+{
+"provider_slug": "san-benito-county-express",
+"provider": "San Benito County Express",
+"location": "San Benito County, CA, USA",
+"loc_slug": "361-san-benito-county-ca-usa",
+"page": 26
+},
+{
+"provider_slug": "san-diego-mts",
+"provider": "San Diego MTS",
+"location": "San Diego, CA, USA",
+"loc_slug": "155-san-diego-ca-usa",
+"page": 26
+},
+{
+"provider_slug": "sandy-area-metro",
+"provider": "Sandy Area Metro",
+"location": "Sandy, OR, USA",
+"loc_slug": "348-sandy-or-usa",
+"page": 26
+},
+{
+"provider_slug": "sanford-trolley",
+"provider": "Sanford Trolley",
+"location": "Sanford, FL, USA",
+"loc_slug": "649-sanford-fl-usa",
+"page": 26
+},
+{
+"provider_slug": "san-joaquin-rtd",
+"provider": "San Joaquin RTD",
+"location": "Stockton, CA, USA",
+"loc_slug": "252-stockton-ca-usa",
+"page": 26
+},
+{
+"provider_slug": "san-juan-capistrano-free-weekend-trolley",
+"provider": "San Juan Capistrano Free Weekend Trolley",
+"location": "California, USA",
+"loc_slug": "67-california-usa",
+"page": 26
+},
+{
+"provider_slug": "san-luis-obispo-rta",
+"provider": "San Luis Obispo RTA",
+"location": "San Luis Obispo, CA, USA",
+"loc_slug": "512-san-luis-obispo-ca-usa",
+"page": 26
+},
+{
+"provider_slug": "san-miguel-authority-for-regional-transportation",
+"provider": "San Miguel Authority for Regional Transportation",
+"location": "Colorado, USA",
+"loc_slug": "107-colorado-usa",
+"page": 26
+},
+{
+"provider_slug": "santa-barbara-mtd",
+"provider": "Santa Barbara MTD",
+"location": "Santa Barbara, CA, USA",
+"loc_slug": "744-santa-barbara-ca-usa",
+"page": 26
+},
+{
+"provider_slug": "santa-cruz-metro",
+"provider": "Santa Cruz Metro",
+"location": "Santa Cruz, CA, USA",
+"loc_slug": "249-santa-cruz-ca-usa",
+"page": 26
+},
+{
+"provider_slug": "santa-maria-area-transit",
+"provider": "Santa Maria Area Transit",
+"location": "Santa Maria, CA, USA",
+"loc_slug": "562-santa-maria-ca-usa",
+"page": 26
+},
+{
+"provider_slug": "sarasota-county-area-transit",
+"provider": "Sarasota County Area Transit",
+"location": "Sarasota, FL, USA",
+"loc_slug": "284-sarasota-fl-usa",
+"page": 26
+},
+{
+"provider_slug": "sbb-cff-ffs",
+"provider": "SBB CFF FFS",
+"location": "Switzerland",
+"loc_slug": "371-switzerland",
+"page": 26
+},
+{
+"provider_slug": "seattle-children-s-hospital",
+"provider": "Seattle Children's Hospital",
+"location": "Seattle, WA, USA",
+"loc_slug": "66-seattle-wa-usa",
+"page": 26
+},
+{
+"provider_slug": "sedona-roadrunner",
+"provider": "Sedona RoadRunner",
+"location": "Sedona, AZ, USA",
+"loc_slug": "192-sedona-az-usa",
+"page": 27
+},
+{
+"provider_slug": "selah-transit",
+"provider": "Selah Transit",
+"location": "Selah, WA, USA",
+"loc_slug": "688-selah-wa-usa",
+"page": 27
+},
+{
+"provider_slug": "semitan",
+"provider": "Semitan",
+"location": "Nantes, France",
+"loc_slug": "441-nantes-france",
+"page": 27
+},
+{
+"provider_slug": "septa",
+"provider": "SEPTA",
+"location": "Philadelphia, PA, USA",
+"loc_slug": "106-philadelphia-pa-usa",
+"page": 27
+},
+{
+"provider_slug": "sfmta",
+"provider": "SFMTA",
+"location": "San Francisco, CA, USA",
+"loc_slug": "68-san-francisco-ca-usa",
+"page": 27
+},
+{
+"provider_slug": "simi-valley-transit",
+"provider": "Simi Valley Transit",
+"location": "Simi Valley, CA, USA",
+"loc_slug": "625-simi-valley-ca-usa",
+"page": 27
+},
+{
+"provider_slug": "simur-bogota",
+"provider": "SIMUR Bogota",
+"location": "Bogotá, Bogota, Colombia",
+"loc_slug": "404-bogota-bogota-colombia",
+"page": 27
+},
+{
+"provider_slug": "sioux-area-metro",
+"provider": "Sioux Area Metro",
+"location": "Sioux Falls, SD, USA",
+"loc_slug": "267-sioux-falls-sd-usa",
+"page": 27
+},
+{
+"provider_slug": "sioux-city-transit-system",
+"provider": "Sioux City Transit System",
+"location": "Sioux City, IA, USA",
+"loc_slug": "646-sioux-city-ia-usa",
+"page": 27
+},
+{
+"provider_slug": "siskiyou-transit-and-general-express",
+"provider": "Siskiyou Transit and General Express",
+"location": "Siskiyou County, CA, USA",
+"loc_slug": "362-siskiyou-county-ca-usa",
+"page": 27
+},
+{
+"provider_slug": "skamania-county-public-transit",
+"provider": "Skamania County Public Transit",
+"location": "Skamania County, WA, USA",
+"loc_slug": "498-skamania-county-wa-usa",
+"page": 27
+},
+{
+"provider_slug": "sncf",
+"provider": "SNCF",
+"location": "France",
+"loc_slug": "161-france",
+"page": 27
+},
+{
+"provider_slug": "snowmass-village-transportation",
+"provider": "Snowmass Village Transportation",
+"location": "Snowmass Village, CO, USA",
+"loc_slug": "641-snowmass-village-co-usa",
+"page": 27
+},
+{
+"provider_slug": "societa-gestione-multipla-spa",
+"provider": "Società Gestione Multipla SpA",
+"location": "73100 Lecce, Province of Lecce, Italy",
+"loc_slug": "511-73100-lecce-province-of-lecce-italy",
+"page": 27
+},
+{
+"provider_slug": "societe-des-transports-intercommunaux-de-bruxelles",
+"provider": "Société des Transports Intercommunaux de Bruxelles",
+"location": "Brussels, Belgium",
+"loc_slug": "383-brussels-belgium",
+"page": 27
+},
+{
+"provider_slug": "societe-de-transport-de-laval",
+"provider": "Société de transport de Laval",
+"location": "Laval, QC, Canada",
+"loc_slug": "58-laval-qc-canada",
+"page": 27
+},
+{
+"provider_slug": "societe-de-transport-de-levis",
+"provider": "Société de transport de Lévis",
+"location": "Levis, QC, Canada",
+"loc_slug": "751-levis-qc-canada",
+"page": 27
+},
+{
+"provider_slug": "societe-de-transport-de-loutaouais",
+"provider": "Société de transport de l'Outaouais",
+"location": "Gatineau, QC, Canada",
+"loc_slug": "596-gatineau-qc-canada",
+"page": 27
+},
+{
+"provider_slug": "societe-de-transport-de-montreal",
+"provider": "Société de transport de Montréal",
+"location": "Montreal, QC, Canada",
+"loc_slug": "56-montreal-qc-canada",
+"page": 27
+},
+{
+"provider_slug": "societe-de-transport-de-sherbrooke",
+"provider": "Société de Transport de Sherbrooke",
+"location": "Sherbrooke, QC, Canada",
+"loc_slug": "595-sherbrooke-qc-canada",
+"page": 27
+},
+{
+"provider_slug": "societe-nationale-des-chemins-de-fer-belges",
+"provider": "Société nationale des chemins de fer belges",
+"location": "Belgium",
+"loc_slug": "382-belgium",
+"page": 27
+},
+{
+"provider_slug": "societe-nationale-des-transports-ferroviaires",
+"provider": "Société Nationale des Transports Ferroviaires",
+"location": "Algeria",
+"loc_slug": "707-algeria",
+"page": 27
+},
+{
+"provider_slug": "societe-regionale-wallonne-du-transport",
+"provider": "Société Régionale Wallonne du Transport",
+"location": "Walloon Region, Belgium",
+"loc_slug": "384-walloon-region-belgium",
+"page": 27
+},
+{
+"provider_slug": "soflusa",
+"provider": "Soflusa",
+"location": "Lisbon, Portugal",
+"loc_slug": "671-lisbon-portugal",
+"page": 27
+},
+{
+"provider_slug": "soltrans",
+"provider": "SolTrans",
+"location": "Solano County, CA, USA",
+"loc_slug": "487-solano-county-ca-usa",
+"page": 27
+},
+{
+"provider_slug": "sonoma-county-transit",
+"provider": "Sonoma County Transit",
+"location": "Sonoma County, CA, USA",
+"loc_slug": "321-sonoma-county-ca-usa",
+"page": 28
+},
+{
+"provider_slug": "sonoma-marin-area-rail-transit",
+"provider": "Sonoma-Marin Area Rail Transit",
+"location": "Sonoma County, CA, USA",
+"loc_slug": "321-sonoma-county-ca-usa",
+"page": 28
+},
+{
+"provider_slug": "sound-transit",
+"provider": "Sound Transit",
+"location": "Seattle, WA, USA",
+"loc_slug": "66-seattle-wa-usa",
+"page": 28
+},
+{
+"provider_slug": "south-clackamas-transportation-district",
+"provider": "South Clackamas Transportation District",
+"location": "Clackamas County, OR, USA",
+"loc_slug": "490-clackamas-county-or-usa",
+"page": 28
+},
+{
+"provider_slug": "south-county-transit-link",
+"provider": "South County Transit Link",
+"location": "Sacramento, CA, USA",
+"loc_slug": "96-sacramento-ca-usa",
+"page": 28
+},
+{
+"provider_slug": "south-east-area-transit-district",
+"provider": "South East Area Transit District",
+"location": "Preston, CT, USA",
+"loc_slug": "737-preston-ct-usa",
+"page": 28
+},
+{
+"provider_slug": "south-florida-regional-transportation-authority",
+"provider": "South Florida Regional Transportation Authority",
+"location": "Pompano Beach, FL, USA",
+"loc_slug": "506-pompano-beach-fl-usa",
+"page": 28
+},
+{
+"provider_slug": "south-lane-wheels",
+"provider": "South Lane Wheels",
+"location": "Cottage Grove, OR 97424, USA",
+"loc_slug": "354-cottage-grove-or-97424-usa",
+"page": 28
+},
+{
+"provider_slug": "south-shore-line",
+"provider": "South Shore Line",
+"location": "Chesterton, IN 46304, USA",
+"loc_slug": "614-chesterton-in-46304-usa",
+"page": 28
+},
+{
+"provider_slug": "southwest-point",
+"provider": "SouthWest POINT",
+"location": "Brookings, OR, USA",
+"loc_slug": "340-brookings-or-usa",
+"page": 28
+},
+{
+"provider_slug": "space-coast-area-transit",
+"provider": "Space Coast Area Transit",
+"location": "Melbourne, FL, USA",
+"loc_slug": "303-melbourne-fl-usa",
+"page": 28
+},
+{
+"provider_slug": "spirit-bus",
+"provider": "Spirit Bus",
+"location": "Monterey Park, CA, USA",
+"loc_slug": "560-monterey-park-ca-usa",
+"page": 28
+},
+{
+"provider_slug": "spokane-transit-authority",
+"provider": "Spokane Transit Authority",
+"location": "Spokane, WA, USA",
+"loc_slug": "157-spokane-wa-usa",
+"page": 28
+},
+{
+"provider_slug": "springfield-mass-transit-district",
+"provider": "Springfield Mass Transit District",
+"location": "Springfield, IL, USA",
+"loc_slug": "391-springfield-il-usa",
+"page": 28
+},
+{
+"provider_slug": "sptrans",
+"provider": "SPTrans",
+"location": "São Paulo, State of São Paulo, Brazil",
+"loc_slug": "666-sao-paulo-state-of-sao-paulo-brazil",
+"page": 28
+},
+{
+"provider_slug": "srtmedenine",
+"provider": "SRTMedenine",
+"location": "Medinine, Tunisia",
+"loc_slug": "765-medinine-tunisia",
+"page": 28
+},
+{
+"provider_slug": "stadt-wien",
+"provider": "Stadt Wien",
+"location": "Vienna, Austria",
+"loc_slug": "619-vienna-austria",
+"page": 28
+},
+{
+"provider_slug": "stagecoach-transportation-services",
+"provider": "Stagecoach Transportation Services",
+"location": "Orange County, VT, USA",
+"loc_slug": "422-orange-county-vt-usa",
+"page": 28
+},
+{
+"provider_slug": "st-albert-transit",
+"provider": "St Albert Transit",
+"location": "Saint Albert, AB, Canada",
+"loc_slug": "365-saint-albert-ab-canada",
+"page": 28
+},
+{
+"provider_slug": "stanford-marguerite-shuttle",
+"provider": "Stanford Marguerite Shuttle",
+"location": "Stanford, CA, USA",
+"loc_slug": "539-stanford-ca-usa",
+"page": 28
+},
+{
+"provider_slug": "stanislaus-regional-transit",
+"provider": "Stanislaus Regional Transit",
+"location": "Stanislaus County, CA, USA",
+"loc_slug": "363-stanislaus-county-ca-usa",
+"page": 28
+},
+{
+"provider_slug": "star",
+"provider": "STAR",
+"location": "Paris, France",
+"loc_slug": "162-paris-france",
+"page": 28
+},
+{
+"provider_slug": "starmetro",
+"provider": "StarMetro",
+"location": "Tallahassee, FL, USA",
+"loc_slug": "616-tallahassee-fl-usa",
+"page": 28
+},
+{
+"provider_slug": "startran",
+"provider": "StarTran",
+"location": "Lincoln, NE, USA",
+"loc_slug": "577-lincoln-ne-usa",
+"page": 28
+},
+{
+"provider_slug": "star-transit",
+"provider": "STAR Transit",
+"location": "Dallas County, TX, USA",
+"loc_slug": "547-dallas-county-tx-usa",
+"page": 28
+},
+{
+"provider_slug": "stif",
+"provider": "STIF",
+"location": "Paris, France",
+"loc_slug": "162-paris-france",
+"page": 29
+},
+{
+"provider_slug": "storstockholms-lokaltrafik",
+"provider": "Storstockholms Lokaltrafik",
+"location": "Stockholm, Sweden",
+"loc_slug": "708-stockholm-sweden",
+"page": 29
+},
+{
+"provider_slug": "strathcona-county-transit",
+"provider": "Strathcona County Transit",
+"location": "Edmonton, AB, Canada",
+"loc_slug": "43-edmonton-ab-canada",
+"page": 29
+},
+{
+"provider_slug": "streamline",
+"provider": "Streamline",
+"location": "Bozeman, MT, USA",
+"loc_slug": "492-bozeman-mt-usa",
+"page": 29
+},
+{
+"provider_slug": "subterraneos-de-buenos-aires",
+"provider": "Subterráneos de Buenos Aires",
+"location": "Buenos Aires, Autonomous City of Buenos Aires, Argentina",
+"loc_slug": "401-buenos-aires-autonomous-city-of-buenos-aires-argentina",
+"page": 29
+},
+{
+"provider_slug": "suffolk-county-transit",
+"provider": "Suffolk County Transit",
+"location": "Long Island, New York, USA",
+"loc_slug": "120-long-island-new-york-usa",
+"page": 29
+},
+{
+"provider_slug": "sulfertagus",
+"provider": "SulFertagus",
+"location": "Lisbon, Portugal",
+"loc_slug": "671-lisbon-portugal",
+"page": 29
+},
+{
+"provider_slug": "summit-stage",
+"provider": "Summit Stage",
+"location": "Colorado, USA",
+"loc_slug": "107-colorado-usa",
+"page": 29
+},
+{
+"provider_slug": "sunline-transit-agency",
+"provider": "SunLine Transit Agency",
+"location": "Thousand Palms, CA, USA",
+"loc_slug": "253-thousand-palms-ca-usa",
+"page": 29
+},
+{
+"provider_slug": "sun-metro",
+"provider": "Sun Metro",
+"location": "El Paso, TX, USA",
+"loc_slug": "464-el-paso-tx-usa",
+"page": 29
+},
+{
+"provider_slug": "sunset-empire-transportation-district",
+"provider": "Sunset Empire Transportation District",
+"location": "Astoria, OR, USA",
+"loc_slug": "349-astoria-or-usa",
+"page": 29
+},
+{
+"provider_slug": "sunshine-bus-company",
+"provider": "Sunshine Bus Company",
+"location": "St Augustine, FL, USA",
+"loc_slug": "407-st-augustine-fl-usa",
+"page": 29
+},
+{
+"provider_slug": "suntran-tucson",
+"provider": "SunTran",
+"location": "Tucson, AZ, USA",
+"loc_slug": "433-tucson-az-usa",
+"page": 29
+},
+{
+"provider_slug": "suntran",
+"provider": "SunTran",
+"location": "Ocala, FL, USA",
+"loc_slug": "410-ocala-fl-usa",
+"page": 29
+},
+{
+"provider_slug": "swan-island-evening-shuttle",
+"provider": "Swan Island Evening Shuttle",
+"location": "Portland, OR, USA",
+"loc_slug": "64-portland-or-usa",
+"page": 29
+},
+{
+"provider_slug": "swhn-stadtwerke-heilbronn",
+"provider": "SWHN – Stadtwerke Heilbronn",
+"location": "Heilbronn, Germany",
+"loc_slug": "795-heilbronn-germany",
+"page": 29
+},
+{
+"provider_slug": "swu-verkehr-gmbh",
+"provider": "SWU Verkehr GmbH",
+"location": "Ulm, Germany",
+"loc_slug": "370-ulm-germany",
+"page": 29
+},
+{
+"provider_slug": "szybka-kolej-miejska-w-warszawie",
+"provider": "Szybka Kolej Miejska w Warszawie",
+"location": "Warsaw, Poland",
+"loc_slug": "518-warsaw-poland",
+"page": 29
+},
+{
+"provider_slug": "t3-transit",
+"provider": "T3 Transit",
+"location": "Charlottetown, PE, Canada",
+"loc_slug": "440-charlottetown-pe-canada",
+"page": 29
+},
+{
+"provider_slug": "tac-transportation",
+"provider": "TAC Transportation",
+"location": "Eugene, OR, USA",
+"loc_slug": "225-eugene-or-usa",
+"page": 29
+},
+{
+"provider_slug": "tag",
+"provider": "TAG",
+"location": "Grenoble, France",
+"loc_slug": "443-grenoble-france",
+"page": 29
+},
+{
+"provider_slug": "tahoe-area-regional-transit",
+"provider": "Tahoe Area Regional Transit",
+"location": "Placer County, CA, USA",
+"loc_slug": "296-placer-county-ca-usa",
+"page": 29
+},
+{
+"provider_slug": "taiwan",
+"provider": "Taiwan",
+"location": "Taiwan",
+"loc_slug": "654-taiwan",
+"page": 29
+},
+{
+"provider_slug": "tampereen-joukkoliikenne",
+"provider": "Tampereen joukkoliikenne",
+"location": "Tampere, Finland",
+"loc_slug": "531-tampere-finland",
+"page": 29
+},
+{
+"provider_slug": "tar-river-transit",
+"provider": "Tar River Transit",
+"location": "Rocky Mount, NC, USA",
+"loc_slug": "553-rocky-mount-nc-usa",
+"page": 29
+},
+{
+"provider_slug": "tehama-rural-area-express",
+"provider": "Tehama Rural Area eXpress",
+"location": "Tehama County, CA, USA",
+"loc_slug": "364-tehama-county-ca-usa",
+"page": 30
+},
+{
+"provider_slug": "terre-haute-transit",
+"provider": "Terre Haute Transit",
+"location": "Terre Haute, IN, USA",
+"loc_slug": "493-terre-haute-in-usa",
+"page": 30
+},
+{
+"provider_slug": "thebus-honolulu",
+"provider": "TheBus Honolulu",
+"location": "Honolulu, HI, USA",
+"loc_slug": "88-honolulu-hi-usa",
+"page": 30
+},
+{
+"provider_slug": "the-city-of-regina",
+"provider": "The City of Regina",
+"location": "Regina, SK, Canada",
+"loc_slug": "599-regina-sk-canada",
+"page": 30
+},
+{
+"provider_slug": "the-comet",
+"provider": "The Comet",
+"location": "Columbia, SC, USA",
+"loc_slug": "689-columbia-sc-usa",
+"page": 30
+},
+{
+"provider_slug": "the-current",
+"provider": "The Current",
+"location": "Town of Rockingham, VT, USA",
+"loc_slug": "419-town-of-rockingham-vt-usa",
+"page": 30
+},
+{
+"provider_slug": "the-jo",
+"provider": "The JO",
+"location": "Johnson County, KS, USA",
+"loc_slug": "472-johnson-county-ks-usa",
+"page": 30
+},
+{
+"provider_slug": "the-moover",
+"provider": "The MOOver",
+"location": "Wilmington, VT, USA",
+"loc_slug": "420-wilmington-vt-usa",
+"page": 30
+},
+{
+"provider_slug": "the-rapid",
+"provider": "The Rapid",
+"location": "Grand Rapids, MI, USA",
+"loc_slug": "288-grand-rapids-mi-usa",
+"page": 30
+},
+{
+"provider_slug": "the-victoria-clipper",
+"provider": "The Victoria Clipper",
+"location": "Seattle, WA, USA",
+"loc_slug": "66-seattle-wa-usa",
+"page": 30
+},
+{
+"provider_slug": "the-wave",
+"provider": "The Wave",
+"location": "Tillamook, OR 97141, USA",
+"loc_slug": "355-tillamook-or-97141-usa",
+"page": 30
+},
+{
+"provider_slug": "thousand-oaks-transit",
+"provider": "Thousand Oaks Transit",
+"location": "Thousand Oaks, CA, USA",
+"loc_slug": "504-thousand-oaks-ca-usa",
+"page": 30
+},
+{
+"provider_slug": "thunder-bay-transit",
+"provider": "Thunder Bay Transit",
+"location": "Thunder Bay, ON, Canada",
+"loc_slug": "158-thunder-bay-on-canada",
+"page": 30
+},
+{
+"provider_slug": "tideline-water-taxi",
+"provider": "Tideline Water Taxi",
+"location": "San Francisco, CA, USA",
+"loc_slug": "68-san-francisco-ca-usa",
+"page": 30
+},
+{
+"provider_slug": "tisseo",
+"provider": "Tisséo",
+"location": "Toulouse, France",
+"loc_slug": "445-toulouse-france",
+"page": 30
+},
+{
+"provider_slug": "ttc",
+"provider": "Toronto Transit Commission",
+"location": "Toronto, ON, Canada",
+"loc_slug": "49-toronto-on-canada",
+"page": 30
+},
+{
+"provider_slug": "town-of-mountain-village",
+"provider": "Town of Mountain Village",
+"location": "Colorado, USA",
+"loc_slug": "107-colorado-usa",
+"page": 30
+},
+{
+"provider_slug": "tper",
+"provider": "TPER",
+"location": "Ferrara, Province of Ferrara, Italy",
+"loc_slug": "753-ferrara-province-of-ferrara-italy",
+"page": 30
+},
+{
+"provider_slug": "tper-bologna",
+"provider": "TPER",
+"location": "Bologna, Metropolitan City of Bologna, Italy",
+"loc_slug": "752-bologna-metropolitan-city-of-bologna-italy",
+"page": 30
+},
+{
+"provider_slug": "trafiklab",
+"provider": "TrafikLab",
+"location": "Sweden",
+"loc_slug": "77-sweden",
+"page": 30
+},
+{
+"provider_slug": "trainose",
+"provider": "TRAINOSE",
+"location": "Thessaloniki, Greece",
+"loc_slug": "755-thessaloniki-greece",
+"page": 30
+},
+{
+"provider_slug": "tram-trambaix",
+"provider": "TRAM Trambaix",
+"location": "Barcelona, Spain",
+"loc_slug": "669-barcelona-spain",
+"page": 30
+},
+{
+"provider_slug": "tram-trambesos",
+"provider": "TRAM Trambesòs",
+"location": "Barcelona, Spain",
+"loc_slug": "669-barcelona-spain",
+"page": 30
+},
+{
+"provider_slug": "transbordador-vizcaya",
+"provider": "Transbordador Vizcaya",
+"location": "Bilbao, Biscay, Spain",
+"loc_slug": "484-bilbao-biscay-spain",
+"page": 30
+},
+{
+"provider_slug": "transcollines",
+"provider": "Transcollines",
+"location": "La Pêche, QC, Canada",
+"loc_slug": "802-la-peche-qc-canada",
+"page": 30
+},
+{
+"provider_slug": "transfort",
+"provider": "Transfort",
+"location": "Fort Collins, CO, USA",
+"loc_slug": "368-fort-collins-co-usa",
+"page": 31
+},
+{
+"provider_slug": "transilien-sncf",
+"provider": "Transilien SNCF",
+"location": "Paris, France",
+"loc_slug": "162-paris-france",
+"page": 31
+},
+{
+"provider_slug": "transit-authority-of-northern-kentucky",
+"provider": "Transit Authority of Northern Kentucky",
+"location": "Fort Wright, KY, USA",
+"loc_slug": "219-fort-wright-ky-usa",
+"page": 31
+},
+{
+"provider_slug": "transit-authority-of-river-city",
+"provider": "Transit Authority of River City",
+"location": "Louisville, KY, USA",
+"loc_slug": "199-louisville-ky-usa",
+"page": 31
+},
+{
+"provider_slug": "translink",
+"provider": "TransLink Brisbane",
+"location": "Queensland, Australia",
+"loc_slug": "9-queensland-australia",
+"page": 31
+},
+{
+"provider_slug": "translink-vancouver",
+"provider": "TransLink Vancouver",
+"location": "Vancouver, BC, Canada",
+"loc_slug": "45-vancouver-bc-canada",
+"page": 31
+},
+{
+"provider_slug": "transperth",
+"provider": "Transperth",
+"location": "Perth WA, Australia",
+"loc_slug": "6-perth-wa-australia",
+"page": 31
+},
+{
+"provider_slug": "transportes-interurbanos-de-tenerife",
+"provider": "Transportes interurbanos de Tenerife",
+"location": "Tenerife, Santa Cruz de Tenerife, Spain",
+"loc_slug": "700-tenerife-santa-cruz-de-tenerife-spain",
+"page": 31
+},
+{
+"provider_slug": "transportes-sul-do-tejo",
+"provider": "Transportes Sul do Tejo",
+"location": "Lisbon, Portugal",
+"loc_slug": "671-lisbon-portugal",
+"page": 31
+},
+{
+"provider_slug": "transporte-urbano-comarcal-de-pamplona",
+"provider": "Transporte Urbano Comarcal de Pamplona",
+"location": "Pamplona, Navarre, Spain",
+"loc_slug": "366-pamplona-navarre-spain",
+"page": 31
+},
+{
+"provider_slug": "transport-for-greater-manchester",
+"provider": "Transport for Greater Manchester",
+"location": "Manchester, UK",
+"loc_slug": "179-manchester-uk",
+"page": 31
+},
+{
+"provider_slug": "transport-for-ireland",
+"provider": "Transport for Ireland",
+"location": "Dublin, Ireland",
+"loc_slug": "579-dublin-ireland",
+"page": 31
+},
+{
+"provider_slug": "transport-for-nsw",
+"provider": "Transport for NSW",
+"location": "New South Wales, Australia",
+"loc_slug": "113-new-south-wales-australia",
+"page": 31
+},
+{
+"provider_slug": "transport-scolaire-du-pays-de-grasse",
+"provider": "Transport scolaire du Pays de Grasse",
+"location": "Grasse, France",
+"loc_slug": "754-grasse-france",
+"page": 31
+},
+{
+"provider_slug": "transports-metropolitans-de-barcelona-tmb",
+"provider": "Transports Metropolitans de Barcelona TMB",
+"location": "Barcelona, Spain",
+"loc_slug": "669-barcelona-spain",
+"page": 31
+},
+{
+"provider_slug": "transtejo",
+"provider": "Transtejo",
+"location": "Lisbon, Portugal",
+"loc_slug": "671-lisbon-portugal",
+"page": 31
+},
+{
+"provider_slug": "traveline",
+"provider": "Traveline",
+"location": "United Kingdom",
+"loc_slug": "177-united-kingdom",
+"page": 31
+},
+{
+"provider_slug": "trenes-argentinos",
+"provider": "Trenes Argentinos",
+"location": "Buenos Aires, Autonomous City of Buenos Aires, Argentina",
+"loc_slug": "401-buenos-aires-autonomous-city-of-buenos-aires-argentina",
+"page": 31
+},
+{
+"provider_slug": "trenitalia-dtr-piemonte",
+"provider": "Trenitalia DTR Piemonte",
+"location": "Piedmont, Italy",
+"loc_slug": "522-piedmont-italy",
+"page": 31
+},
+{
+"provider_slug": "trenord",
+"provider": "Trenord",
+"location": "Lombardy, Italy",
+"loc_slug": "519-lombardy-italy",
+"page": 31
+},
+{
+"provider_slug": "trentino-trasporti-esercizio",
+"provider": "Trentino Trasporti Esercizio",
+"location": "Trento, Italy",
+"loc_slug": "460-trento-italy",
+"page": 31
+},
+{
+"provider_slug": "tri-county-counsil",
+"provider": "Tri County Counsil",
+"location": "Salisbury, MD, USA",
+"loc_slug": "739-salisbury-md-usa",
+"page": 31
+},
+{
+"provider_slug": "tri-delta-transit",
+"provider": "Tri Delta Transit",
+"location": "Concord, CA, USA",
+"loc_slug": "176-concord-ca-usa",
+"page": 31
+},
+{
+"provider_slug": "trimet",
+"provider": "TriMet",
+"location": "Portland, OR, USA",
+"loc_slug": "64-portland-or-usa",
+"page": 31
+},
+{
+"provider_slug": "trinity-county-transportation-commission",
+"provider": "Trinity County Transportation Commission",
+"location": "Trinity County, CA, USA",
+"loc_slug": "325-trinity-county-ca-usa",
+"page": 31
+},
+{
+"provider_slug": "tsc-transit",
+"provider": "TSC Transit",
+"location": "Colorado, USA",
+"loc_slug": "107-colorado-usa",
+"page": 32
+},
+{
+"provider_slug": "tulsa-transit",
+"provider": "Tulsa Transit",
+"location": "Tulsa, OK, USA",
+"loc_slug": "378-tulsa-ok-usa",
+"page": 32
+},
+{
+"provider_slug": "turlock-transit",
+"provider": "Turlock Transit",
+"location": "California, USA",
+"loc_slug": "67-california-usa",
+"page": 32
+},
+{
+"provider_slug": "tuvisa-euskotran",
+"provider": "Tuvisa-EuskoTran",
+"location": "Vitoria-Gasteiz, Álava, Spain",
+"loc_slug": "187-vitoria-gasteiz-alava-spain",
+"page": 32
+},
+{
+"provider_slug": "udash",
+"provider": "UDASH",
+"location": "Missoula, MT, USA",
+"loc_slug": "565-missoula-mt-usa",
+"page": 32
+},
+{
+"provider_slug": "um-przemy-l-mpk-przemy-l-przyjazdy-pl",
+"provider": "UM Przemyśl / MPK Przemyśl / PRZYJAZDY.PL",
+"location": "Przemyśl, Poland",
+"loc_slug": "777-przemy-l-poland",
+"page": 32
+},
+{
+"provider_slug": "union-city-transit",
+"provider": "Union City Transit",
+"location": "California, USA",
+"loc_slug": "67-california-usa",
+"page": 32
+},
+{
+"provider_slug": "union-gap-transit",
+"provider": "Union Gap Transit",
+"location": "Yakima, WA, USA",
+"loc_slug": "142-yakima-wa-usa",
+"page": 32
+},
+{
+"provider_slug": "unitrans",
+"provider": "Unitrans",
+"location": "Davis, CA, USA",
+"loc_slug": "218-davis-ca-usa",
+"page": 32
+},
+{
+"provider_slug": "university-of-colorado-boulder",
+"provider": "University of Colorado Boulder",
+"location": "Boulder, CO, USA",
+"loc_slug": "681-boulder-co-usa",
+"page": 32
+},
+{
+"provider_slug": "university-of-michigan-parking-transportation-services",
+"provider": "University of Michigan Parking & Transportation Services",
+"location": "Ann Arbor, MI, USA",
+"loc_slug": "136-ann-arbor-mi-usa",
+"page": 32
+},
+{
+"provider_slug": "university-of-nairobi",
+"provider": "University of Nairobi",
+"location": "Nairobi, Kenya",
+"loc_slug": "393-nairobi-kenya",
+"page": 32
+},
+{
+"provider_slug": "utah-transportation-authority",
+"provider": "Utah Transit Authority",
+"location": "Salt Lake City, UT, USA",
+"loc_slug": "90-salt-lake-city-ut-usa",
+"page": 32
+},
+{
+"provider_slug": "utrans",
+"provider": "UTrans",
+"location": "Roseburg, OR, USA",
+"loc_slug": "356-roseburg-or-usa",
+"page": 32
+},
+{
+"provider_slug": "vail-transit",
+"provider": "Vail Transit",
+"location": "Vail, CO 81657, USA",
+"loc_slug": "623-vail-co-81657-usa",
+"page": 32
+},
+{
+"provider_slug": "valley-metro",
+"provider": "Valley Metro",
+"location": "Phoenix, AZ, USA",
+"loc_slug": "98-phoenix-az-usa",
+"page": 32
+},
+{
+"provider_slug": "valley-metro-roanoke",
+"provider": "Valley Metro",
+"location": "Roanoke, VA, USA",
+"loc_slug": "309-roanoke-va-usa",
+"page": 32
+},
+{
+"provider_slug": "valley-retriever-buslines",
+"provider": "Valley Retriever Buslines",
+"location": "Newport, OR, USA",
+"loc_slug": "357-newport-or-usa",
+"page": 32
+},
+{
+"provider_slug": "valleyride",
+"provider": "ValleyRide",
+"location": "Boise, ID, USA",
+"loc_slug": "620-boise-id-usa",
+"page": 32
+},
+{
+"provider_slug": "valley-transit",
+"provider": "Valley Transit",
+"location": "Walla Walla, WA 99362, USA",
+"loc_slug": "663-walla-walla-wa-99362-usa",
+"page": 32
+},
+{
+"provider_slug": "valsts-sia-autotransporta-direkcija",
+"provider": "Valsts SIA Autotransporta Direkcija",
+"location": "Rīga, Latvia",
+"loc_slug": "236-riga-latvia",
+"page": 32
+},
+{
+"provider_slug": "ventura-county-transportation-commission",
+"provider": "Ventura County Transportation Commission",
+"location": "Ventura County, CA, USA",
+"loc_slug": "585-ventura-county-ca-usa",
+"page": 32
+},
+{
+"provider_slug": "verde-lynx",
+"provider": "Verde Lynx",
+"location": "Cottonwood, AZ, USA",
+"loc_slug": "190-cottonwood-az-usa",
+"page": 32
+},
+{
+"provider_slug": "verkehrsverbund-berlin-brandenburg",
+"provider": "Verkehrsverbund Berlin-Brandenburg",
+"location": "Berlin, Germany",
+"loc_slug": "169-berlin-germany",
+"page": 32
+},
+{
+"provider_slug": "verkehrsverbund-mittelth-ringen",
+"provider": "Verkehrsverbund Mittelthüringen",
+"location": "Thuringia, Germany",
+"loc_slug": "704-thuringia-germany",
+"page": 32
+},
+{
+"provider_slug": "verkehrsverbund-rhein-neckar",
+"provider": "Verkehrsverbund Rhein-Neckar",
+"location": "Mannheim, Germany",
+"loc_slug": "470-mannheim-germany",
+"page": 33
+},
+{
+"provider_slug": "verkehrsverbund-rhein-ruhr-aor",
+"provider": "Verkehrsverbund Rhein-Ruhr AöR",
+"location": "Ruhr, Germany",
+"loc_slug": "762-ruhr-germany",
+"page": 33
+},
+{
+"provider_slug": "verkehrsverbund-rhein-ruhr-vrr",
+"provider": "Verkehrsverbund Rhein-Ruhr (VRR)",
+"location": "North Rhine-Westphalia, Germany",
+"loc_slug": "791-north-rhine-westphalia-germany",
+"page": 33
+},
+{
+"provider_slug": "verkehrsverbund-rhein-sieg",
+"provider": "Verkehrsverbund Rhein-Sieg",
+"location": "Cologne, Germany",
+"loc_slug": "605-cologne-germany",
+"page": 33
+},
+{
+"provider_slug": "verkeiersverbond",
+"provider": "Verkéiersverbond",
+"location": "Luxembourg",
+"loc_slug": "465-luxembourg",
+"page": 33
+},
+{
+"provider_slug": "vermont-translines",
+"provider": "Vermont Translines",
+"location": "Vermont, USA",
+"loc_slug": "415-vermont-usa",
+"page": 33
+},
+{
+"provider_slug": "via-metropolitan-transit",
+"provider": "VIA Metropolitan Transit",
+"location": "San Antonio, TX, USA",
+"loc_slug": "39-san-antonio-tx-usa",
+"page": 33
+},
+{
+"provider_slug": "via-mobility",
+"provider": "Via Mobility",
+"location": "Boulder, CO, USA",
+"loc_slug": "681-boulder-co-usa",
+"page": 33
+},
+{
+"provider_slug": "via-rail-canada",
+"provider": "VIA Rail Canada",
+"location": "Canada",
+"loc_slug": "32-canada",
+"page": 33
+},
+{
+"provider_slug": "victor-valley-transit-authority",
+"provider": "Victor Valley Transit Authority",
+"location": "Hesperia, CA, USA",
+"loc_slug": "254-hesperia-ca-usa",
+"page": 33
+},
+{
+"provider_slug": "vilnius-transport",
+"provider": "Vilnius Transport",
+"location": "Vilnius, Lithuania",
+"loc_slug": "476-vilnius-lithuania",
+"page": 33
+},
+{
+"provider_slug": "virginia-railway-express",
+"provider": "Virginia Railway Express",
+"location": "Virginia, USA",
+"loc_slug": "138-virginia-usa",
+"page": 33
+},
+{
+"provider_slug": "virginia-regional-transit",
+"provider": "Virginia Regional Transit",
+"location": "Virginia, USA",
+"loc_slug": "138-virginia-usa",
+"page": 33
+},
+{
+"provider_slug": "vlaamse-vervoersmaatschappij-de-lijn",
+"provider": "Vlaamse Vervoersmaatschappij De Lijn",
+"location": "Flanders, Belgium",
+"loc_slug": "385-flanders-belgium",
+"page": 33
+},
+{
+"provider_slug": "votran",
+"provider": "Votran",
+"location": "Daytona Beach, FL, USA",
+"loc_slug": "589-daytona-beach-fl-usa",
+"page": 33
+},
+{
+"provider_slug": "vta",
+"provider": "VTA",
+"location": "San Jose, CA, USA",
+"loc_slug": "70-san-jose-ca-usa",
+"page": 33
+},
+{
+"provider_slug": "wallowa-community-connection",
+"provider": "Wallowa Community Connection",
+"location": "Wallowa County, OR, USA",
+"loc_slug": "358-wallowa-county-or-usa",
+"page": 33
+},
+{
+"provider_slug": "warszawska-kolej-dojazdowa",
+"provider": "Warszawska Kolej Dojazdowa",
+"location": "Warsaw, Poland",
+"loc_slug": "518-warsaw-poland",
+"page": 33
+},
+{
+"provider_slug": "washington-county-transit",
+"provider": "Washington County Transit",
+"location": "Maryland, USA",
+"loc_slug": "133-maryland-usa",
+"page": 33
+},
+{
+"provider_slug": "washington-park-shuttle",
+"provider": "Washington Park Shuttle",
+"location": "Portland, OR, USA",
+"loc_slug": "64-portland-or-usa",
+"page": 33
+},
+{
+"provider_slug": "washington-state-ferries",
+"provider": "Washington State Ferries",
+"location": "Seattle, WA, USA",
+"loc_slug": "66-seattle-wa-usa",
+"page": 33
+},
+{
+"provider_slug": "wata",
+"provider": "WATA",
+"location": "Williamsburg, VA, USA",
+"loc_slug": "647-williamsburg-va-usa",
+"page": 33
+},
+{
+"provider_slug": "waukesha-metro-transit",
+"provider": "Waukesha Metro Transit",
+"location": "Waukesha, WI, USA",
+"loc_slug": "455-waukesha-wi-usa",
+"page": 33
+},
+{
+"provider_slug": "wave-transit",
+"provider": "Wave Transit",
+"location": "Wilmington, NC, USA",
+"loc_slug": "473-wilmington-nc-usa",
+"page": 33
+},
+{
+"provider_slug": "weekendbus",
+"provider": "Weekendbus",
+"location": "Pest County, Hungary",
+"loc_slug": "617-pest-county-hungary",
+"page": 33
+},
+{
+"provider_slug": "weiner-lienen",
+"provider": "Weiner Lienen",
+"location": "Vienna, Austria",
+"loc_slug": "619-vienna-austria",
+"page": 34
+},
+{
+"provider_slug": "westcat",
+"provider": "WestCAT",
+"location": "Pinole, CA, USA",
+"loc_slug": "502-pinole-ca-usa",
+"page": 34
+},
+{
+"provider_slug": "westchester-county-department-of-transportation",
+"provider": "Westchester County Department of Transportation",
+"location": "Westchester County, NY, USA",
+"loc_slug": "327-westchester-county-ny-usa",
+"page": 34
+},
+{
+"provider_slug": "whitebus",
+"provider": "WhiteBus",
+"location": "Chiang Mai, Mueang Chiang Mai District, Chiang Mai, Thailand",
+"loc_slug": "584-chiang-mai-mueang-chiang-mai-district-chiang-mai-thailand",
+"page": 34
+},
+{
+"provider_slug": "wichita-transit",
+"provider": "Wichita Transit",
+"location": "Wichita, KS, USA",
+"loc_slug": "448-wichita-ks-usa",
+"page": 34
+},
+{
+"provider_slug": "wielicka-komunikacja-wewn-trzgminna",
+"provider": "Wielicka Komunikacja Wewnątrzgminna",
+"location": "32-020 Wieliczka, Poland",
+"loc_slug": "714-32-020-wieliczka-poland",
+"page": 34
+},
+{
+"provider_slug": "wilsonville-transit",
+"provider": "Wilsonville Transit",
+"location": "Wilsonville, OR, USA",
+"loc_slug": "326-wilsonville-or-usa",
+"page": 34
+},
+{
+"provider_slug": "winnipeg-transit",
+"provider": "Winnipeg Transit",
+"location": "Winnipeg, MB, Canada",
+"loc_slug": "34-winnipeg-mb-canada",
+"page": 34
+},
+{
+"provider_slug": "winter-park-transit",
+"provider": "Winter Park Transit",
+"location": "Winter Park, CO 80482, USA",
+"loc_slug": "687-winter-park-co-80482-usa",
+"page": 34
+},
+{
+"provider_slug": "wmata",
+"provider": "WMATA",
+"location": "Washington, DC, USA",
+"loc_slug": "112-washington-dc-usa",
+"page": 34
+},
+{
+"provider_slug": "woodburn-transit-service",
+"provider": "Woodburn Transit Service",
+"location": "Woodburn, OR, USA",
+"loc_slug": "359-woodburn-or-usa",
+"page": 34
+},
+{
+"provider_slug": "wroute",
+"provider": "Wroute",
+"location": "Waterloo, ON, Canada",
+"loc_slug": "159-waterloo-on-canada",
+"page": 34
+},
+{
+"provider_slug": "yakima-transit",
+"provider": "Yakima Transit",
+"location": "Yakima, WA, USA",
+"loc_slug": "142-yakima-wa-usa",
+"page": 34
+},
+{
+"provider_slug": "yamanashi",
+"provider": "Yamanashi",
+"location": "Yamanashi Prefecture, Japan",
+"loc_slug": "592-yamanashi-prefecture-japan",
+"page": 34
+},
+{
+"provider_slug": "yamhill-county-transit-area",
+"provider": "Yamhill County Transit Area",
+"location": "Yamhill County, OR, USA",
+"loc_slug": "360-yamhill-county-or-usa",
+"page": 34
+},
+{
+"provider_slug": "york-regional-transit",
+"provider": "York Region Transit",
+"location": "York Regional Municipality, ON, Canada",
+"loc_slug": "582-york-regional-municipality-on-canada",
+"page": 34
+},
+{
+"provider_slug": "yosemite-area-regional-transportation-system",
+"provider": "Yosemite Area Regional Transportation System",
+"location": "Yosemite Valley, CA, USA",
+"loc_slug": "144-yosemite-valley-ca-usa",
+"page": 34
+},
+{
+"provider_slug": "yuba-sutter-transit",
+"provider": "Yuba-Sutter Transit",
+"location": "Yuba City, CA, USA",
+"loc_slug": "143-yuba-city-ca-usa",
+"page": 34
+},
+{
+"provider_slug": "yuma-county-intergovernmental-public-transportation-authority",
+"provider": "Yuma County Intergovernmental Public Transportation Authority",
+"location": "Yuma, AZ, USA",
+"loc_slug": "241-yuma-az-usa",
+"page": 34
+},
+{
+"provider_slug": "zditm-szczecin",
+"provider": "ZDiTM Szczecin",
+"location": "Szczecin, Poland",
+"loc_slug": "435-szczecin-poland",
+"page": 34
+},
+{
+"provider_slug": "zdmikp-w-bydgoszczy",
+"provider": "ZDMiKP w Bydgoszczy",
+"location": "Bydgoszcz, Poland",
+"loc_slug": "716-bydgoszcz-poland",
+"page": 34
+},
+{
+"provider_slug": "zdzit-olsztyn",
+"provider": "ZDZiT Olsztyn",
+"location": "11-041 Olsztyn, Poland",
+"loc_slug": "668-11-041-olsztyn-poland",
+"page": 34
+},
+{
+"provider_slug": "zet-zagreba-ki-elektri-ni-tramvaj",
+"provider": "ZET - Zagrebački električni tramvaj",
+"location": "Zagreb, Croatia",
+"loc_slug": "673-zagreb-croatia",
+"page": 34
+},
+{
+"provider_slug": "ztm-gda-sk-zkm-gdynia",
+"provider": "ZTM Gdańsk & ZKM Gdynia",
+"location": "Gdańsk, Poland",
+"loc_slug": "715-gda-sk-poland",
+"page": 34
+},
+{
+"provider_slug": "ztm-lublin",
+"provider": "ZTM Lublin",
+"location": "Lublin, Poland",
+"loc_slug": "718-lublin-poland",
+"page": 34
+},
+{
+"provider_slug": "ztm-pozna",
+"provider": "ZTM Poznań",
+"location": "Poznań, Poland",
+"loc_slug": "667-pozna-poland",
+"page": 35
+},
+{
+"provider_slug": "ztm-rzeszow",
+"provider": "ZTM Rzeszów",
+"location": "Rzeszow, Poland",
+"loc_slug": "675-rzeszow-poland",
+"page": 35
+},
+{
+"provider_slug": "ztm-warszawa",
+"provider": "ZTM Warszawa",
+"location": "Warsaw, Poland",
+"loc_slug": "518-warsaw-poland",
+"page": 35
+},
+{
+"provider_slug": "ztz-rybnik",
+"provider": "ZTZ Rybnik",
+"location": "Rybnik, Poland",
+"loc_slug": "719-rybnik-poland",
+"page": 35
+}
+]

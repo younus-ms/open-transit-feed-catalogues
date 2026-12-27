@@ -1,0 +1,35 @@
+{
+  "$schema": "https://dmfr.transit.land/json-schema/dmfr.schema-v0.6.0.json",
+  "feeds": [
+    {
+      "id": "f-ud9-helsinginseudunliikenne",
+      "spec": "gtfs",
+      "urls": {
+        "static_current": "https://infopalvelut.storage.hsldev.com/gtfs/hsl.zip"
+      },
+      "license": {
+        "spdx_identifier": "CC-BY-4.0",
+        "url": "https://www.hsl.fi/en/hsl/open-data",
+        "use_without_attribution": "no",
+        "create_derived_product": "yes"
+      },
+      "operators": [
+        {
+          "onestop_id": "o-ud9-helsinginseudunliikenne",
+          "name": "Helsingin seudun liikenne",
+          "short_name": "HSL",
+          "website": "http://www.hsl.fi/",
+          "associated_feeds": [
+            {
+              "gtfs_agency_id": "1000",
+              "feed_onestop_id": "f-fintraffic~fi"
+            }
+          ],
+          "tags": {
+            "wikidata_id": "Q473211"
+          }
+        }
+      ]
+    }
+  ]
+}

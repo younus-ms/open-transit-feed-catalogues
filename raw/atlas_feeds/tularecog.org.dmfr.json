@@ -1,0 +1,77 @@
+{
+  "$schema": "https://dmfr.transit.land/json-schema/dmfr.schema-v0.6.0.json",
+  "feeds": [
+    {
+      "id": "f-tulare~county~regional~transit~agency",
+      "supersedes_ids": [
+        "f-tulare~time",
+        "f-tulare~tcat"
+      ],
+      "spec": "gtfs",
+      "urls": {
+        "static_current": "https://data.peaktransit.com/staticgtfs/120/gtfs.zip",
+        "static_historic": [
+          "https://data.trilliumtransit.com/gtfs/tcrta-ca-us/tcrta-ca-us.zip",
+          "https://tularecog.org/tcag/data-gis-modeling/gtfs-data/tulare-county-regional-transit-agency-tcrta-gtfs/"
+        ]
+      },
+      "tags": {
+        "calitp_dataset_id": "recTGHiEo7XvyY4EG"
+      },
+      "operators": [
+        {
+          "onestop_id": "o-tulare~county~regional~transit~agency",
+          "supersedes_ids": [
+            "o-tulare~tcat"
+          ],
+          "name": "Tulare County Regional Transit Agency",
+          "short_name": "TCRTA",
+          "associated_feeds": [
+            {
+              "feed_onestop_id": "f-tulare~county~regional~transit~agency~rt"
+            }
+          ],
+          "tags": {
+            "calitp_organization_id": "rec4YWVqVwJ9XqDbq",
+            "us_ntd_id": "90310",
+            "wikidata_id": "Q110722692"
+          }
+        }
+      ]
+    },
+    {
+      "id": "f-tulare~county~regional~transit~agency~rt",
+      "spec": "gtfs-rt",
+      "urls": {
+        "realtime_vehicle_positions": "http://data.peaktransit.com/gtfsrt/120/VehiclePosition.pb",
+        "realtime_trip_updates": "http://data.peaktransit.com/gtfsrt/120/TripUpdate.pb"
+      },
+      "tags": {
+        "calitp_dataset_id": "recUQFCoz1WLL5Tbv,recVb2zyyp4OmoQNG"
+      }
+    },
+    {
+      "id": "f-visalia",
+      "spec": "gtfs",
+      "urls": {
+        "static_current": "https://tc-web.widen.net/content/thmmnlen0j/original/8F5366C7-C947-97A3-22F704DE8660AD72.zip?t.download=true",
+        "static_historic": [
+          "https://visaliatransit.info/gtfs",
+          "http://www.tularecog.org/googletransit/VT/google_transit.zip"
+        ]
+      },
+      "operators": [
+        {
+          "onestop_id": "o-9q7n-visaliatransit",
+          "name": "Visalia Transit",
+          "tags": {
+            "calitp_organization_id": "rec6gNibVKjDVy4aX",
+            "twitter_general": "visaliatransit",
+            "us_ntd_id": "90091",
+            "wikidata_id": "Q110722964"
+          }
+        }
+      ]
+    }
+  ]
+}
